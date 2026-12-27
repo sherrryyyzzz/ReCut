@@ -1,30 +1,31 @@
 # 镜外 ReCut 项目知识库
 
-更新于 2026-12-26 · Windows 工作区 `D:\stu` · 项目根目录 `D:\stu\ReCut`
+更新于 2026-12-27 · Windows 工作区 `D:\stu` · 项目根目录 `D:\stu\ReCut`
 
 [会话记录](会话记录.md) · [开发地图](开发地图.md) · [使用手册](../../README.md) · [实拍验证计划](../验证计划.md)
 
 ## 上次做到哪里
 
-**2026-12-26 · 暗部口型与声音误判双片复测。** [两场放映](../../data/output/voice-stress/index.html) · [60 秒前后对照](../../data/output/voice-stress/review.mp4) · [盲测原机位复盘](../../data/output/voice-stress/blind/review.mp4) · [报告](../暗部口型与声音误判双片复测.md) · [复核](开发地图.md#暗部口型与声音误判双片复测)。
+**2026-12-27 · 镜外 ReCut 首次公开发布。** [GitHub 主分支](https://github.com/sherrryyyzzz/ReCut/tree/main) · [放映清单和素材许可](../../MEDIA.md) · [克隆与更新](开发地图.md#github-公开版) · [60 秒双场对照](../../data/output/voice-stress/review.mp4)。
 
-- **本次完成**　改进暗部口型、限制声音误判扩散、补判重复短发言及捕捉短动作。IS1008d 识别 31.47% → 94.03%，跟拍 45.76% → 82.24%，完整反应 0 → 2 / 2。冻结后用新场次 IS1001d 四路独立近景盲测，识别均为 74.57%，跟拍均为 0 / 3.18 秒，完整反应均 2 / 4。两场共四份 96 秒单片、两份同屏及复盘均已导出核验，指定避开机位均未入镜，原声完整。
-- **尚未完成**　盲测前后成片相同，五次短接话全漏，66.28 秒漏点头，91.84 秒入镜晚。调优片 C 跟拍下降，中途换镜增加，D 口型中断后仍漏认。保留旧会议回退、设备漂移、手遮嘴、自然度盲评、页面实播、蓝衬衫 62.6–82.2 秒长近景、白衣柔术 8.00–9.10 秒漏人、打码复杂动作提速和待复核画面，工牌暂缓。
-- **下一步**　待用户新要求。建议分别检验短接话的局部口型、声音归属和切镜，复盘点头动作漏选与晚切。两场已见结果，只作回归。未排期。
+- **本次完成**　源码、模型、脚本、测试、文档、11 组实验记录、77 份导出视频和 6 份内置样例已推送到公开仓库。隔离检出验证通过 562 项 Python 和 3 项前端测试。个人工程、数据库、原始素材、运行环境和仅限本机复核的片段保留在本地。
+- **尚未完成**　公开版不含原始工程，部分历史链接依赖本机素材。上轮算法问题仍保留。盲测前后成片相同，五次短接话全漏，66.28 秒漏点头，91.84 秒入镜晚。调优片 C 跟拍下降，中途换镜增加，D 口型中断后仍漏认。保留旧会议回退、设备漂移、手遮嘴、自然度盲评、页面实播、蓝衬衫 62.6–82.2 秒长近景、白衣柔术 8.00–9.10 秒漏人、打码复杂动作提速和待复核画面，工牌暂缓。
+- **下一步**　待用户新要求。后续发布可按放映清单核对素材范围。若继续重剪，建议先复盘 IS1001d 的短接话和点头，已有两片只作回归。未排期。
 
 | 想查看 | 入口和上次核验结果 |
 | --- | --- |
+| GitHub 公开版 | [仓库](https://github.com/sherrryyyzzz/ReCut) · [公开放映清单](../../MEDIA.md) · [安装说明](../../README.md#先试一次) |
 | 暗部口型双片复测 | [调优同屏](../../data/output/voice-stress/development/comparison.mp4) · [盲测同屏](../../data/output/voice-stress/blind/comparison.mp4) · [分开重测](../../data/output/voice-stress/development/attribution.json) · [盲测核验](../../data/output/voice-stress/blind/validation.json) |
 | 独立四机位接话盲测 | [复盘](../../data/output/independent-stress/review.mp4) · [逐段核对](../../data/output/independent-stress/index.html) · [优化前](../../data/output/independent-stress/before.mp4) · [优化后](../../data/output/independent-stress/after.mp4) · [旧片调优](../../data/output/independent-stress/development/comparison.mp4) · [核验](../../data/output/independent-stress/validation.json) |
 | 冻结参数盲测 | [放映室](../../data/output/blind-stress/watch.html) · [逐段核对](../../data/output/blind-stress/online/index.html) · [旧版](../../data/output/blind-stress/online/detail/before.mp4) · [新版](../../data/output/blind-stress/online/detail/after.mp4) · [核验](../../data/output/blind-stress/online/detail/validation.json) |
-| 独立机位会议 | [回看页](../../data/output/turn-stress/index.html) · [旧版](../../data/output/turn-stress/before.mp4) · [核验](../../data/output/turn-stress/validation.json) · [84 秒辅助对比](../../data/output/turn-stress/studio/comparison.mp4) |
+| 独立机位会议 | [回看页](../../data/output/turn-stress/index.html) · [旧版](../../data/output/turn-stress/before.mp4) · [核验](../../data/output/turn-stress/validation.json) · [德语辅助测试核验](../../data/output/turn-stress/studio/validation.json)（成片仅本机） |
 | 线上圆桌对照 | [回看页](../../data/output/dialogue-stress/index.html) · [旧版](../../data/output/dialogue-stress/before.mp4) · [新版](../../data/output/dialogue-stress/after.mp4) · [核验](../../data/output/dialogue-stress/validation.json) |
 | 不打码重剪成片 | [避开深色上衣](../../data/output/avoid-stress/after/p1.mp4) · [避开蓝衬衫](../../data/output/avoid-stress/after/p22.mp4) · [避开绿背心](../../data/output/avoid-stress/after/p4.mp4) · [避开米色衬衫](../../data/output/avoid-stress/after/p6.mp4) |
 | 低清翻转与贴身打码 | [100 秒对比](../../data/output/grapple-stress/highlights.mp4) · [实测报告](../低清翻转与重返复测.md) · [对照页](../../data/output/grapple-stress/index.html) |
 | 五段不同场景实测 | [逐时点评分](../../data/output/scene-stress/scores.json) · [主厨误跟对比](../../data/output/scene-stress/comparison.jpg) · [黑白摔跤保护过大](../../data/output/scene-stress/match.jpg) |
 | 同服装离场与重返 | [完整优化版](../../data/output/return-stress/after.mp4) · [优化前](../../data/output/return-stress/before.mp4) · [三组抽样评分](../../data/output/return-stress/scores.json) |
 | 连续高速动作 | [约 72 秒对照](../../data/output/motion-stress/index.html) · [32.2 秒短片](../../data/output/motion-stress/highlights.mp4) · [复测报告](../合气道自动打码复测.md) · [可选模型说明](../../models/head/README.md) |
-| 会议四人轮换 | [四组 96 秒对照](../../data/output/four-stress/index.html) · [35.2 秒重点对比](../../data/output/four-stress/highlights.mp4) · [复测报告](../四人自动打码复测.md) |
+| 会议四人轮换 | [四人新版与评分](../四人自动打码复测.md) · [本机新旧对照](../../data/output/four-stress/index.html) |
 | 实际操作 | [米色衬衫人物的打码设置](http://127.0.0.1:8765/?project=2973817be04144b3&mask=p6) · 工程 `2973817be04144b3`，人物 `p6`。本机服务需已启动 |
 | 一分钟以上的真人演示 | [新版米色衬衫成片](../../data/output/four-stress/after/p6.mp4) · [早期固定放映页](http://127.0.0.1:8765/real.html?version=mosaic) · 20 个原镜头全部保留，10 段打码 |
 | 跨机位短例子 | [9.6 秒跨机位测试片](../../data/output/Recut-2973817be04144b3-58aa322c.mp4) · 第 2 至 4 秒只有别人，4 秒目标回到画面，5.6 秒切到双人侧机，贴图跟到右侧 |

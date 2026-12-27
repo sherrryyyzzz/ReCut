@@ -1,8 +1,23 @@
 # 镜外 ReCut · 演示与试验素材说明
 
-下表记录本项目曾使用的素材及加工方式，路径均相对于 `data/output/`，内置样例另列。表中也包含仅供复现实验的本地素材，具体提供的文件以仓库和发布附件清单为准。许可与署名依据项目留存的制作记录和链接到的原始资料整理。
+下表记录本项目曾使用的素材及加工方式，路径均相对于 `data/output/`，内置样例另列。表中也包含仅供复现实验的本地素材，公开范围见下方清单。许可与署名依据项目留存的制作记录和链接到的原始资料整理。
 
 演示中的“限制出镜”是算法测试设定。录像可能保留人脸、声音、字幕和现场背景，演示中的错认和漏拍也可能保留。请勿将试验成片当作已经完全匿名的素材。资料提供者、参与者及相关机构均未对本项目作出背书。
+
+## 公开版放映清单
+
+点击下表的 MP4 可进入文件页下载。需要同步回放、逐段评分或切换版本时，克隆仓库后在浏览器打开相应的 `index.html`，保留所在目录的文件结构。录像中可能有清晰的旁人面孔和原声。部分对比保留了旧版漏码画面，包括近身柔术和街头活动片段。
+
+| 实验 | 建议先看 | 随仓库提供的内容 |
+| --- | --- | --- |
+| 暗部口型与声音归属 | [60 秒双场对照](data/output/voice-stress/review.mp4) · [新会议原机位复盘](data/output/voice-stress/blind/review.mp4) | [两场放映页](data/output/voice-stress/index.html)、四份 96 秒成片、同屏、重点片段及评分。新会议两版选镜相同 |
+| 其他会议重剪 | [独立四机位](data/output/independent-stress/review.mp4) · [连续接话](data/output/turn-stress/highlights.mp4) · [线上圆桌](data/output/dialogue-stress/highlights.mp4) · [冻结参数盲测](data/output/blind-stress/online/detail/review.mp4) | 四组前后版本、对照及评分。德语圆桌仅提供实验记录和页面 |
+| 96 秒会议逐人避开 | [对比片段](data/output/avoid-stress/highlights.mp4) · [离线切换四人](data/output/avoid-stress/index.html) | 四人各一份旧版和新版，另附对比片段 |
+| 96 秒会议逐人打码 | [深色上衣](data/output/four-stress/after/p1.mp4) · [绿背心](data/output/four-stress/after/p4.mp4) · [米色衬衫](data/output/four-stress/after/p6.mp4) · [蓝衬衫](data/output/four-stress/after/p22.mp4) | 新版及评分。旧版和 35 秒对照片仅供本机复核 |
+| 运动跟踪 | [交叉遮挡](data/output/motion-stress/highlights.mp4) · [离场重返](data/output/return-stress/highlights.mp4) | 两组完整前后版本、对比片段和评分 |
+| 多场景打码 | [跨场景](data/output/scene-stress/highlights.mp4) · [低清与贴身遮挡](data/output/grapple-stress/highlights.mp4) | 两份 100 秒合辑、九张署名对比图及评分。逐段原片、单独导出和整段连播留在本地 |
+
+`four-stress`、`scene-stress`、`grapple-stress` 和 `turn-stress/studio` 的对照页保留原实验的操作和署名记录，需要本机素材才能完整播放。上表直接链接的 MP4 可以单独下载。另有早期组会、贴图、手动校正、跨机位打码和内置样例的导出，位于 [data/output](data/output/) 根目录。
 
 ## 内置样例
 
@@ -55,6 +70,6 @@
 ## 未随公开版提供的素材
 
 - [Story 6](https://zenodo.org/records/1203198) 来自 M. M. E. Hendrikse、G. Grimm、G. Llorach 和 V. Hohmann 的德语四人对话研究资料，采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，限非商业用途。项目曾裁出四个近景并混合原声，公开版保留试验说明，省略 `turn-stress/studio/` 媒体。
-- 无法追溯来源的本机预览、个人工程、数据库、缓存和人脸参照图不随公开版分发。文档中指向本机工作台或未随附素材的链接只能在具备相应数据的本地环境中使用。
+- 无法追溯来源的本机预览、个人工程、数据库、分析缓存、人脸参照图和 6 秒人脸裁片模拟测试视频不随公开版分发。文档中指向本机工作台或未随附素材的链接只能在具备相应数据的本地环境中使用。
 
 如单独转发试验媒体，请同时附上对应的作者、原始链接、许可说明和加工记录。模型和第三方软件的来源、授权另见各自目录中的说明。
