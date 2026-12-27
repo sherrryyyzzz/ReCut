@@ -68,10 +68,56 @@ class _Response(dict):
         self[cam] = max(.65,self.get(cam,0.))
 
 
+def _listener_sequence(samples, beats, cues):
+    """Preserve adjacent reactions while a voice is out of frame.
+
+    A posture change alone might be a reframe. Require a head reversal,
+    strong response evidence on the coarser grid, and a stable listening
+    interval. Leave visible handoffs with supporting lip evidence intact.
+    """
+    next_free = 0
+    for i in range(6,len(beats)-3):
+        if i<next_free:
+            continue
+        lead = beats[i-6:i-1]
+        if (any(x[5] in x[1] for x in lead)
+                or sum(x[5] is not None for x in lead)<4):
+            continue
+        _,pool,a,b,_,evidence,_ = samples[i]
+        insert = beats[i-3:i+3]
+        choices = []
+        for cam,(sid,_) in pool.items():
+            if evidence.get(cam,(0.,0.))[1]<.7 or not any(
+                    a<=t<b and lean>=.25 and strength>=.02
+                    for t,lean,strength in cues.get(sid,())):
+                continue
+            if any(cam not in x[1] or (x[5] in x[1] and x[5]!=cam and
+                    samples[j][-2][x[5]][0]>=.25) for j,x in enumerate(insert,i-3)):
+                continue
+            choices.append(cam)
+        if len(choices)!=1:
+            continue
+        cam = choices[0]
+        # Let an earlier response settle before the next one. These bonuses
+        # influence the duration optimizer without forcing another cut.
+        prior = lead[:3]
+        for other in prior[0][1]:
+            if other!=cam and sum(x[7].get(other,0.)>=.45 for x in prior)>=2:
+                for x in prior:
+                    if other in x[1]:
+                        x[4][other] += 4.
+        for x in insert:
+            x[4][cam] += 3.
+        for j in (i-1,i):
+            beats[j] = (*beats[j][:7],_Response(beats[j][7],cam))
+        next_free = i+9
+
+
 def capture(samples, beats, cues):
     """Reward one complete response during an otherwise stable longer turn."""
     if not cues:
         return
+    _listener_sequence(samples,beats,cues)
     last = -15
     for i in range(8,len(beats)-8):
         if i-last<15:
@@ -171,6 +217,28 @@ def _quiet_holds(beats, result, times):
     return edges
 
 
+def _earlier_pause(beats, result, times, edges):
+    """Use the first quiet edge when switching between listening portraits."""
+    for i in range(1,len(edges)-1):
+        lo,at,end = edges[i-1:i+2]
+        if (times[at-1]-times[lo]<1.9999 or times[end]-times[at-1]>12.0001
+                or at+1>=end):
+            continue
+        incoming,outgoing = result[at],result[at-1]
+        left,right = beats[at-1],beats[at]
+        if (left[5] is None or left[5]!=right[5] or left[5] in left[1]
+                or right[5] in right[1] or incoming not in left[1]
+                or max(left[6],right[6])>.15):
+            continue
+        if (max(left[7].get(incoming,0.),left[7].get(outgoing,0.))>.1
+                or left[4].get(incoming,-1.)<left[4].get(outgoing,0.)-.15):
+            continue
+        # Move a single grid step only when this shot contains a response.
+        if any(x[7].get(incoming,0.)>=.4 for x in beats[at:min(at+5,end)]):
+            result[at-1] = incoming
+            edges[i] -= 1
+
+
 def refine(beats, cuts):
     """Keep quiet holds and center an existing cutaway on the listener's response."""
     result = list(cuts)
@@ -178,6 +246,7 @@ def refine(beats, cuts):
     for beat in beats:
         times.append(times[-1]+beat[3]-beat[2])
     edges = _quiet_holds(beats, result, times)
+    _earlier_pause(beats,result,times,edges)
     # Only retime a cutaway surrounded by a continuous identified turn.
     for i in range(1,len(edges)-2):
         lo,a,b,end = edges[i-1:i+3]

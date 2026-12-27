@@ -70,7 +70,8 @@ def _beats(group, signals, voice, similarity=None):
             for _,_,a,b,t,evidence,main in samples]
     local = dialogue_turns.infer(lips,similarity)
     speakers = dialogue_memory.recover(lips,similarity,local)
-    speakers = dialogue_replies.resolve(lips,similarity,speakers)
+    confirmed = {}
+    speakers = dialogue_replies.resolve(lips,similarity,speakers,confirmed)
     visual = speakers
     speakers = dialogue_fallback.recover(samples,lips,similarity,speakers,signals.get("_motion",{}))
     voices = []
@@ -103,6 +104,9 @@ def _beats(group, signals, voice, similarity=None):
     prepared = dialogue_pacing.prepare(samples,beats)
     dialogue_reactions.allow_recovery(samples,prepared)
     dialogue_reactions.capture(samples,prepared,signals.get("_gestures",{}))
+    supported = [who is not None and confirmed.get(int(t/.8)) == who
+                 for (t, _), who in zip(lips, voices)]
+    dialogue_pacing.cue_replies(prepared, voices, supported)
     return [(*beat[:5],who,*beat[6:],beat[5]) for beat,who in
             zip(dialogue_replies.exchanges(prepared),voices)]
 

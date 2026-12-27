@@ -1,6 +1,9 @@
 """Balance complete reaction shots and speech turns on the common picture clock."""
 
 
+from collections import Counter
+
+
 def prepare(samples,beats):
     """Score the approach and recovery around a reaction as well as its peak."""
     movement, scores = [], []
@@ -74,6 +77,68 @@ def anticipate(beats, cuts):
 
 def _boundaries(cuts):
     return [0]+[i for i in range(1,len(cuts)) if cuts[i]!=cuts[i-1]]+[len(cuts)]
+
+
+class _Reply(dict):
+    """Remember the speaker when anticipating a future listener cut."""
+    def __init__(self, movement, camera):
+        super().__init__(movement)
+        self.protected = camera
+
+
+class _Reply(dict):
+    """Remember the speaker when anticipating a future listener cut."""
+    def __init__(self, movement, camera):
+        super().__init__(movement)
+        self.protected = camera
+
+
+def cue_replies(beats, voices, supported):
+    """Give short replies the approach beat instead of chasing a moving listener.
+
+    A voice bin covers two picture beats. Protect a confirmed answer through
+    the later cut-anticipation pass. The standard duration, handoff and
+    continuity costs still decide whether a cut can be made.
+    """
+    if len(beats) < 25:
+        return
+    counts = Counter(v for v in voices if v is not None)
+    windows = sum(counts.values())
+    if windows < 12:
+        return
+    edges = _boundaries(voices)
+    turns = [(a, b, voices[a]) for a, b in zip(edges, edges[1:]) if voices[a] is not None]
+    for n, (a, b, cam) in enumerate(turns):
+        if not 2 <= b-a <= 6 or not all(cam in x[1] for x in beats[a:b]):
+            continue
+        confirmed = sum(supported[a:b]) >= 2
+        if not confirmed:
+            # For ordinary visual votes require another short speaker in the
+            # exchange as well as voice activity in the proposed reply.
+            adjacent = any(other and other != cam and 2 <= stop-start <= 6 and
+                           (0 <= start-b <= 5 or 0 <= a-stop <= 5)
+                           for start, stop, other in turns[max(0,n-1):n+2])
+            if not adjacent or max(x[6] for x in beats[a:b]) < .45:
+                continue
+            # A single ambiguous voice bin embedded in unbroken speech
+            # cannot justify displacing both neighbouring speakers.
+            if (b-a == 2 and a and b < len(beats) and voices[a-1] in beats[a-1][1]
+                    and voices[b] in beats[b][1] and min(beats[a-1][6], beats[b][6]) > .40):
+                continue
+        if any(getattr(x[7], "protected", cam) != cam for x in beats[a:b]):
+            continue
+        gain = 8. if confirmed else 3. if counts[cam] <= .15 * windows else 1.5
+        gain *= min(1., 4/(b-a))
+        for i in range(a, b):
+            x = beats[i]
+            x[4][cam] += gain
+            if confirmed:
+                beats[i] = (*x[:7], _Reply(x[7], cam))
+        if a:
+            lead = beats[a-1]
+            if (cam in lead[1] and getattr(lead[7], "protected", cam) == cam
+                    and (voices[a-1] not in lead[1] or lead[6] < .35)):
+                lead[4][cam] += .6 * gain
 
 
 def choose(beats):
