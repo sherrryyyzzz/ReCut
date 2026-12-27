@@ -1,0 +1,814 @@
+{
+  "source": "panel96-cfr.mp4",
+  "sha256": "7883663a14f658f34233228496fd1cd4fa1a0a8488d1f73cd5ca468c217e1603",
+  "origin": 0,
+  "source_start": 180,
+  "source_end": 276,
+  "duration": 96,
+  "fps": 25,
+  "frames": 2400,
+  "clock": "Excerpt seconds, half-open, 0.00 is 03:00 in the conference recording.",
+  "meeting": "FOSDEM 2022 Open Hardware Panel",
+  "source_url": "https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/",
+  "recording_url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+  "license": "CC BY 2.0 BE",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/be/deed.en",
+  "camera": {
+    "A": "Closeup1",
+    "B": "Closeup2",
+    "C": "Closeup3",
+    "D": "Closeup4"
+  },
+  "seat_order": "Fixed vertical participant tiles, top to bottom A through D",
+  "panelists": {
+    "A": "Andre Maia Chagas",
+    "B": "Ihor Sobianin",
+    "C": "Julian Stirling",
+    "D": "Matthieu Totet"
+  },
+  "labels": "Independent manual estimates from the original tiled video and its sound. No official transcript or gaze annotation. No use of any re-edit, prediction or score.",
+  "method": {
+    "speaker": "Inspect the active blue border, microphone mute icon and blue level dots in each original tile. Verify changes against the original mixed audio, turn-taking and sampled mouth movements. The highlight can lag the audible onset and linger through silence. Logged separately in ui_focus and ui_unmuted_estimate.",
+    "boundaries": "20 ms high-pass audio energy and speech activity estimates with manual review of handovers and pauses. Bridge short within-phrase gaps around 0.25 s. Include voiced fillers and brief responses. Exclude clear inhales and interface clicks. No text copied.",
+    "uncertainty": "The 20 ms audio grid and 40 ms picture grid indicate sampling, not timing accuracy. Estimated speech boundaries may differ by several tenths; tile motion can lag sound. Small participant tiles, facial hair and name strips obscure some mouth shapes. Concurrent open microphones are not enough to infer overlapping speech. Only clearly audible simultaneous speech is counted.",
+    "actions": "Selected visible listener actions from the original tiles, sampled first every second and more closely around movements. Includes nonverbal hand and posture shifts. Forms describe visible movement only, not agreement, gaze, motivation or other mental state. Incomplete coverage. No systematic annotation of occlusion, profile or offscreen periods.",
+    "quiet": "Complement of labeled speech, including breaths, clicks and unconfirmed sound, not guaranteed physical silence."
+  },
+  "spoken": {
+    "A": [
+      [
+        0,
+        0.96
+      ],
+      [
+        1.22,
+        4.48
+      ],
+      [
+        5.26,
+        8.96
+      ],
+      [
+        9.5,
+        10.38
+      ],
+      [
+        11.14,
+        13.12
+      ],
+      [
+        13.6,
+        14.84
+      ]
+    ],
+    "B": [
+      [
+        19.78,
+        24.7
+      ],
+      [
+        25.06,
+        32.64
+      ],
+      [
+        32.9,
+        35.1
+      ],
+      [
+        35.4,
+        36.72
+      ],
+      [
+        37.0,
+        37.26
+      ],
+      [
+        38.0,
+        39.94
+      ],
+      [
+        40.28,
+        42.1
+      ],
+      [
+        42.52,
+        44.16
+      ],
+      [
+        44.5,
+        46.64
+      ],
+      [
+        46.94,
+        49.0
+      ],
+      [
+        49.3,
+        49.66
+      ],
+      [
+        49.98,
+        52.08
+      ],
+      [
+        52.46,
+        55.76
+      ],
+      [
+        56.18,
+        57.92
+      ],
+      [
+        58.2,
+        58.3
+      ]
+    ],
+    "C": [
+      [
+        78.46,
+        80.42
+      ],
+      [
+        81.06,
+        82.8
+      ],
+      [
+        83.04,
+        86.44
+      ],
+      [
+        87.66,
+        91.78
+      ],
+      [
+        92.16,
+        93.88
+      ],
+      [
+        94.16,
+        95.86
+      ]
+    ],
+    "D": [
+      [
+        17.52,
+        18.7
+      ],
+      [
+        59.66,
+        60.7
+      ],
+      [
+        61.12,
+        67.6
+      ],
+      [
+        67.86,
+        70.18
+      ],
+      [
+        70.5,
+        72.56
+      ],
+      [
+        72.86,
+        73.62
+      ],
+      [
+        73.9,
+        75.72
+      ],
+      [
+        76.08,
+        76.78
+      ]
+    ]
+  },
+  "exclusive": [
+    {
+      "agent": "A",
+      "start": 0.0,
+      "end": 0.96
+    },
+    {
+      "agent": "A",
+      "start": 1.22,
+      "end": 4.48
+    },
+    {
+      "agent": "A",
+      "start": 5.26,
+      "end": 8.96
+    },
+    {
+      "agent": "A",
+      "start": 9.5,
+      "end": 10.38
+    },
+    {
+      "agent": "A",
+      "start": 11.14,
+      "end": 13.12
+    },
+    {
+      "agent": "A",
+      "start": 13.6,
+      "end": 14.84
+    },
+    {
+      "agent": "D",
+      "start": 17.52,
+      "end": 18.7
+    },
+    {
+      "agent": "B",
+      "start": 19.78,
+      "end": 24.7
+    },
+    {
+      "agent": "B",
+      "start": 25.06,
+      "end": 32.64
+    },
+    {
+      "agent": "B",
+      "start": 32.9,
+      "end": 35.1
+    },
+    {
+      "agent": "B",
+      "start": 35.4,
+      "end": 36.72
+    },
+    {
+      "agent": "B",
+      "start": 37.0,
+      "end": 37.26
+    },
+    {
+      "agent": "B",
+      "start": 38.0,
+      "end": 39.94
+    },
+    {
+      "agent": "B",
+      "start": 40.28,
+      "end": 42.1
+    },
+    {
+      "agent": "B",
+      "start": 42.52,
+      "end": 44.16
+    },
+    {
+      "agent": "B",
+      "start": 44.5,
+      "end": 46.64
+    },
+    {
+      "agent": "B",
+      "start": 46.94,
+      "end": 49.0
+    },
+    {
+      "agent": "B",
+      "start": 49.3,
+      "end": 49.66
+    },
+    {
+      "agent": "B",
+      "start": 49.98,
+      "end": 52.08
+    },
+    {
+      "agent": "B",
+      "start": 52.46,
+      "end": 55.76
+    },
+    {
+      "agent": "B",
+      "start": 56.18,
+      "end": 57.92
+    },
+    {
+      "agent": "B",
+      "start": 58.2,
+      "end": 58.3
+    },
+    {
+      "agent": "D",
+      "start": 59.66,
+      "end": 60.7
+    },
+    {
+      "agent": "D",
+      "start": 61.12,
+      "end": 67.6
+    },
+    {
+      "agent": "D",
+      "start": 67.86,
+      "end": 70.18
+    },
+    {
+      "agent": "D",
+      "start": 70.5,
+      "end": 72.56
+    },
+    {
+      "agent": "D",
+      "start": 72.86,
+      "end": 73.62
+    },
+    {
+      "agent": "D",
+      "start": 73.9,
+      "end": 75.72
+    },
+    {
+      "agent": "D",
+      "start": 76.08,
+      "end": 76.78
+    },
+    {
+      "agent": "C",
+      "start": 78.46,
+      "end": 80.42
+    },
+    {
+      "agent": "C",
+      "start": 81.06,
+      "end": 82.8
+    },
+    {
+      "agent": "C",
+      "start": 83.04,
+      "end": 86.44
+    },
+    {
+      "agent": "C",
+      "start": 87.66,
+      "end": 91.78
+    },
+    {
+      "agent": "C",
+      "start": 92.16,
+      "end": 93.88
+    },
+    {
+      "agent": "C",
+      "start": 94.16,
+      "end": 95.86
+    }
+  ],
+  "total": {
+    "A": 12.02,
+    "B": 33.48,
+    "C": 14.64,
+    "D": 16.36
+  },
+  "solo": {
+    "A": 12.02,
+    "B": 33.48,
+    "C": 14.64,
+    "D": 16.36
+  },
+  "unknown": [],
+  "unscored_gaps": [
+    [
+      0.96,
+      1.22
+    ],
+    [
+      4.48,
+      5.26
+    ],
+    [
+      8.96,
+      9.5
+    ],
+    [
+      10.38,
+      11.14
+    ],
+    [
+      13.12,
+      13.6
+    ],
+    [
+      14.84,
+      17.52
+    ],
+    [
+      18.7,
+      19.78
+    ],
+    [
+      24.7,
+      25.06
+    ],
+    [
+      32.64,
+      32.9
+    ],
+    [
+      35.1,
+      35.4
+    ],
+    [
+      36.72,
+      37.0
+    ],
+    [
+      37.26,
+      38.0
+    ],
+    [
+      39.94,
+      40.28
+    ],
+    [
+      42.1,
+      42.52
+    ],
+    [
+      44.16,
+      44.5
+    ],
+    [
+      46.64,
+      46.94
+    ],
+    [
+      49.0,
+      49.3
+    ],
+    [
+      49.66,
+      49.98
+    ],
+    [
+      52.08,
+      52.46
+    ],
+    [
+      55.76,
+      56.18
+    ],
+    [
+      57.92,
+      58.2
+    ],
+    [
+      58.3,
+      59.66
+    ],
+    [
+      60.7,
+      61.12
+    ],
+    [
+      67.6,
+      67.86
+    ],
+    [
+      70.18,
+      70.5
+    ],
+    [
+      72.56,
+      72.86
+    ],
+    [
+      73.62,
+      73.9
+    ],
+    [
+      75.72,
+      76.08
+    ],
+    [
+      76.78,
+      78.46
+    ],
+    [
+      80.42,
+      81.06
+    ],
+    [
+      82.8,
+      83.04
+    ],
+    [
+      86.44,
+      87.66
+    ],
+    [
+      91.78,
+      92.16
+    ],
+    [
+      93.88,
+      94.16
+    ],
+    [
+      95.86,
+      96.0
+    ]
+  ],
+  "quiet": 19.5,
+  "overlap": 0,
+  "overlaps": [],
+  "confirmed_overlap_only": true,
+  "switches": 4,
+  "gestures": [
+    {
+      "agent": "D",
+      "start": 0.16,
+      "end": 1.2,
+      "form": "lift",
+      "kind": "lift",
+      "source": "original_tile_review",
+      "note": "Raises chin and angles face toward upper screen right"
+    },
+    {
+      "agent": "D",
+      "start": 1.32,
+      "end": 3.28,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Corners of mouth rise, then head dips while smiling"
+    },
+    {
+      "agent": "B",
+      "start": 1.56,
+      "end": 2.52,
+      "form": "turn",
+      "kind": "turn",
+      "source": "original_tile_review",
+      "note": "Looks down toward screen right then faces forward again"
+    },
+    {
+      "agent": "B",
+      "start": 5.4,
+      "end": 7.4,
+      "form": "lean",
+      "kind": "lean",
+      "source": "original_tile_review",
+      "note": "Moves from farther back to nearer the webcam"
+    },
+    {
+      "agent": "C",
+      "start": 9.52,
+      "end": 13.84,
+      "form": "tilt",
+      "kind": "tilt",
+      "source": "original_tile_review",
+      "note": "Tilts head toward screen right and slowly straightens"
+    },
+    {
+      "agent": "D",
+      "start": 19.04,
+      "end": 19.84,
+      "form": "hand",
+      "kind": "hand",
+      "source": "original_tile_review",
+      "note": "Raises hand across lower face then drops it"
+    },
+    {
+      "agent": "D",
+      "start": 19.92,
+      "end": 21.76,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Smiles briefly after handing over to another panelist"
+    },
+    {
+      "agent": "C",
+      "start": 20.36,
+      "end": 21.44,
+      "form": "turn",
+      "kind": "turn",
+      "source": "original_tile_review",
+      "note": "Angles face down and left then raises eyes again"
+    },
+    {
+      "agent": "D",
+      "start": 23.28,
+      "end": 23.92,
+      "form": "hand",
+      "kind": "hand",
+      "source": "original_tile_review",
+      "note": "Briefly touches upper lip with index finger"
+    },
+    {
+      "agent": "D",
+      "start": 24.84,
+      "end": 25.64,
+      "form": "lift",
+      "kind": "lift",
+      "source": "original_tile_review",
+      "note": "Lifts face and eyebrows then lowers head"
+    },
+    {
+      "agent": "D",
+      "start": 35.6,
+      "end": 36.68,
+      "form": "lift",
+      "kind": "lift",
+      "source": "original_tile_review",
+      "note": "Lifts head fully and settles facing higher"
+    },
+    {
+      "agent": "A",
+      "start": 44.88,
+      "end": 46.28,
+      "form": "lean",
+      "kind": "lean",
+      "source": "original_tile_review",
+      "note": "Removes hand from temple and leans back"
+    },
+    {
+      "agent": "D",
+      "start": 46.2,
+      "end": 47.0,
+      "form": "down",
+      "kind": "down",
+      "source": "original_tile_review",
+      "note": "Lowers chin after facing upward"
+    },
+    {
+      "agent": "D",
+      "start": 48.08,
+      "end": 49.48,
+      "form": "lift",
+      "kind": "lift",
+      "source": "original_tile_review",
+      "note": "Raises head and looks up, then lowers it again"
+    },
+    {
+      "agent": "A",
+      "start": 60.8,
+      "end": 63.16,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Begins smiling broadly after the handover"
+    },
+    {
+      "agent": "A",
+      "start": 65.76,
+      "end": 67.32,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Grins and shifts across tile"
+    },
+    {
+      "agent": "A",
+      "start": 68.84,
+      "end": 71.24,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Smiles again while angled to screen right"
+    },
+    {
+      "agent": "B",
+      "start": 69.84,
+      "end": 72.48,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Brief closed-mouth smile before settling into a neutral expression"
+    },
+    {
+      "agent": "D",
+      "start": 79.88,
+      "end": 81.0,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Brief smile, then closes mouth"
+    },
+    {
+      "agent": "D",
+      "start": 83.88,
+      "end": 85.84,
+      "form": "turn",
+      "kind": "turn",
+      "source": "original_tile_review",
+      "note": "Turns sharply to screen left, pauses, and returns to centre"
+    },
+    {
+      "agent": "A",
+      "start": 85.36,
+      "end": 87.64,
+      "form": "turn",
+      "kind": "turn",
+      "source": "original_tile_review",
+      "note": "Angles face down toward screen right and then looks up"
+    },
+    {
+      "agent": "D",
+      "start": 90.44,
+      "end": 92.96,
+      "form": "lift",
+      "kind": "lift",
+      "source": "original_tile_review",
+      "note": "Raises chin from a downward angle and faces toward upper screen right"
+    },
+    {
+      "agent": "D",
+      "start": 93.12,
+      "end": 93.88,
+      "form": "turn",
+      "kind": "turn",
+      "source": "original_tile_review",
+      "note": "Quickly turns toward screen left and back"
+    },
+    {
+      "agent": "A",
+      "start": 93.72,
+      "end": 95.96,
+      "form": "drink",
+      "kind": "drink",
+      "source": "original_tile_review",
+      "note": "Raises a bottle and tilts head back to drink"
+    },
+    {
+      "agent": "D",
+      "start": 93.88,
+      "end": 95.52,
+      "form": "smile",
+      "kind": "smile",
+      "source": "original_tile_review",
+      "note": "Smile appears on turning back to the camera"
+    }
+  ],
+  "head_known": [],
+  "focus": [],
+  "focus_known": [],
+  "laughs": [],
+  "offscreen": [],
+  "ui_focus": [
+    {
+      "agent": "A",
+      "start": 0.0,
+      "end": 18.08
+    },
+    {
+      "agent": "D",
+      "start": 18.08,
+      "end": 20.48
+    },
+    {
+      "agent": "B",
+      "start": 20.48,
+      "end": 59.8
+    },
+    {
+      "agent": "D",
+      "start": 59.8,
+      "end": 78.72
+    },
+    {
+      "agent": "C",
+      "start": 78.72,
+      "end": 96.0
+    }
+  ],
+  "ui_unmuted_estimate": {
+    "A": [
+      [
+        0.0,
+        21.92
+      ]
+    ],
+    "B": [
+      [
+        19.6,
+        59.2
+      ]
+    ],
+    "C": [
+      [
+        77.48,
+        96.0
+      ]
+    ],
+    "D": [
+      [
+        17.48,
+        22.56
+      ],
+      [
+        59.12,
+        77.76
+      ]
+    ]
+  },
+  "frozen_before_product_review": "2026-12-26T19:36:46+08:00"
+}

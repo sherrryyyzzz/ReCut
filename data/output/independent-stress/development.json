@@ -1,0 +1,2870 @@
+{
+  "online": {
+    "before": {
+      "duration_s": 96,
+      "eligible_s": 64.48,
+      "matched_s": 39.58,
+      "matched_pct": 61.38,
+      "all_solo_s": 64.48,
+      "all_solo_pct": 61.38,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 12.02,
+      "each": {
+        "B": {
+          "eligible_s": 33.48,
+          "matched_s": 24.64,
+          "matched_pct": 73.6
+        },
+        "C": {
+          "eligible_s": 14.64,
+          "matched_s": 1.14,
+          "matched_pct": 7.79
+        },
+        "D": {
+          "eligible_s": 16.36,
+          "matched_s": 13.8,
+          "matched_pct": 84.35
+        }
+      },
+      "closeup_s": 96.0,
+      "longest_s": 10.8,
+      "runs": 17,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 19.5,
+      "overlap_s": 0,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 36.92,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 36.92,
+      "head_missing_s": 22.98,
+      "when_blocked_speaks": {
+        "listener_s": 12.02,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 12.02,
+        "head_missing_s": 8.34
+      },
+      "reaction_total": 19,
+      "reaction_hits": 11,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 0.16,
+          "end": 1.2,
+          "shown_s": 1.04,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 1.32,
+          "end": 3.28,
+          "shown_s": 1.96,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 1.56,
+          "end": 2.52,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "lean",
+          "start": 5.4,
+          "end": 7.4,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "tilt",
+          "start": 9.52,
+          "end": 13.84,
+          "shown_s": 1.68,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "hand",
+          "start": 19.04,
+          "end": 19.84,
+          "shown_s": 0.16,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 19.92,
+          "end": 21.76,
+          "shown_s": 0.56,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 20.36,
+          "end": 21.44,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "hand",
+          "start": 23.28,
+          "end": 23.92,
+          "shown_s": 0.64,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 24.84,
+          "end": 25.64,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 35.6,
+          "end": 36.68,
+          "shown_s": 1.08,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "down",
+          "start": 46.2,
+          "end": 47.0,
+          "shown_s": 0.8,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 48.08,
+          "end": 49.48,
+          "shown_s": 0.72,
+          "hit": true,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 69.84,
+          "end": 72.48,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 79.88,
+          "end": 81.0,
+          "shown_s": 1.12,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 83.88,
+          "end": 85.84,
+          "shown_s": 1.96,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 90.44,
+          "end": 92.96,
+          "shown_s": 2.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 93.12,
+          "end": 93.88,
+          "shown_s": 0.76,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 93.88,
+          "end": 95.52,
+          "shown_s": 1.64,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        }
+      ],
+      "nod_total": 0,
+      "nod_hits": 0,
+      "nod_events": [],
+      "speaker": {
+        "solo_s": 76.5,
+        "correct_s": 49.42,
+        "wrong_s": 23.88,
+        "unknown_s": 3.2,
+        "pct": 64.6
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 12.02,
+          "correct_s": 0.0,
+          "wrong_s": 12.02,
+          "unknown_s": 0.0,
+          "pct": 0.0
+        },
+        "B": {
+          "solo_s": 33.48,
+          "correct_s": 33.06,
+          "wrong_s": 0.0,
+          "unknown_s": 0.42,
+          "pct": 98.75
+        },
+        "C": {
+          "solo_s": 14.64,
+          "correct_s": 0.0,
+          "wrong_s": 11.86,
+          "unknown_s": 2.78,
+          "pct": 0.0
+        },
+        "D": {
+          "solo_s": 16.36,
+          "correct_s": 16.36,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "full_reactions": 10,
+      "padded_reactions": 7,
+      "cuts": 16,
+      "inside_turn": 4,
+      "brief": [
+        {
+          "agent": "D",
+          "start": 17.52,
+          "end": 18.7,
+          "recognized": {
+            "solo_s": 1.18,
+            "correct_s": 1.18,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.18,
+            "correct_s": 1.18,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        }
+      ],
+      "brief_hits": 1,
+      "brief_total": 1,
+      "interrupted": {
+        "solo_s": 76.5,
+        "correct_s": 49.12,
+        "wrong_s": 15.82,
+        "unknown_s": 11.56,
+        "pct": 64.21
+      }
+    },
+    "after": {
+      "duration_s": 96,
+      "eligible_s": 64.48,
+      "matched_s": 45.0,
+      "matched_pct": 69.79,
+      "all_solo_s": 64.48,
+      "all_solo_pct": 69.79,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 12.02,
+      "each": {
+        "B": {
+          "eligible_s": 33.48,
+          "matched_s": 24.96,
+          "matched_pct": 74.55
+        },
+        "C": {
+          "eligible_s": 14.64,
+          "matched_s": 5.68,
+          "matched_pct": 38.8
+        },
+        "D": {
+          "eligible_s": 16.36,
+          "matched_s": 14.36,
+          "matched_pct": 87.78
+        }
+      },
+      "closeup_s": 96.0,
+      "longest_s": 10.4,
+      "runs": 17,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 19.5,
+      "overlap_s": 0,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 31.5,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 31.5,
+      "head_missing_s": 17.72,
+      "when_blocked_speaks": {
+        "listener_s": 12.02,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 12.02,
+        "head_missing_s": 8.34
+      },
+      "reaction_total": 19,
+      "reaction_hits": 10,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 0.16,
+          "end": 1.2,
+          "shown_s": 1.04,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 1.32,
+          "end": 3.28,
+          "shown_s": 1.96,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 1.56,
+          "end": 2.52,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "lean",
+          "start": 5.4,
+          "end": 7.4,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "tilt",
+          "start": 9.52,
+          "end": 13.84,
+          "shown_s": 1.68,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "hand",
+          "start": 19.04,
+          "end": 19.84,
+          "shown_s": 0.16,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 19.92,
+          "end": 21.76,
+          "shown_s": 0.56,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 20.36,
+          "end": 21.44,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "hand",
+          "start": 23.28,
+          "end": 23.92,
+          "shown_s": 0.64,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 24.84,
+          "end": 25.64,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 35.6,
+          "end": 36.68,
+          "shown_s": 1.08,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "down",
+          "start": 46.2,
+          "end": 47.0,
+          "shown_s": 0.8,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 48.08,
+          "end": 49.48,
+          "shown_s": 1.4,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 69.84,
+          "end": 72.48,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 79.88,
+          "end": 81.0,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 83.88,
+          "end": 85.84,
+          "shown_s": 1.96,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "lift",
+          "start": 90.44,
+          "end": 92.96,
+          "shown_s": 2.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 93.12,
+          "end": 93.88,
+          "shown_s": 0.76,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 93.88,
+          "end": 95.52,
+          "shown_s": 1.64,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        }
+      ],
+      "nod_total": 0,
+      "nod_hits": 0,
+      "nod_events": [],
+      "speaker": {
+        "solo_s": 76.5,
+        "correct_s": 76.02,
+        "wrong_s": 0.06,
+        "unknown_s": 0.42,
+        "pct": 99.37
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 12.02,
+          "correct_s": 11.96,
+          "wrong_s": 0.06,
+          "unknown_s": 0.0,
+          "pct": 99.5
+        },
+        "B": {
+          "solo_s": 33.48,
+          "correct_s": 33.06,
+          "wrong_s": 0.0,
+          "unknown_s": 0.42,
+          "pct": 98.75
+        },
+        "C": {
+          "solo_s": 14.64,
+          "correct_s": 14.64,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "D": {
+          "solo_s": 16.36,
+          "correct_s": 16.36,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "full_reactions": 10,
+      "padded_reactions": 8,
+      "cuts": 16,
+      "inside_turn": 5,
+      "brief": [
+        {
+          "agent": "D",
+          "start": 17.52,
+          "end": 18.7,
+          "recognized": {
+            "solo_s": 1.18,
+            "correct_s": 1.18,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.18,
+            "correct_s": 1.18,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        }
+      ],
+      "brief_hits": 1,
+      "brief_total": 1,
+      "interrupted": {
+        "solo_s": 76.5,
+        "correct_s": 75.72,
+        "wrong_s": 0.06,
+        "unknown_s": 0.72,
+        "pct": 98.98
+      }
+    }
+  },
+  "ami": {
+    "before": {
+      "duration_s": 80.0,
+      "eligible_s": 54.82,
+      "matched_s": 41.05,
+      "matched_pct": 74.88,
+      "all_solo_s": 54.82,
+      "all_solo_pct": 74.88,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 1.39,
+      "each": {
+        "B": {
+          "eligible_s": 45.12,
+          "matched_s": 32.53,
+          "matched_pct": 72.1
+        },
+        "C": {
+          "eligible_s": 6.72,
+          "matched_s": 6.62,
+          "matched_pct": 98.51
+        },
+        "D": {
+          "eligible_s": 2.98,
+          "matched_s": 1.9,
+          "matched_pct": 63.76
+        }
+      },
+      "closeup_s": 80.0,
+      "longest_s": 12.0,
+      "runs": 13,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 21.36,
+      "overlap_s": 2.43,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 15.16,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 15.16,
+      "head_missing_s": 0.0,
+      "when_blocked_speaks": {
+        "listener_s": 1.39,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 1.39,
+        "head_missing_s": 0.0
+      },
+      "reaction_total": 11,
+      "reaction_hits": 3,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 5.6,
+          "end": 6.56,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 9.92,
+          "end": 10.64,
+          "shown_s": 0.72,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "nod",
+          "start": 13.72,
+          "end": 13.76,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 29.88,
+          "end": 31.32,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "look_up",
+          "start": 37.16,
+          "end": 38.44,
+          "shown_s": 1.28,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 39.32,
+          "end": 40.6,
+          "shown_s": 1.28,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 40.88,
+          "end": 42.24,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 61.56,
+          "end": 63.44,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 66.4,
+          "end": 71.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 74.48,
+          "end": 76.48,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 75.08,
+          "end": 76.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        }
+      ],
+      "nod_total": 3,
+      "nod_hits": 1,
+      "nod_events": [
+        {
+          "agent": "C",
+          "start": 9.92,
+          "end": 10.64,
+          "shown_s": 0.72,
+          "hit": true
+        },
+        {
+          "agent": "B",
+          "start": 13.72,
+          "end": 13.76,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "D",
+          "start": 75.08,
+          "end": 76.08,
+          "shown_s": 0,
+          "hit": false
+        }
+      ],
+      "speaker": {
+        "solo_s": 56.21,
+        "correct_s": 48.59,
+        "wrong_s": 4.06,
+        "unknown_s": 3.56,
+        "pct": 86.44
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 1.39,
+          "correct_s": 1.17,
+          "wrong_s": 0.22,
+          "unknown_s": 0.0,
+          "pct": 84.17
+        },
+        "B": {
+          "solo_s": 45.12,
+          "correct_s": 38.11,
+          "wrong_s": 3.46,
+          "unknown_s": 3.55,
+          "pct": 84.46
+        },
+        "C": {
+          "solo_s": 6.72,
+          "correct_s": 6.61,
+          "wrong_s": 0.1,
+          "unknown_s": 0.01,
+          "pct": 98.36
+        },
+        "D": {
+          "solo_s": 2.98,
+          "correct_s": 2.7,
+          "wrong_s": 0.28,
+          "unknown_s": 0.0,
+          "pct": 90.6
+        }
+      },
+      "occluded": {
+        "solo_s": 5.48,
+        "correct_s": 5.47,
+        "wrong_s": 0.0,
+        "unknown_s": 0.01,
+        "pct": 99.82
+      },
+      "profile": {
+        "solo_s": 9.95,
+        "correct_s": 6.79,
+        "wrong_s": 2.01,
+        "unknown_s": 1.15,
+        "pct": 68.24
+      },
+      "full_reactions": 3,
+      "padded_reactions": 3,
+      "cuts": 12,
+      "inside_turn": 4,
+      "brief": [
+        {
+          "agent": "C",
+          "start": 20.58,
+          "end": 21.52,
+          "recognized": {
+            "solo_s": 0.94,
+            "correct_s": 0.94,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 0.94,
+            "correct_s": 0.94,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        },
+        {
+          "agent": "C",
+          "start": 26.3,
+          "end": 28.26,
+          "recognized": {
+            "solo_s": 1.96,
+            "correct_s": 1.86,
+            "wrong_s": 0.1,
+            "unknown_s": 0.0,
+            "pct": 94.9
+          },
+          "shown": {
+            "solo_s": 1.96,
+            "correct_s": 1.86,
+            "wrong_s": 0.1,
+            "unknown_s": 0.0,
+            "pct": 94.9
+          }
+        },
+        {
+          "agent": "D",
+          "start": 34.34,
+          "end": 36.3,
+          "recognized": {
+            "solo_s": 1.96,
+            "correct_s": 1.9,
+            "wrong_s": 0.06,
+            "unknown_s": 0.0,
+            "pct": 96.94
+          },
+          "shown": {
+            "solo_s": 1.96,
+            "correct_s": 1.9,
+            "wrong_s": 0.06,
+            "unknown_s": 0.0,
+            "pct": 96.94
+          }
+        },
+        {
+          "agent": "D",
+          "start": 39.84,
+          "end": 40.86,
+          "recognized": {
+            "solo_s": 1.02,
+            "correct_s": 0.8,
+            "wrong_s": 0.22,
+            "unknown_s": 0.0,
+            "pct": 78.43
+          },
+          "shown": {
+            "solo_s": 1.02,
+            "correct_s": 0.0,
+            "wrong_s": 1.02,
+            "unknown_s": 0.0,
+            "pct": 0.0
+          }
+        }
+      ],
+      "brief_hits": 3,
+      "brief_total": 4,
+      "interrupted": {
+        "solo_s": 56.21,
+        "correct_s": 41.97,
+        "wrong_s": 4.75,
+        "unknown_s": 9.49,
+        "pct": 74.67
+      }
+    },
+    "after": {
+      "duration_s": 80.0,
+      "eligible_s": 54.82,
+      "matched_s": 41.05,
+      "matched_pct": 74.88,
+      "all_solo_s": 54.82,
+      "all_solo_pct": 74.88,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 1.39,
+      "each": {
+        "B": {
+          "eligible_s": 45.12,
+          "matched_s": 32.53,
+          "matched_pct": 72.1
+        },
+        "C": {
+          "eligible_s": 6.72,
+          "matched_s": 6.62,
+          "matched_pct": 98.51
+        },
+        "D": {
+          "eligible_s": 2.98,
+          "matched_s": 1.9,
+          "matched_pct": 63.76
+        }
+      },
+      "closeup_s": 80.0,
+      "longest_s": 12.0,
+      "runs": 13,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 21.36,
+      "overlap_s": 2.43,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 15.16,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 15.16,
+      "head_missing_s": 0.0,
+      "when_blocked_speaks": {
+        "listener_s": 1.39,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 1.39,
+        "head_missing_s": 0.0
+      },
+      "reaction_total": 11,
+      "reaction_hits": 3,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 5.6,
+          "end": 6.56,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 9.92,
+          "end": 10.64,
+          "shown_s": 0.72,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "nod",
+          "start": 13.72,
+          "end": 13.76,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 29.88,
+          "end": 31.32,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "look_up",
+          "start": 37.16,
+          "end": 38.44,
+          "shown_s": 1.28,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 39.32,
+          "end": 40.6,
+          "shown_s": 1.28,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 40.88,
+          "end": 42.24,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 61.56,
+          "end": 63.44,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 66.4,
+          "end": 71.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 74.48,
+          "end": 76.48,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 75.08,
+          "end": 76.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        }
+      ],
+      "nod_total": 3,
+      "nod_hits": 1,
+      "nod_events": [
+        {
+          "agent": "C",
+          "start": 9.92,
+          "end": 10.64,
+          "shown_s": 0.72,
+          "hit": true
+        },
+        {
+          "agent": "B",
+          "start": 13.72,
+          "end": 13.76,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "D",
+          "start": 75.08,
+          "end": 76.08,
+          "shown_s": 0,
+          "hit": false
+        }
+      ],
+      "speaker": {
+        "solo_s": 56.21,
+        "correct_s": 48.59,
+        "wrong_s": 4.06,
+        "unknown_s": 3.56,
+        "pct": 86.44
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 1.39,
+          "correct_s": 1.17,
+          "wrong_s": 0.22,
+          "unknown_s": 0.0,
+          "pct": 84.17
+        },
+        "B": {
+          "solo_s": 45.12,
+          "correct_s": 38.11,
+          "wrong_s": 3.46,
+          "unknown_s": 3.55,
+          "pct": 84.46
+        },
+        "C": {
+          "solo_s": 6.72,
+          "correct_s": 6.61,
+          "wrong_s": 0.1,
+          "unknown_s": 0.01,
+          "pct": 98.36
+        },
+        "D": {
+          "solo_s": 2.98,
+          "correct_s": 2.7,
+          "wrong_s": 0.28,
+          "unknown_s": 0.0,
+          "pct": 90.6
+        }
+      },
+      "occluded": {
+        "solo_s": 5.48,
+        "correct_s": 5.47,
+        "wrong_s": 0.0,
+        "unknown_s": 0.01,
+        "pct": 99.82
+      },
+      "profile": {
+        "solo_s": 9.95,
+        "correct_s": 6.79,
+        "wrong_s": 2.01,
+        "unknown_s": 1.15,
+        "pct": 68.24
+      },
+      "full_reactions": 3,
+      "padded_reactions": 3,
+      "cuts": 12,
+      "inside_turn": 4,
+      "brief": [
+        {
+          "agent": "C",
+          "start": 20.58,
+          "end": 21.52,
+          "recognized": {
+            "solo_s": 0.94,
+            "correct_s": 0.94,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 0.94,
+            "correct_s": 0.94,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        },
+        {
+          "agent": "C",
+          "start": 26.3,
+          "end": 28.26,
+          "recognized": {
+            "solo_s": 1.96,
+            "correct_s": 1.86,
+            "wrong_s": 0.1,
+            "unknown_s": 0.0,
+            "pct": 94.9
+          },
+          "shown": {
+            "solo_s": 1.96,
+            "correct_s": 1.86,
+            "wrong_s": 0.1,
+            "unknown_s": 0.0,
+            "pct": 94.9
+          }
+        },
+        {
+          "agent": "D",
+          "start": 34.34,
+          "end": 36.3,
+          "recognized": {
+            "solo_s": 1.96,
+            "correct_s": 1.9,
+            "wrong_s": 0.06,
+            "unknown_s": 0.0,
+            "pct": 96.94
+          },
+          "shown": {
+            "solo_s": 1.96,
+            "correct_s": 1.9,
+            "wrong_s": 0.06,
+            "unknown_s": 0.0,
+            "pct": 96.94
+          }
+        },
+        {
+          "agent": "D",
+          "start": 39.84,
+          "end": 40.86,
+          "recognized": {
+            "solo_s": 1.02,
+            "correct_s": 0.8,
+            "wrong_s": 0.22,
+            "unknown_s": 0.0,
+            "pct": 78.43
+          },
+          "shown": {
+            "solo_s": 1.02,
+            "correct_s": 0.0,
+            "wrong_s": 1.02,
+            "unknown_s": 0.0,
+            "pct": 0.0
+          }
+        }
+      ],
+      "brief_hits": 3,
+      "brief_total": 4,
+      "interrupted": {
+        "solo_s": 56.21,
+        "correct_s": 41.97,
+        "wrong_s": 4.75,
+        "unknown_s": 9.49,
+        "pct": 74.67
+      }
+    }
+  },
+  "panel": {
+    "before": {
+      "duration_s": 96,
+      "eligible_s": 66.88,
+      "matched_s": 56.02,
+      "matched_pct": 83.76,
+      "all_solo_s": 66.88,
+      "all_solo_pct": 83.76,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 10.98,
+      "each": {
+        "B": {
+          "eligible_s": 1.58,
+          "matched_s": 1.58,
+          "matched_pct": 100.0
+        },
+        "C": {
+          "eligible_s": 31.18,
+          "matched_s": 27.52,
+          "matched_pct": 88.26
+        },
+        "D": {
+          "eligible_s": 34.12,
+          "matched_s": 26.92,
+          "matched_pct": 78.9
+        }
+      },
+      "closeup_s": 96.0,
+      "longest_s": 12.0,
+      "runs": 14,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 18.14,
+      "overlap_s": 0,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 21.84,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 21.84,
+      "head_missing_s": 10.94,
+      "when_blocked_speaks": {
+        "listener_s": 10.98,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 10.98,
+        "head_missing_s": 5.92
+      },
+      "reaction_total": 17,
+      "reaction_hits": 8,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 5.6,
+          "end": 6.68,
+          "shown_s": 1.08,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 6.88,
+          "end": 10.12,
+          "shown_s": 3.24,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 12.28,
+          "end": 13.52,
+          "shown_s": 1.24,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 12.84,
+          "end": 15.0,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 13.4,
+          "end": 15.04,
+          "shown_s": 1.44,
+          "hit": true,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 24.08,
+          "end": 25.24,
+          "shown_s": 1.16,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 29.28,
+          "end": 33.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 34.6,
+          "end": 35.96,
+          "shown_s": 1.36,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 40.92,
+          "end": 43.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "lift",
+          "start": 45.52,
+          "end": 46.36,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 50.8,
+          "end": 51.92,
+          "shown_s": 1.12,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 64.64,
+          "end": 65.6,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 71.72,
+          "end": 73.6,
+          "shown_s": 1.88,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 76.24,
+          "end": 78.2,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 77.2,
+          "end": 77.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 77.0,
+          "end": 78.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 81.32,
+          "end": 85.52,
+          "shown_s": 0.32,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        }
+      ],
+      "nod_total": 5,
+      "nod_hits": 2,
+      "nod_events": [
+        {
+          "agent": "C",
+          "start": 24.08,
+          "end": 25.24,
+          "shown_s": 1.16,
+          "hit": true
+        },
+        {
+          "agent": "C",
+          "start": 29.28,
+          "end": 33.08,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "C",
+          "start": 34.6,
+          "end": 35.96,
+          "shown_s": 1.36,
+          "hit": true
+        },
+        {
+          "agent": "D",
+          "start": 77.2,
+          "end": 77.8,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "D",
+          "start": 81.32,
+          "end": 85.52,
+          "shown_s": 0.32,
+          "hit": false
+        }
+      ],
+      "speaker": {
+        "solo_s": 77.86,
+        "correct_s": 66.82,
+        "wrong_s": 4.86,
+        "unknown_s": 6.18,
+        "pct": 85.82
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 10.98,
+          "correct_s": 0.0,
+          "wrong_s": 4.86,
+          "unknown_s": 6.12,
+          "pct": 0.0
+        },
+        "B": {
+          "solo_s": 1.58,
+          "correct_s": 1.58,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "C": {
+          "solo_s": 31.18,
+          "correct_s": 31.18,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "D": {
+          "solo_s": 34.12,
+          "correct_s": 34.06,
+          "wrong_s": 0.0,
+          "unknown_s": 0.06,
+          "pct": 99.82
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "full_reactions": 7,
+      "padded_reactions": 5,
+      "cuts": 13,
+      "inside_turn": 5,
+      "brief": [
+        {
+          "agent": "B",
+          "start": 59.38,
+          "end": 61.84,
+          "recognized": {
+            "solo_s": 1.58,
+            "correct_s": 1.58,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.58,
+            "correct_s": 1.58,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        }
+      ],
+      "brief_hits": 1,
+      "brief_total": 1,
+      "interrupted": {
+        "solo_s": 77.86,
+        "correct_s": 65.62,
+        "wrong_s": 1.66,
+        "unknown_s": 10.58,
+        "pct": 84.28
+      }
+    },
+    "after": {
+      "duration_s": 96,
+      "eligible_s": 66.88,
+      "matched_s": 56.02,
+      "matched_pct": 83.76,
+      "all_solo_s": 66.88,
+      "all_solo_pct": 83.76,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 10.98,
+      "each": {
+        "B": {
+          "eligible_s": 1.58,
+          "matched_s": 1.58,
+          "matched_pct": 100.0
+        },
+        "C": {
+          "eligible_s": 31.18,
+          "matched_s": 27.52,
+          "matched_pct": 88.26
+        },
+        "D": {
+          "eligible_s": 34.12,
+          "matched_s": 26.92,
+          "matched_pct": 78.9
+        }
+      },
+      "closeup_s": 96.0,
+      "longest_s": 12.0,
+      "runs": 14,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 18.14,
+      "overlap_s": 0,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 21.84,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 21.84,
+      "head_missing_s": 10.94,
+      "when_blocked_speaks": {
+        "listener_s": 10.98,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 10.98,
+        "head_missing_s": 5.92
+      },
+      "reaction_total": 17,
+      "reaction_hits": 8,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 5.6,
+          "end": 6.68,
+          "shown_s": 1.08,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 6.88,
+          "end": 10.12,
+          "shown_s": 3.24,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 12.28,
+          "end": 13.52,
+          "shown_s": 1.24,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 12.84,
+          "end": 15.0,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 13.4,
+          "end": 15.04,
+          "shown_s": 1.44,
+          "hit": true,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 24.08,
+          "end": 25.24,
+          "shown_s": 1.16,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 29.28,
+          "end": 33.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "nod",
+          "start": 34.6,
+          "end": 35.96,
+          "shown_s": 1.36,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 40.92,
+          "end": 43.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "lift",
+          "start": 45.52,
+          "end": 46.36,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 50.8,
+          "end": 51.92,
+          "shown_s": 1.12,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 64.64,
+          "end": 65.6,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 71.72,
+          "end": 73.6,
+          "shown_s": 1.88,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 76.24,
+          "end": 78.2,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 77.2,
+          "end": 77.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 77.0,
+          "end": 78.8,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "nod",
+          "start": 81.32,
+          "end": 85.52,
+          "shown_s": 0.32,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        }
+      ],
+      "nod_total": 5,
+      "nod_hits": 2,
+      "nod_events": [
+        {
+          "agent": "C",
+          "start": 24.08,
+          "end": 25.24,
+          "shown_s": 1.16,
+          "hit": true
+        },
+        {
+          "agent": "C",
+          "start": 29.28,
+          "end": 33.08,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "C",
+          "start": 34.6,
+          "end": 35.96,
+          "shown_s": 1.36,
+          "hit": true
+        },
+        {
+          "agent": "D",
+          "start": 77.2,
+          "end": 77.8,
+          "shown_s": 0,
+          "hit": false
+        },
+        {
+          "agent": "D",
+          "start": 81.32,
+          "end": 85.52,
+          "shown_s": 0.32,
+          "hit": false
+        }
+      ],
+      "speaker": {
+        "solo_s": 77.86,
+        "correct_s": 77.8,
+        "wrong_s": 0.0,
+        "unknown_s": 0.06,
+        "pct": 99.92
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 10.98,
+          "correct_s": 10.98,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "B": {
+          "solo_s": 1.58,
+          "correct_s": 1.58,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "C": {
+          "solo_s": 31.18,
+          "correct_s": 31.18,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "D": {
+          "solo_s": 34.12,
+          "correct_s": 34.06,
+          "wrong_s": 0.0,
+          "unknown_s": 0.06,
+          "pct": 99.82
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "full_reactions": 7,
+      "padded_reactions": 5,
+      "cuts": 13,
+      "inside_turn": 5,
+      "brief": [
+        {
+          "agent": "B",
+          "start": 59.38,
+          "end": 61.84,
+          "recognized": {
+            "solo_s": 1.58,
+            "correct_s": 1.58,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.58,
+            "correct_s": 1.58,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        }
+      ],
+      "brief_hits": 1,
+      "brief_total": 1,
+      "interrupted": {
+        "solo_s": 77.86,
+        "correct_s": 76.6,
+        "wrong_s": 0.0,
+        "unknown_s": 1.26,
+        "pct": 98.38
+      }
+    }
+  },
+  "de": {
+    "before": {
+      "duration_s": 84,
+      "eligible_s": 38.15,
+      "matched_s": 33.48,
+      "matched_pct": 87.76,
+      "all_solo_s": 38.15,
+      "all_solo_pct": 87.76,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 30.91,
+      "each": {
+        "B": {
+          "eligible_s": 9.46,
+          "matched_s": 6.77,
+          "matched_pct": 71.56
+        },
+        "C": {
+          "eligible_s": 19.32,
+          "matched_s": 17.34,
+          "matched_pct": 89.75
+        },
+        "D": {
+          "eligible_s": 9.37,
+          "matched_s": 9.37,
+          "matched_pct": 100.0
+        }
+      },
+      "closeup_s": 84.0,
+      "longest_s": 11.2,
+      "runs": 12,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 14.88,
+      "overlap_s": 0.06,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 35.58,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 35.58,
+      "head_missing_s": 30.51,
+      "when_blocked_speaks": {
+        "listener_s": 30.91,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 30.91,
+        "head_missing_s": 28.18
+      },
+      "reaction_total": 25,
+      "reaction_hits": 8,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 0.72,
+          "end": 1.72,
+          "shown_s": 1.0,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 1.8,
+          "end": 2.52,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 2.52,
+          "end": 4.12,
+          "shown_s": 1.6,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 8.6,
+          "end": 9.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 9.36,
+          "end": 10.56,
+          "shown_s": 1.2,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 20.92,
+          "end": 22.44,
+          "shown_s": 1.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 22.4,
+          "end": 22.96,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 25.36,
+          "end": 26.04,
+          "shown_s": 0.44,
+          "hit": true,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 38.52,
+          "end": 39.12,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 40.44,
+          "end": 41.12,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 45.64,
+          "end": 46.56,
+          "shown_s": 0.16,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 46.48,
+          "end": 48.4,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 47.6,
+          "end": 49.2,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 54.12,
+          "end": 54.88,
+          "shown_s": 0.28,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 54.36,
+          "end": 55.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 55.64,
+          "end": 57.68,
+          "shown_s": 0.76,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 65.36,
+          "end": 66.32,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 66.32,
+          "end": 66.92,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 66.44,
+          "end": 67.28,
+          "shown_s": 0.84,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 67.48,
+          "end": 69.76,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 67.72,
+          "end": 68.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 72.28,
+          "end": 73.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 72.76,
+          "end": 73.84,
+          "shown_s": 0.04,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 78.44,
+          "end": 79.2,
+          "shown_s": 0.76,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 83.28,
+          "end": 83.92,
+          "shown_s": 0.64,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        }
+      ],
+      "nod_total": 0,
+      "nod_hits": 0,
+      "nod_events": [],
+      "speaker": {
+        "solo_s": 69.06,
+        "correct_s": 68.23,
+        "wrong_s": 0.83,
+        "unknown_s": 0.0,
+        "pct": 98.8
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 30.91,
+          "correct_s": 30.56,
+          "wrong_s": 0.35,
+          "unknown_s": 0.0,
+          "pct": 98.87
+        },
+        "B": {
+          "solo_s": 9.46,
+          "correct_s": 8.98,
+          "wrong_s": 0.48,
+          "unknown_s": 0.0,
+          "pct": 94.93
+        },
+        "C": {
+          "solo_s": 19.32,
+          "correct_s": 19.32,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "D": {
+          "solo_s": 9.37,
+          "correct_s": 9.37,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 22.72,
+        "correct_s": 22.68,
+        "wrong_s": 0.04,
+        "unknown_s": 0.0,
+        "pct": 99.82
+      },
+      "full_reactions": 7,
+      "padded_reactions": 6,
+      "cuts": 11,
+      "inside_turn": 2,
+      "brief": [
+        {
+          "agent": "C",
+          "start": 38.76,
+          "end": 39.85,
+          "recognized": {
+            "solo_s": 1.09,
+            "correct_s": 1.09,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.09,
+            "correct_s": 1.09,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        },
+        {
+          "agent": "B",
+          "start": 54.23,
+          "end": 55.53,
+          "recognized": {
+            "solo_s": 1.3,
+            "correct_s": 1.13,
+            "wrong_s": 0.17,
+            "unknown_s": 0.0,
+            "pct": 86.92
+          },
+          "shown": {
+            "solo_s": 1.3,
+            "correct_s": 1.13,
+            "wrong_s": 0.17,
+            "unknown_s": 0.0,
+            "pct": 86.92
+          }
+        }
+      ],
+      "brief_hits": 2,
+      "brief_total": 2,
+      "interrupted": {
+        "solo_s": 69.06,
+        "correct_s": 67.63,
+        "wrong_s": 0.69,
+        "unknown_s": 0.74,
+        "pct": 97.93
+      }
+    },
+    "after": {
+      "duration_s": 84,
+      "eligible_s": 38.15,
+      "matched_s": 33.48,
+      "matched_pct": 87.76,
+      "all_solo_s": 38.15,
+      "all_solo_pct": 87.76,
+      "solo_off_camera_s": 0.0,
+      "blocked_solo_s": 30.91,
+      "each": {
+        "B": {
+          "eligible_s": 9.46,
+          "matched_s": 6.77,
+          "matched_pct": 71.56
+        },
+        "C": {
+          "eligible_s": 19.32,
+          "matched_s": 17.34,
+          "matched_pct": 89.75
+        },
+        "D": {
+          "eligible_s": 9.37,
+          "matched_s": 9.37,
+          "matched_pct": 100.0
+        }
+      },
+      "closeup_s": 84.0,
+      "longest_s": 11.2,
+      "runs": 12,
+      "runs_over_12s": 0,
+      "runs_under_2s": 0,
+      "no_word_s": 14.88,
+      "overlap_s": 0.06,
+      "cut_gap_s": 0,
+      "non_closeup_s": 0,
+      "shown_off_camera_s": 0,
+      "blocked_closeup_s": 0,
+      "listener_s": 35.58,
+      "gaze_known_s": 0,
+      "gazing_at_speaker_s": null,
+      "gazing_pct": null,
+      "gaze_missing_s": 35.58,
+      "head_missing_s": 30.51,
+      "when_blocked_speaks": {
+        "listener_s": 30.91,
+        "gaze_known_s": 0,
+        "gazing_at_speaker_s": null,
+        "gazing_pct": null,
+        "gaze_missing_s": 30.91,
+        "head_missing_s": 28.18
+      },
+      "reaction_total": 25,
+      "reaction_hits": 8,
+      "reaction_events": [
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 0.72,
+          "end": 1.72,
+          "shown_s": 1.0,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 1.8,
+          "end": 2.52,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 2.52,
+          "end": 4.12,
+          "shown_s": 1.6,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 8.6,
+          "end": 9.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 9.36,
+          "end": 10.56,
+          "shown_s": 1.2,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 20.92,
+          "end": 22.44,
+          "shown_s": 1.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 22.4,
+          "end": 22.96,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 25.36,
+          "end": 26.04,
+          "shown_s": 0.44,
+          "hit": true,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 38.52,
+          "end": 39.12,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 40.44,
+          "end": 41.12,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 45.64,
+          "end": 46.56,
+          "shown_s": 0.16,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 46.48,
+          "end": 48.4,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 47.6,
+          "end": 49.2,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 54.12,
+          "end": 54.88,
+          "shown_s": 0.28,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 54.36,
+          "end": 55.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 55.64,
+          "end": 57.68,
+          "shown_s": 0.76,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "smile",
+          "start": 65.36,
+          "end": 66.32,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 66.32,
+          "end": 66.92,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "turn",
+          "start": 66.44,
+          "end": 67.28,
+          "shown_s": 0.84,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "smile",
+          "start": 67.48,
+          "end": 69.76,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 67.72,
+          "end": 68.84,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "C",
+          "form": "turn",
+          "start": 72.28,
+          "end": 73.08,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "D",
+          "form": "smile",
+          "start": 72.76,
+          "end": 73.84,
+          "shown_s": 0.04,
+          "hit": false,
+          "complete": false,
+          "with_context": false
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 78.44,
+          "end": 79.2,
+          "shown_s": 0.76,
+          "hit": true,
+          "complete": true,
+          "with_context": true
+        },
+        {
+          "agent": "B",
+          "form": "turn",
+          "start": 83.28,
+          "end": 83.92,
+          "shown_s": 0.64,
+          "hit": true,
+          "complete": true,
+          "with_context": false
+        }
+      ],
+      "nod_total": 0,
+      "nod_hits": 0,
+      "nod_events": [],
+      "speaker": {
+        "solo_s": 69.06,
+        "correct_s": 68.23,
+        "wrong_s": 0.83,
+        "unknown_s": 0.0,
+        "pct": 98.8
+      },
+      "each_speaker": {
+        "A": {
+          "solo_s": 30.91,
+          "correct_s": 30.56,
+          "wrong_s": 0.35,
+          "unknown_s": 0.0,
+          "pct": 98.87
+        },
+        "B": {
+          "solo_s": 9.46,
+          "correct_s": 8.98,
+          "wrong_s": 0.48,
+          "unknown_s": 0.0,
+          "pct": 94.93
+        },
+        "C": {
+          "solo_s": 19.32,
+          "correct_s": 19.32,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "D": {
+          "solo_s": 9.37,
+          "correct_s": 9.37,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        }
+      },
+      "occluded": {
+        "solo_s": 0,
+        "correct_s": 0.0,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": null
+      },
+      "profile": {
+        "solo_s": 22.72,
+        "correct_s": 22.68,
+        "wrong_s": 0.04,
+        "unknown_s": 0.0,
+        "pct": 99.82
+      },
+      "full_reactions": 7,
+      "padded_reactions": 6,
+      "cuts": 11,
+      "inside_turn": 2,
+      "brief": [
+        {
+          "agent": "C",
+          "start": 38.76,
+          "end": 39.85,
+          "recognized": {
+            "solo_s": 1.09,
+            "correct_s": 1.09,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          },
+          "shown": {
+            "solo_s": 1.09,
+            "correct_s": 1.09,
+            "wrong_s": 0.0,
+            "unknown_s": 0.0,
+            "pct": 100.0
+          }
+        },
+        {
+          "agent": "B",
+          "start": 54.23,
+          "end": 55.53,
+          "recognized": {
+            "solo_s": 1.3,
+            "correct_s": 1.13,
+            "wrong_s": 0.17,
+            "unknown_s": 0.0,
+            "pct": 86.92
+          },
+          "shown": {
+            "solo_s": 1.3,
+            "correct_s": 1.13,
+            "wrong_s": 0.17,
+            "unknown_s": 0.0,
+            "pct": 86.92
+          }
+        }
+      ],
+      "brief_hits": 2,
+      "brief_total": 2,
+      "interrupted": {
+        "solo_s": 69.06,
+        "correct_s": 67.63,
+        "wrong_s": 0.69,
+        "unknown_s": 0.74,
+        "pct": 97.93
+      }
+    }
+  }
+}

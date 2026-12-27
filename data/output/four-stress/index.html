@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>四人实拍 · 自动打码对比｜镜外 ReCut</title>
+<style>
+:root {
+  --bg:#101215; --panel:#1b1e23; --line:#343941; --text:#f1f3f5;
+  --sub:#aeb5bf; --accent:#8eebca; --mono:Consolas,"SFMono-Regular",monospace;
+  color-scheme:dark; font:15px/1.5 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--text); background:var(--bg)}
+main {width:min(1360px, max(930px, calc(266.67vh - 900px)), 95%); margin:0 auto; padding:20px 0}
+button,a {font:inherit; color:inherit; background:none; border:0; cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:0;
+  text-decoration:none; border-radius:8px; transition:background .15s,color .15s;}
+button:hover,a:hover {background:#30363d}
+:focus-visible {outline:2px solid var(--accent); outline-offset:3px}
+svg {width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8;
+  stroke-linecap:round; stroke-linejoin:round; flex:none}
+.defs {position:absolute; width:0; height:0}
+header,.brand,.subjects,.tools,.time,.controls,.chapters,footer {display:flex; align-items:center}
+header {justify-content:space-between; gap:10px; margin-bottom:15px}
+.brand {gap:11px}
+.brand strong {font-size:18px; letter-spacing:.015em}
+.brand svg {width:30px; height:30px; color:var(--accent)}
+.brand h1 {font-size:15px; font-weight:500; color:var(--sub); border-left:1px solid var(--line); margin:0 0 0 6px; padding-left:17px}
+#open {font-size:13px; border:1px solid #3a4149; padding:7px 12px; color:#e1e7eb}
+#open svg {width:16px; height:16px}
+.subjects {justify-content:space-between; gap:12px; margin-bottom:15px}
+.subjects nav {display:flex; gap:6px}
+nav button {border:1px solid transparent; padding:8px 15px; color:var(--sub); font-weight:550}
+nav button[aria-pressed="true"] {background:#1c332e; border-color:#519479; color:#bcfae6}
+nav svg {fill:var(--shirt); width:21px; height:21px; stroke:#ffffff99; stroke-width:.9}
+.tip {color:var(--sub); font-size:13px}
+.player {background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+  box-shadow:0 12px 32px #0002}
+.stage {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px;
+  position:relative; background:#303741; cursor:pointer; user-select:none}
+figure {position:relative; margin:0; background:#080a0c; aspect-ratio:4/3}
+video {display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:contain}
+figcaption {display:flex; align-items:center; gap:8px; position:absolute; top:13px; left:13px;
+  background:#0c1014e8; color:white; border-radius:6px; padding:4px 10px;
+  font-size:14px; font-weight:600; pointer-events:none}
+figcaption::before {content:""; display:block; width:7px; height:7px; border-radius:50%; background:#b7bec8}
+figure+figure figcaption {color:var(--accent)}
+figure+figure figcaption::before {background:currentColor}
+#notice {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  color:var(--text); border-radius:9px; background:#11171cee; padding:9px 17px; text-align:center;
+  max-width:90%; width:max-content; pointer-events:none}
+#notice:empty {display:none}
+.controls {padding:11px 16px; gap:13px}
+.controls button {width:36px; height:36px; flex:none}
+#play {background:var(--accent); color:#11231e; border-radius:50%; width:39px; height:39px}
+#play:hover {background:#b8ffe4}
+#play svg {fill:currentColor; width:19px; height:19px}
+.tools {gap:4px}
+.time {gap:8px; font:14px var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap}
+.time span {color:var(--sub)}
+.track {flex:1; min-width:80px; position:relative}
+input[type=range] {display:block; margin:0; width:100%; height:32px; cursor:pointer; appearance:none;
+  background:transparent; --pct:0%; --bar:linear-gradient(to right,var(--accent) 0 var(--pct),#4a515b var(--pct) 100%)}
+input[type=range]::-webkit-slider-runnable-track {height:5px; background:var(--bar); border-radius:8px}
+input[type=range]::-moz-range-track {height:5px; background:var(--bar); border-radius:8px}
+input[type=range]::-webkit-slider-thumb {appearance:none; height:14px; width:14px; margin-top:-4.5px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 2px #10231e66}
+input[type=range]::-moz-range-thumb {height:14px; width:14px; border:0; border-radius:50%; background:var(--accent)}
+#ticks {position:absolute; inset:0 7px; pointer-events:none}
+#ticks i {position:absolute; bottom:1px; height:5px; width:2px; background:#a0b7b1}
+.chapters {margin:18px 0 15px; gap:10px; flex-wrap:wrap}
+h2 {font-size:14px; font-weight:500; margin:0 5px 0 0; color:var(--sub)}
+.chapters button {background:#1b1f24; border:1px solid var(--line); padding:8px 13px; font-size:14px}
+.chapters button:hover {background:#28302f; border-color:#416258}
+.chapters button span {font:14px var(--mono); color:var(--accent)}
+footer {border-top:1px solid #292d34; padding-top:13px; justify-content:space-between; gap:8px; color:var(--sub); font-size:12px}
+footer strong {color:#d9c4a0; font-weight:400}
+@media(max-width:900px) {
+  .tip {display:none}
+  nav button {font-size:14px; padding:7px 11px}
+  footer {align-items:flex-start; flex-direction:column}
+  .controls {padding:9px; gap:6px}
+}
+@media(max-width:679px) {
+  main {padding:11px 0; max-width:490px}
+  .brand {gap:6px}
+  .brand strong {font-size:14px}
+  .brand svg {width:22px; height:22px}
+  .brand h1 {font-size:13px; margin:0; padding-left:7px}
+  .brand h1 span {display:none}
+  #open {padding:7px; gap:3px; font-size:12px}
+  header,.subjects {margin-bottom:9px}
+  .subjects nav {width:100%; gap:2px}
+  nav button {font-size:12px; gap:4px; padding:7px 0; flex:1}
+  nav svg {width:16px; height:16px}
+  .stage {grid-template-columns:1fr}
+  figcaption {top:7px; left:7px; font-size:12px; padding:3px 7px}
+  .controls {flex-wrap:wrap; padding:3px 10px 8px}
+  .track {order:-1; flex:1 0 100%}
+  .time {margin-right:auto; font-size:13px}
+  .tools {gap:0}
+  .chapters {margin:10px 0; gap:6px}
+  .chapters button {font-size:12px; padding:7px; gap:4px}
+  .chapters button span {font-size:12px}
+  h2 {font-size:13px}
+}
+@media(max-width:380px) {
+  .brand strong {display:none}
+  nav button {flex-direction:column}
+  .controls {gap:3px}
+  .controls button {width:31px}
+}
+@media(orientation:landscape) and (max-height:540px) {
+  main {width:min(95%, max(500px, calc(266.67vh - 348px))); max-width:none; padding:6px 0}
+  header {margin-bottom:5px}
+  .brand h1 {display:none}
+  #open {padding:3px 8px}
+  .stage {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls {flex-wrap:nowrap; padding:5px 9px}
+  .track {order:0; flex:1}
+  .subjects {margin-bottom:6px}
+  nav button {padding:5px}
+}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="shirt" viewBox="0 0 24 24"><path d="M8 3 2 6l2 6 3-1v10h10V11l3 1 2-6-6-3a4 4 0 0 1-8 0Z"/></symbol>
+  <symbol id="vest" viewBox="0 0 24 24"><path d="M8 3 5 4l1 5-2 3 1 9h14l1-9-2-3 1-5-3-1-4 6-4-6Z"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><path d="M6 5h3v14H6zM15 5h3v14h-3z"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6M19 6q6 6 0 12"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+  <symbol id="step" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM19 5v14"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true" stroke-width="3"><path d="M12 4H4v9m0 6v9h8m8 0h8v-9m0-6V4h-8M11 23 21 9"/></svg>
+      <strong>镜外 ReCut</strong><h1><span>四人实拍 · </span>自动打码对比</h1>
+    </div>
+    <a id="open" target="_blank" rel="noopener">打开优化版 MP4<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14M9 5H4v15h15v-5"/></svg></a>
+  </header>
+  <div class="subjects">
+    <nav aria-label="选择打码对象"></nav>
+    <span class="tip">切换人物时保留进度　·　空格播放或暂停　·　← → 前后 5 秒</span>
+  </div>
+  <section class="player" aria-label="双画面同步播放">
+    <div class="stage">
+      <figure><video playsinline muted preload="auto"></video><figcaption>优化前</figcaption></figure>
+      <figure><video playsinline preload="auto"></video><figcaption>优化后</figcaption></figure>
+      <div id="notice" role="status" aria-live="polite"></div>
+    </div>
+    <div class="controls">
+      <button id="play" type="button" aria-label="播放"><svg aria-hidden="true"><use href="#go"/></svg></button>
+      <div class="time"><output id="time" aria-live="off">01:07.4</output><span>/</span><span>01:36.0</span></div>
+      <div class="track">
+        <input id="seek" type="range" min="0" max="96" step="0.01" value="67.4" aria-label="同步播放进度">
+        <div id="ticks" aria-hidden="true"></div>
+      </div>
+      <div class="tools">
+        <button id="back" aria-label="上一帧" title="上一帧（逗号键）"><svg style="transform:rotate(180deg)" aria-hidden="true"><use href="#step"/></svg></button>
+        <button id="next" aria-label="下一帧" title="下一帧（句号键）"><svg aria-hidden="true"><use href="#step"/></svg></button>
+        <button id="audio" aria-label="静音"><svg aria-hidden="true"><use href="#sound"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="chapters" aria-label="关键时刻"><h2>重点回看</h2></section>
+  <footer>
+    <strong>仅供本机复核，保留原声，可能漏码或误遮。</strong>
+    <span>素材来自 AMI Meeting Corpus IN1002 · CC BY 4.0 · 已节选、编剪、打码</span>
+  </footer>
+</main>
+<script>
+'use strict';
+const people = [
+  ['p1','深色上衣','#444650',[[0,'走入画面'],[53.6,'他人近景']]],
+  ['p4','绿背心','#819779',[[4,'前景遮挡'],[26.4,'身体前倾'],[82.2,'转向侧面']]],
+  ['p6','米色衬衫','#dcc9a6',[[24,'多人同框'],[67.4,'两人相邻']]],
+  ['p22','蓝衬衫','#7ea3d8',[[24,'四人远景'],[67.4,'起身'],[73,'坐下']]]
+];
+const $ = sel => document.querySelector(sel);
+const before = $('video'), after = $('figure+figure video'), pair = [before,after];
+const play = $('#play'), audio = $('#audio'), seek = $('#seek'), notice = $('#notice');
+let current = '', pos = 67.4, playing = false, dragging = false, failed = false;
+let waiting = false, generation = 0, loop = 0;
+const clamp = n => Math.min(96, Math.max(0,n));
+const pad = n => String(n).padStart(2,'0');
+function stamp(n) {
+  const tenths = Math.floor(n * 10 + 0.00001);
+  return pad(Math.floor(tenths/600)) + ':' + pad(Math.floor(tenths/10)%60) + '.' + tenths%10;
+}
+function display(n) {
+  pos = clamp(n);
+  $('#time').value = stamp(pos);
+  seek.value = pos;
+  seek.setAttribute('aria-valuetext',stamp(pos));
+  seek.style.setProperty('--pct', (100*pos/96)+'%');
+}
+function icon(button, name, text) {
+  button.querySelector('use').setAttribute('href','#'+name);
+  button.title = text;
+  button.setAttribute('aria-label',text);
+}
+function refresh() {
+  icon(play,playing?'stop':'go',playing?'暂停':'播放');
+  icon(audio,after.muted?'mute':'sound',after.muted?'开启优化版原声':'静音，仅优化版播放原声');
+}
+function pausePair() {
+  ++generation;
+  cancelAnimationFrame(loop);
+  for (const v of pair) v.pause();
+  before.playbackRate = 1;
+}
+// Only the optimized video supplies audio and advances the displayed time.
+function sync() {
+  if (!playing || waiting || dragging || failed) return;
+  const t = after.currentTime;
+  display(t);
+  const d = t - before.currentTime;
+  if (Math.abs(d) > .085 && !before.seeking) {
+    before.currentTime = t;
+    before.playbackRate = 1;
+  } else {
+    before.playbackRate = Math.abs(d) < .018 ? 1 : 1 + Math.sign(d)*.045;
+  }
+  loop = requestAnimationFrame(sync);
+}
+function start() {
+  if (!playing || waiting || dragging || failed) return;
+  const token = ++generation;
+  before.muted = true;
+  Promise.all(pair.map(v => v.play())).then(() => {
+    if (token !== generation) return;
+    notice.textContent = '';
+    cancelAnimationFrame(loop);
+    sync();
+  }).catch(() => {
+    if (token !== generation || failed) return;
+    pausePair();
+    playing = false;
+    notice.textContent = '播放已暂停，请再按一次播放键。';
+    refresh();
+  });
+}
+function settle() {
+  if (!waiting || failed || pair.some(v => v.readyState < 1)) return;
+  for (const v of pair) {
+    if (v.seeking) return;
+    if (Math.abs(v.currentTime-pos) > .014) v.currentTime = pos;
+  }
+  if (pair.some(v => v.seeking || v.readyState < 2)) return;
+  waiting = false;
+  notice.textContent = '';
+  start();
+}
+function jump(t) {
+  if (failed) return;
+  pausePair();
+  display(t);
+  waiting = true;
+  settle();
+}
+function toggle() {
+  if (failed) return;
+  playing = !playing;
+  refresh();
+  if (!playing) jump(waiting || dragging ? pos : after.currentTime);
+  else if (pos >= 96 || after.ended) jump(0);
+  else start();
+}
+function frame(step) {
+  playing = false;
+  refresh();
+  jump((Math.floor(pos*30+.00001)+step)/30);
+}
+function choose(person) {
+  const [id,name,,markers] = person;
+  if (id === current && !failed) return;
+  pausePair();
+  current = id;
+  failed = false;
+  waiting = true;
+  display(pos);
+  notice.textContent = '正在同步画面…';
+  $('#open').href = 'after/'+id+'.mp4';
+  $('#open').title = '打开'+name+'优化版 MP4';
+  for (const b of $('nav').children) b.setAttribute('aria-pressed', b.dataset.id === id);
+  $('.chapters').querySelectorAll('button').forEach(b => b.remove());
+  $('#ticks').replaceChildren();
+  for (const [seconds, label] of markers) {
+    const b = document.createElement('button'), time = document.createElement('span');
+    time.textContent = stamp(seconds);
+    b.append(time,label);
+    b.onclick = () => jump(seconds);
+    $('.chapters').append(b);
+    const tick = document.createElement('i');
+    tick.style.left = 100*seconds/96+'%';
+    $('#ticks').append(tick);
+  }
+  for (const v of pair) {
+    v.setAttribute('aria-label', name+(v===after?'优化后':'优化前'));
+    v.src = (v===after?'after/':'before/')+id+'.mp4';
+    v.load();
+  }
+  refresh();
+}
+for (const person of people) {
+  const [id,name,color] = person, b = document.createElement('button');
+  b.innerHTML = '<svg aria-hidden="true"><use href="#'+(id==='p4'?'vest':'shirt')+'"/></svg>';
+  b.append(name);
+  b.dataset.id = id;
+  b.style.setProperty('--shirt', color);
+  b.onclick = () => choose(person);
+  $('nav').append(b);
+}
+for (const v of pair) {
+  for (const e of ['loadedmetadata','loadeddata','canplay','seeked']) v.addEventListener(e,settle);
+  v.addEventListener('error',() => {
+    if (!v.error) return;
+    failed = true;
+    playing = false;
+    pausePair();
+    refresh();
+    notice.textContent = '无法播放 '+v.getAttribute('src')+'。请保留页面与视频子目录的相对位置，并使用 Edge 或 Chrome 打开。';
+  });
+}
+after.onended = () => {
+  if (waiting || !after.ended) return;
+  pausePair();
+  playing = false;
+  display(96);
+  refresh();
+};
+play.onclick = $('.stage').onclick = toggle;
+audio.onclick = () => {after.muted = !after.muted; refresh()};
+$('#back').onclick = () => frame(-1);
+$('#next').onclick = () => frame(1);
+seek.onpointerdown = e => {
+  dragging = true;
+  pausePair();
+  seek.setPointerCapture(e.pointerId);
+};
+seek.oninput = () => jump(Number(seek.value));
+function finishDrag() {
+  if (!dragging) return;
+  dragging = false;
+  jump(pos);
+}
+seek.onlostpointercapture = finishDrag;
+window.addEventListener('pointerup',finishDrag);
+window.addEventListener('pointercancel',finishDrag);
+document.addEventListener('keydown',e => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+  if (e.code === 'Space' && e.target.closest('button,a') && e.target.matches(':focus-visible')) return;
+  switch(e.code) {
+    case 'Space': if (!e.repeat) toggle(); break;
+    case 'ArrowLeft': jump(pos-5); break;
+    case 'ArrowRight': jump(pos+5); break;
+    case 'Comma': frame(-1); break;
+    case 'Period': frame(1); break;
+    case 'KeyM': if (!e.repeat) audio.click(); break;
+    default: return;
+  }
+  e.preventDefault();
+});
+choose(people[3]);
+</script>
+</body>
+</html>

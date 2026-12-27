@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121416"><title>镜外 ReCut · 剪辑工作台</title>
+<link rel="stylesheet" href="/editor.css">
+<link rel="stylesheet" href="/masks.css">
+<link rel="icon" href="/logo.svg">
+<script defer src="/vendor/vue.js"></script><script defer src="/clues.js"></script><script defer src="/mask-motion.js"></script><script defer src="/masks.js"></script><script defer src="/editor.js"></script>
+</head>
+<body>
+<div id="app" v-cloak @keydown.esc="close">
+<header>
+  <div class="brand"><img src="/logo.svg"><b>镜外</b> ReCut</div>
+  <button class="project" @click="library"><i-c n="folder"></i-c>{{p?.name || '我的工程'}}<span class="demo" v-if="isDemo">示例</span><i-c n="down" s="14"></i-c></button>
+  <div class="actions"><span class="local"><i-c n="shield" s="16"></i-c>本地处理</span>
+    <a v-if="demoUrl" :href="demoUrl" class="btn" style="display:inline-flex;align-items:center;color:var(--accent);text-decoration:none" @click="pause">真人演示</a>
+    <button class="btn" @click="begin"><i-c n="plus"></i-c>导入素材</button>
+    <button class="btn accent" @click="askExport" :disabled="!p || saving || !runTime"><i-c n="export"></i-c>导出视频</button>
+  </div>
+</header>
+<main v-if="p">
+<div class="work">
+  <aside class="left pane">
+    <section>
+      <div class="row"><h2><i-c n="people"></i-c>出镜管理</h2><button title="添加人物" aria-label="添加人物" class="ico" @click="rename()"><i-c n="plus"></i-c></button></div>
+      <p class="muted desc">点眼睛避开人物，选打码保留原镜头</p>
+      <button v-if="tracks.length" class="syncLaunch bodyLaunch" @click="showBodies()"><i-c n="people" s="16"></i-c>人物关联 <strong>{{held.size?held.size+' 项受限':reviewTracks.length?reviewTracks.length+' 项待核对':tracks.length+' 条轨迹'}}</strong><i-c n="right" s="14"></i-c></button>
+      <button class="syncLaunch bodyLaunch" @click="showClues" :disabled="saving"><i-c n="shield" s="16"></i-c>声音与文字 <strong>{{clueCount?clueCount+' 条线索':'设置'}}</strong><i-c n="right" s="14"></i-c></button>
+      <label class="ban" v-if="p.settings.blocked.some(id=>!masked(id)) && p.shots.some(s=>s.foreground_margin)"><input type="checkbox" :checked="!p.settings.disable_foreground" :disabled="saving" @change="toggleForeground">避开底角前景</label>
+      <button v-if="distant.length" class="inspectSource" @click="showOther=!showOther">{{showOther?'收起':'查看'}}{{p.focused_gallery?'其他候选及轨迹':'远景及待辨轨迹'}} · {{distant.length}} 条</button>
+      <div class="cast" :class="{many:cast.length>5}">
+        <div v-for="person in cast" :key="person.id" class="person" :class="{off:denied(person.id),masked:masked(person.id)}">
+          <button class="personInfo" @click="findPerson(person.id)" :title="'查看 '+name(person)+' 出现的镜头'">
+            <img v-if="person.thumb" class="avatar" :src="path(person.thumb)"><span v-else class="avatar fake">{{name(person)[0]}}</span>
+            <span class="details"><strong>{{name(person)}}</strong><small v-if="masked(person.id)">{{p.plan.filter(c=>c.mosaic_people?.includes(person.id)).length}} 段打码</small><small v-else>{{countPerson(person.id)}} 个镜头</small></span>
+          </button>
+          <button class="ico rename" title="改名" :aria-label="name(person)+'改名'" @click="rename(person)"><i-c n="pen" s="13"></i-c></button>
+          <button v-if="!denied(person.id)" class="maskNow" title="选择马赛克样式和大小" :aria-label="name(person)+'自动打码'" :disabled="saving" @click="mask.open(person.id)"><i-c n="mosaic" s="13"></i-c>打码</button>
+          <button class="vis" :title="denied(person.id)?'恢复出镜':'禁止出镜'" :aria-label="name(person)+(denied(person.id)?'恢复出镜':'禁止出镜')" :aria-pressed="denied(person.id)" :disabled="saving" @click="togglePerson(person.id)"><i-c :n="denied(person.id)?'hidden':'eye'"></i-c></button>
+          <div v-if="denied(person.id)" class="maskChoice" role="group" :aria-label="name(person)+'的出镜处理方式'">
+            <button :aria-label="name(person)+'自动避开'" :aria-pressed="!masked(person.id)" :disabled="saving" title="换用其他机位，无可用镜头时跳过" @click="setMask(person.id,false)">自动避开</button>
+            <button :aria-label="name(person)+'自动打码'" :aria-pressed="masked(person.id)" :disabled="saving" title="选择样式，跟随人物打马赛克" @click="mask.open(person.id)"><i-c n="mosaic" s="13"></i-c>自动打码</button>
+          </div>
+          <button class="maskAdjust" v-if="masked(person.id)" @click="mask.open(person.id)" :disabled="saving" :aria-label="'调整'+name(person)+'的马赛克'"><i-c n="tune" s="14"></i-c><span>{{mask.summary(person.id)}}</span><b>调整</b><i-c n="right" s="13"></i-c></button>
+        </div>
+        <p class="muted" v-if="!p.people.length">未检出人物。点上方的加号添加人物，再逐个镜头标记。</p>
+      </div>
+      <small v-if="Object.keys(p.settings.overrides).length" class="maskNote">开启打码会重置相关镜头的手动选择，可撤销。</small>
+      <small v-if="p.settings.mosaic.length" class="maskNote">打码仅处理画面。要保留讲话声，导出时选「沿用主片声音」。</small>
+      <p class="warn" v-if="p.warning">{{p.warning}}</p>
+    </section>
+    <section class="mediaSection">
+      <div class="row"><h2><i-c n="film"></i-c>素材库</h2><small>{{p.videos.length}} 段</small></div>
+      <button class="file" v-for="v in p.videos" :key="v.id" @click="pickFile(v)" :class="{chosen:v.id===inspect?.video}" :title="v.name">
+        <img :src="path(first(v).thumb)"><span class="details"><strong>{{v.name}}</strong><small>{{v.role==='main'?'主片':'备用'}} · {{fmt(v.duration)}} · {{v.height}}p</small></span>
+      </button>
+      <button class="syncLaunch" v-if="alternates.length" @click="showSync"><i-c n="swap" s="16"></i-c>机位匹配 <strong>{{linkCount}} / {{mainShots.length}}</strong><i-c n="right" s="14"></i-c></button>
+    </section>
+    <button class="guide" @click="pause();modal='help'"><i-c n="help" s="16"></i-c>使用指南 <i-c n="right" s="14"></i-c></button>
+  </aside>
+  <article class="preview">
+    <div class="row viewbar">
+      <div class="tabs">
+        <button :class="{active:mode==='main'}" @click="changeMode('main')">原片</button>
+        <button :class="{active:mode==='cut'}" @click="changeMode('cut')">重剪预览</button>
+        <button v-if="alternates.length" :class="{active:mode==='alt'}" @click="changeMode('alt')">备用素材</button>
+      </div>
+      <small class="autosave" v-if="mode!=='cut'||saving"><i-c :n="saving?'clock':'check'" s="14"></i-c>{{saving?'保存中':'已保存'}}</small>
+      <small v-else class="reviewCount">{{usingReel?'连续预览 · ':preparing?'正在合成 · ':''}}已复核 {{reviewed.size}} / {{edited.length}}</small>
+    </div>
+    <div class="stage" ref="stage">
+      <div class="aperture" :style="{'--ratio':sourceRatio}">
+        <video ref="player" playsinline preload="auto" :muted="muted || (!usingReel && mode==='cut' && !!(inspect.mute||current?.mute))" :class="{protectedSource:protectedPreview}" :disablepictureinpicture="protectedPreview?'':null" :style="usingReel?{}:cropStyle(activeCrop,pos)" @click="play" @ended="advance" @error="playbackError" v-show="current && !playError"></video>
+        <canvas v-if="protectedPreview && !playError" ref="maskCanvas" class="maskedPreview" :style="usingReel?{}:cropStyle(activeCrop,pos)" @click="play" aria-label="含自动打码的重剪预览"></canvas>
+        <img class="fallback" v-if="playError && current && !activeCrop && !protectedPreview" :src="path(current.thumb)">
+        <div class="trackBox" v-for="box in overlays" :key="box.id" :style="box.style" :class="{denied:denied(box.id)}"><span>{{box.label}} · {{box.kind}}</span></div>
+      </div>
+      <span class="frameAlert" v-if="playError">当前浏览器无法预览此编码，请尝试 Edge 或 Chrome</span>
+      <div v-if="!current" class="nothing">当前没有可播放的镜头</div>
+      <div class="modeBadge" v-if="current"><span></span>{{modeLabel}}　{{pad(index+1)}} / {{pad(playlist.length)}}<b v-if="activeCrop"> · {{activeCrop.foreground?'避开底角前景':'动态裁切'}}</b><b v-if="mode==='cut' && decision?.action==='mosaic'" class="mosaic"> · {{decision.mosaic_full?'全画面打码':'自动打码'}}</b></div>
+      <button v-if="current?.has_positions && mode!=='cut'" class="traceControl" :aria-pressed="showTracks" @click="showTracks=!showTracks"><i-c n="full" s="14"></i-c>{{isDemo?'标注框':'追踪框'}}</button>
+      <small v-if="showTracks && mode!=='cut' && current?.tracking && current.has_positions" class="traceLegend">{{current.bodies?.length?'全身 '+current.bodies.length+' 条 · ':''}}人脸检测 {{current.tracking.direct}} 次{{current.uncertain.length?'　有轨迹中断':''}}</small>
+      <button v-if="mode==='cut' && !muted" class="audioNotice" @click="askExport">预览跟随画面，导出可单独选声音</button>
+    </div>
+    <div class="controls">
+      <input class="scrub" type="range" aria-label="播放进度" min="0" step="0.01" :max="total||1" :value="elapsed" :style="{'--fill':(100*elapsed/(total||1))+'%'}" @input="seek($event.target.valueAsNumber)">
+      <div class="playerRow">
+        <div class="time"><b>{{fmt(elapsed)}}</b> / {{halfSeconds(total)}}</div>
+        <div class="inline transport">
+          <button class="ico" @click="prev" title="上一镜头" aria-label="上一镜头"><i-c n="prev"></i-c></button>
+          <button class="circle" :disabled="!current" @click="play" :aria-label="running?'暂停':'播放'"><i-c :n="running?'pause':'play'" s="19"></i-c></button>
+          <button class="ico" @click="next" title="下一镜头" aria-label="下一镜头"><i-c n="next"></i-c></button>
+        </div>
+        <div class="inline extra"><button class="ico" @click="muted=!muted" :title="muted?'打开预览原声':'预览静音'" :aria-label="muted?'打开预览原声':'预览静音'"><i-c :n="muted?'mute':'sound'"></i-c></button><button class="ico" title="全屏" aria-label="全屏" @click="fullscreen"><i-c n="full"></i-c></button></div>
+      </div>
+    </div>
+  </article>
+  <aside class="right pane" v-if="inspect">
+    <section v-if="mode==='cut' && current" class="review">
+      <div class="row"><h2><i-c n="shield"></i-c>成片复核</h2><small>{{current.role==='alt'?'备用':'主片'}} {{pad(sequence(reviewSource.source))}}</small></div>
+      <div class="info"><i-c n="clock" s="14"></i-c>{{exact(current.start)}} – {{exact(current.end)}}<span>{{dur(current).toFixed(1)}}s</span></div>
+      <div class="field">当前画面 · {{reviewSource.source.event||'未标注事件'}}</div>
+      <template v-if="decision?.action==='mosaic'">
+        <p class="reason mosaic"><i-c n="mosaic" s="13"></i-c> {{decision.mosaic_people.map(personLabel).join('、')}} · {{decision.mosaic_replacement?'备用机位打码':decision.mosaic_links?'跨镜头跟踪':'自动打码'}}</p>
+        <button class="maskEditHere" v-for="owner in [...new Set(decision.mosaic_owners)]" :key="owner" @click="mask.open(owner,true)" :disabled="saving"><i-c n="tune" s="14"></i-c>{{decision.mosaic_people.length>1?personLabel(owner)+' · ':''}}调整位置、大小和样式</button>
+        <p class="reason" :class="decision.mosaic_review?'warn':'muted'">{{decision.mosaic_full?'无法可靠定位人物，已对整幅画面打码。请核对标记或改选其他镜头。':decision.mosaic_absent?'已识别离场和返回。离场时只暂停此人的打码，位置不确定时仍会整屏遮挡。请核对出入画的时刻。':decision.mosaic_partial?'轨迹中断的时段已改为全画面打码。请播放检查进出画面的位置。':decision.mosaic_retracked?'已从框选处重新跟踪。请播放核对人物交错、转身和被遮挡的画面。':decision.mosaic_adjusted?'已手动修正位置，请播放整段核对人脸是否始终被遮挡。':decision.mosaic_reduced?'遮挡范围已缩小，请检查转头、遮挡和画面边缘。':decision.mosaic_review?'部分位置为估计值。请逐段检查转头、遮挡和画面边缘。':'请播放整段，检查人物移动时马赛克是否始终覆盖目标。'}}</p>
+      </template>
+      <p v-else-if="activeCrop?.foreground" class="muted reason">检测到画面底角有反复出现的遮挡，已统一收紧这个机位的构图。</p>
+      <p v-else-if="activeCrop" class="muted reason">请确认 {{p.people.filter(a=>current.people.includes(a.id)&&denied(a.id)).map(name).join('、')}} 在整段画面中都已移出。</p>
+      <p v-else class="muted reason">{{p.people.filter(a=>reviewSource.source.people.includes(a.id)).map(name).join('、')||'没有已标记的人物，请检查画面'}}</p>
+      <div class="row reviewLinks">
+        <button class="inspectSource" @click="openSource(reviewSource)">修正此镜头的标记 <i-c n="right" s="14"></i-c></button>
+        <button v-if="decision?.action==='mosaic' && stats.mosaic>1" class="inspectSource mosaic" @click="nextMask">下一处打码 <i-c n="right" s="14"></i-c></button>
+      </div>
+      <div class="reviewButtons">
+        <button class="btn" :class="{accent:!reviewed.has(reviewKey(current))}" :aria-pressed="reviewed.has(reviewKey(current))" :disabled="saving || playError" @click="markReview"><i-c n="check" s="15"></i-c>{{reviewed.has(reviewKey(current))?'撤回复核':'标记已复核'}}</button>
+        <button class="btn" :disabled="!remaining.length" @click="pendingReview">下一待查</button>
+      </div>
+      <small>仅本轮有效，修改工程后需重新复核。</small>
+    </section>
+    <section v-else>
+      <div class="row"><h2><i-c n="tune"></i-c>镜头设置</h2><small>{{inspect.role==='alt'?'备用':'主片'}} {{pad(sequence(inspect))}}</small></div>
+      <div class="info"><i-c n="clock" s="14"></i-c>{{exact(inspect.start)}} – {{exact(inspect.end)}}<span>{{dur(inspect).toFixed(1)}}s</span></div>
+      <label class="field">事件标签<input type="text" list="events" :key="inspect.id" :value="inspect.event" @focus="pause" @change="edit('event',$event.target.value.trim())" placeholder="输入同一事件的名称" maxlength="60"></label>
+      <datalist id="events"><option v-for="event in events" :value="event"></option></datalist>
+      <button v-if="inspect.auto_event" class="inspectSource" @click="showSync"><i-c n="swap" s="13"></i-c>{{inspect.auto_event===inspect.event?'查看机位匹配':'已改标签 · 查看原匹配'}}</button>
+      <small v-else>未自动匹配时，同一事件请填相同标签</small>
+      <button v-if="inspect.hold?.length" class="inspectSource bodyHold" @click="showBodies(inspect.hold[0])">可能出现受限人物 · 去核对 <i-c n="right" s="14"></i-c></button>
+      <button v-else-if="inspect.bodies?.length" class="inspectSource" @click="showBodies(inspect.bodies[0].id)">全身轨迹 · {{inspect.bodies.length}} 条 <i-c n="right" s="14"></i-c></button>
+      <p v-if="inspect.guard" class="warn">{{inspect.guard_reason==='mask_link'?'跨镜头匹配到同一人。':inspect.guard_reason==='portrait'?'同一机位的人脸复比命中。':inspect.guard_reason==='return'?'同一机位曾拍到受限人物，当前身份不确定。':'多人远景中无法排除受限人物。'}}{{decision?.action==='mosaic'?'请复核打码位置。':'自动避开这段画面。'}}</p>
+      <label v-if="(inspect.mask_links || inspect.cleared?.length || inspect.distant_group || inspect.return_risks?.some(denied) || Object.keys(inspect.portrait_matches||{}).some(denied)) && p.settings.blocked.length && (!inspect.people.some(denied)||inspect.guard||inspect.cleared?.length)" class="ban">
+        <input type="checkbox" :checked="!inspect.guard" @change="edit('cleared',$event.target.checked?p.settings.blocked.filter(id=>!inspect.people.includes(id)):[])">已确认此段没有{{inspect.people.some(denied)?'其他':'当前'}}受限人物
+      </label>
+      <div class="field">画面中的人物 <small>点击修正</small></div>
+      <div class="tags">
+        <button class="tag" v-for="a in p.people.filter(x=>cast.includes(x)||inspect.people.includes(x.id))" :class="{on:inspect.people.includes(a.id),denied:denied(a.id)&&inspect.people.includes(a.id)}" @click="mark(a.id)"><i-c s="13" :n="inspect.people.includes(a.id)?'check':'plus'"></i-c>{{name(a)}}</button>
+        <button class="tag" v-if="!p.people.length" @click="rename()"><i-c s="14" n="plus"></i-c>添加人物</button>
+      </div>
+      <label class="ban"><input type="checkbox" :checked="inspect.exclude" @change="edit('exclude',$event.target.checked)">手动禁用该镜头</label>
+      <label class="ban" v-if="inspect.role==='main'"><input type="checkbox" :checked="!!inspect.mute" @change="edit('mute',$event.target.checked)">成片中此段始终静音</label>
+    </section>
+    <section v-if="decision">
+      <div class="row"><h2><i-c n="cut"></i-c>重剪方案</h2><span class="pill" :class="decision.action">{{status[decision.action]}}</span></div>
+      <button class="alternative" v-for="item in replacements" :key="reviewKey(item.shot)" @click="openSource(item)" title="查看替换素材">
+        <img :src="path(item.source.thumb)"><span class="details"><strong>备用镜头 {{pad(sequence(item.source))}}</strong><small>{{item.source.event}} · {{dur(item.shot).toFixed(1)}}s</small></span><i-c n="right" s="16"></i-c>
+      </button>
+      <p class="muted reason">{{decision.reason}}</p>
+      <p v-if="byId[decision.id]?.mask_conflict_review" class="warn">衣着相似，但多帧人脸比对指向另一人。本段保留原画，请回看核实。</p>
+      <button class="cropOffer" v-if="decision.can_crop && decision.action!=='crop'" @click="override('crop')"><i-c n="full" s="14"></i-c>试用动态裁切</button>
+      <button class="inspectSource cropLink" v-if="['crop','mosaic'].includes(decision.action) && mode==='main'" @click="changeMode('cut')">查看{{status[decision.action]}}效果 <i-c n="right" s="14"></i-c></button>
+      <select v-if="decision.action!=='keep'" aria-label="指定替换方式" :value="p.settings.overrides[inspect.id]||''" @change="override($event.target.value)">
+        <option value="">{{autoMaskHere?'跟随出镜设置':'自动匹配'}}</option><option value="skip">直接跳过</option>
+        <option v-if="decision.can_crop" value="crop">动态裁切</option>
+        <option v-for="c in decision.candidates" :value="c.id">备用 {{pad(sequence(byId[c.id]))}}{{c.mosaic?' · 自动打码':''}} · 匹配分 {{c.score}}</option>
+      </select>
+    </section>
+    <section v-else>
+      <h2><i-c n="film"></i-c>备用镜头</h2>
+      <button class="altlist" v-for="s in alternates" :class="{chosen:s.id===inspect.id}" @click="selectShot(s.id,'alt')"><img :src="path(s.thumb)"><span>{{pad(sequence(s))}} · {{s.event||'未标注'}}</span><i-c n="hidden" v-if="restricted(s)" s="15"></i-c></button>
+    </section>
+  </aside>
+</div>
+<section class="timeline">
+  <div class="row titleRow"><div class="inline"><h2><i-c n="layers"></i-c>剪辑时间轴</h2><span class="badge">{{mainShots.length}} 个镜头</span>
+  <button class="ico" :disabled="!history.length||saving" aria-label="撤销" title="撤销" @click="undo"><i-c n="undo" s="17"></i-c></button></div>
+  <div class="inline legend"><button v-if="inspection" class="cutInfo" @click="openCheck()"><i-c n="shield" s="14"></i-c>成片复检 <span v-if="inspection.requires_review">{{inspection.events.length?inspection.events.length+' 段提示':'需人工核对'}}</span></button><button v-if="report" class="cutInfo" @click="analyzeCuts"><i-c n="tune" s="14"></i-c>切点分析 <b>{{report.edited??'—'}}</b><span v-if="report.warnings">{{report.warnings}} 处待查</span></button>
+    <span><em></em>保留 {{stats.keep}}</span><span class="mosaic" v-if="stats.mosaic"><em></em>打码 {{stats.mosaic}}</span><span class="crop" v-if="stats.crop"><em></em>裁切 {{stats.crop}}</span><span class="replace"><em></em>替换 {{stats.replace}}</span><span class="skip"><em></em>跳过 {{stats.skip}}</span></div>
+  </div>
+  <div class="tracks">
+    <div class="rail"><div>原片</div><div class="teal">重剪</div></div>
+    <div class="scroller" ref="scroller">
+      <div class="grid" :style="{gridTemplateColumns:'repeat('+p.plan.length+',minmax(100px,1fr))'}">
+        <div class="column" v-for="(c,i) in p.plan" :key="c.id" :data-clip="c.id">
+          <div class="tick">{{fmt(mainStarts[i])}}</div>
+          <button class="clip" :class="{selected:mode==='main'&&inspect.id===c.id,dim:c.action!=='keep'}" @click="selectShot(c.id,'main')" :title="byId[c.id].event||'原始镜头'">
+            <img :src="path(byId[c.id].thumb)"><strong>{{pad(i+1)}} {{byId[c.id].event}}</strong><i-c :n="c.action==='mosaic'?'mosaic':'hidden'" v-if="c.action!=='keep'" s="15"></i-c>
+          </button>
+          <button class="clip cutclip" :class="[c.action,{selected:mode==='cut'&&inspect.id===c.id}]" @click="selectShot(c.id,c.use?'cut':'main')" :title="c.reason">
+            <template v-if="c.use"><i-c v-if="c.action==='mosaic'" n="mosaic" s="15"></i-c><img v-else :src="path(byId[c.use].thumb)" :style="cropStyle(c.crop,0)"><strong>{{c.angles?c.angles.length+' 个画面':c.mosaic_full?'整屏打码':status[c.action]}} · {{cutDuration(i).toFixed(1)}}s {{byId[c.id].mute?' · 静音':''}}</strong><i-c n="swap" v-if="c.action==='replace'" s="15"></i-c><i-c n="full" v-if="c.crop" s="15"></i-c><span class="reviewed" v-if="c.angles ? c.angles.every(a=>reviewed.has(a.use+'@'+a.start)) : reviewed.has(c.use)" title="本轮已复核">✓</span></template>
+            <span v-else>已跳过</span><span class="riskBadge" v-if="timelineRisks.has(c.id)" @click.stop="openCheck(timelineRisks.get(c.id))" title="查看成片复检">复检</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row foot"><small>{{p.id==='sync'?'模拟双机位 · 人物为动画标注，事件由算法匹配':isDemo?'无声示例 · 人物与事件为手工标注':'追踪可能中断或认错人，请复核出镜人物和原声。'}}</small><small>原速成片　{{halfSeconds(runTime)}}</small></div>
+</section>
+</main>
+<div class="empty" v-else-if="ready"><img src="/logo.svg"><h1>开始第一个剪辑工程</h1><button class="btn accent" @click="begin">导入视频</button></div>
+<div class="overlay" v-if="modal" @mousedown.self="close">
+  <div class="dialog" :class="{'wide':modal==='cuts'||modal==='screen'||modal==='done','syncDialog':modal==='sync','bodyDialog':modal==='bodies','auditDialog':modal==='audit','clueDialog':modal==='clues','maskDialog':modal==='masks'}" role="dialog" aria-modal="true" :aria-label="titles[modal]">
+    <div class="row"><h2>{{titles[modal]}}</h2><button class="ico" aria-label="关闭" v-if="modal!=='busy'" @click="close"><i-c n="x" s="20"></i-c></button></div>
+    <template v-if="modal==='masks'">
+      <div v-if="mask.loading" class="maskLoading" role="status">正在本机查找 {{mask.selectedName}} 出现的镜头…</div>
+      <div class="maskSplit" :class="{maskShowQR:mask.phoneMode}" v-if="mask.samples.length">
+        <section class="maskPreview">
+          <div class="row maskShot">
+            <b><i-c n="people" s="16"></i-c><span>{{mask.selectedName}}</span></b>
+            <select aria-label="预览镜头" :disabled="mask.selecting" :value="mask.pick" @change="mask.chooseShot($event.target.value)">
+              <option v-for="(s,i) in mask.samples" :key="s.id" :value="i">镜头 {{mask.shotNo(s.origin||s.id)}}{{s.origin?' · 备用':''}} · {{fmt(byId[s.id].start)}}{{s.mosaic_absent?' · 有离场':mask.reselected(s.id)?' · 已重选':mask.adjusted(s.id)?' · 已修正':mask.linkLabel(s)?' · '+mask.linkLabel(s):s.mosaic_review?' · 待核对':''}}</option>
+            </select>
+          </div>
+          <div class="maskPlayer">
+            <div class="maskView" v-show="mask.ready">
+              <canvas :ref="mask.canvasRef" @click="mask.toggle" aria-label="马赛克效果预览"></canvas>
+              <div v-if="mask.selecting&&!mask.tracking" class="maskSelectSurface" aria-label="拖动画框选择人物"
+                   @pointerdown.stop.prevent="mask.startBox" @pointermove="mask.moveBox" @pointerup="mask.finishBox"
+                   @pointercancel="mask.finishBox" @lostpointercapture="mask.finishBox">
+                <div v-if="mask.selection" class="maskBounds drawn" :style="mask.selectionStyle"></div>
+              </div>
+              <template v-else-if="!mask.selecting&&mask.canResize&&!mask.playing&&!mask.seeking">
+                <div v-for="box in mask.handles" :key="box.i" class="maskBounds" :class="{active:box.i===mask.pathIndex,moving:box.i===mask.pathIndex&&mask.dragging==='move',resizing:box.i===mask.pathIndex&&mask.dragging==='resize'}" :style="box.style"
+                     @pointermove="mask.moveDrag" @pointerup="mask.endDrag" @pointercancel="mask.cancelDrag" @lostpointercapture="mask.endDrag">
+                  <button v-if="box.movable" type="button" class="maskMove" title="拖动修正位置，方向键微调，按住 Shift 加速"
+                          :aria-label="'拖动调整马赛克位置'+(mask.handles.length>1?'，框 '+(box.n+1):'')"
+                          @pointerdown.stop.prevent="mask.startDrag($event,box.i,'move')" @keydown="mask.nudge($event,box.i)">
+                    <i-c n="move" s="22"></i-c>
+                  </button>
+                  <button type="button" class="maskGrip" title="拖动调整遮挡范围" aria-label="拖动调整遮挡范围"
+                          @pointerdown.stop.prevent="mask.startDrag($event,box.i,'resize')" @keydown.left.prevent="mask.scaleTo(mask.coverage-1)" @keydown.right.prevent="mask.scaleTo(mask.coverage+1)"></button>
+                </div>
+              </template>
+            </div>
+            <small v-if="!mask.ready&&!mask.message">正在载入预览…</small>
+            <button class="btn" @click="mask.chooseShot(mask.pick)" v-if="!mask.ready&&mask.message">重试预览</button>
+          </div>
+          <div v-if="mask.selecting" class="maskFrozen">
+            <span>{{mask.tracking?'跟踪中':'已暂停 · 框选时显示原画'}}</span>镜头内 {{exact(mask.time)}}
+          </div>
+          <template v-else>
+          <div class="maskScrub">
+            <button @click="mask.toggle" :aria-label="mask.playing?'暂停预览':'播放预览'" :disabled="!mask.ready||mask.seeking"><i-c :n="mask.playing?'pause':'play'" s="16"></i-c></button>
+            <div class="maskSeek">
+              <input type="range" min="0" :max="mask.span" step=".01" :value="mask.time" :disabled="!mask.ready" @input="mask.seek($event.target.value)" aria-label="镜头预览进度">
+              <div class="maskMarks">
+                <button v-for="gap in mask.gaps" :key="'gap'+gap[0]" class="maskGap"
+                        :style="{left:100*gap[0]/mask.span+'%',width:100*(gap[1]-gap[0])/mask.span+'%'}"
+                        :aria-label="'查看离场 '+exact(gap[0])" :title="'暂停此人打码 '+exact(gap[0])+' – '+exact(gap[1])" @click="mask.seek(gap[0])"></button>
+                <button v-for="at in mask.returns" :key="'back'+at" class="maskReturn" :style="{left:100*at/mask.span+'%'}"
+                        :aria-label="'定位自动恢复 '+exact(at)" :title="exact(at)+' · 已恢复跟踪'" @click="mask.seek(at)"></button>
+                <button v-for="seg in mask.chain" :key="'r'+seg.start" class="maskSegment" :style="{left:100*seg.start/mask.span+'%'}"
+                        :aria-label="'定位重选起点 '+exact(seg.start)" :title="exact(seg.start)+' · 重新框选'" @click="mask.seek(seg.start)"></button>
+                <button v-for="pt in mask.markers" :key="pt[0]" :style="{left:100*pt[0]/mask.span+'%'}" :class="{here:mask.points[mask.pointIndex]===pt}"
+                        :aria-label="'定位修正点 '+exact(pt[0])" :title="exact(pt[0])+' · 点击定位'" @click="mask.seek(pt[0])"></button>
+              </div>
+            </div>
+            <small><span class="maskFrameNote" v-if="mask.frameMode">抽帧预览　</span>{{exact(mask.time)}} / {{exact(mask.span)}}</small>
+          </div>
+          <div class="maskPosition">
+            <div class="row">
+              <b>跟踪位置</b>
+              <select v-if="mask.ownerTracks.length>1" :value="mask.pathIndex" @change="mask.selectTrack(+$event.target.value)" aria-label="当前遮挡框">
+                <option v-for="(id,i) in mask.ownerTracks" :key="id" :value="id">框 {{i+1}}</option>
+              </select>
+              <button v-if="mask.points.length" class="maskRestore" :disabled="mask.seeking" @click="mask.clearPositions" title="还原这一段的位置修正"><i-c n="undo" s="13"></i-c>还原位置</button>
+              <button class="maskRetarget" :disabled="!mask.canSelect" @click="mask.beginSelection" title="暂停并暂时移开当前遮挡，拖动画框选择正确的人物"><i-c n="target" s="16"></i-c>从此帧重新框选</button>
+            </div>
+            <div class="maskTrackInfo" v-if="mask.part" role="status">
+              <button @click="mask.seek(mask.part.start)" title="回到重新框选的第一帧">{{exact(mask.part.start)}} 起重新跟踪</button>
+              <button v-if="mask.loss!=null" class="maskRisk" @click="mask.seek(mask.loss)" title="定位跟踪中断处，可重新框选">{{exact(mask.loss)}} 中断</button>
+              <button @click="mask.removePart" :disabled="mask.seeking" title="恢复这段之前的跟踪和位置修正"><i-c n="undo" s="13"></i-c>撤销本段重选</button>
+            </div>
+            <div class="maskPresence" v-if="mask.gaps.length||mask.returns.length" role="status">
+              <span v-if="mask.away"><i-c n="pause" s="13"></i-c>已离场 · 暂停此人打码</span>
+              <span v-else-if="mask.returnTime!=null&&mask.time>=mask.returnTime&&!mask.locked"><i-c n="check" s="14"></i-c>已自动恢复跟踪</span>
+              <button v-else-if="mask.nextGap" @click="mask.seek(mask.nextGap[0])">查看离场时段</button>
+              <span v-else>已重新识别到此人</span>
+              <button v-if="mask.away" @click="mask.seek(mask.away[1])">恢复 {{exact(mask.away[1])}} <i-c n="right" s="12"></i-c></button>
+              <button v-else-if="mask.returnTime!=null" @click="mask.seek(mask.returnTime)">恢复 {{exact(mask.returnTime)}} <i-c n="right" s="12"></i-c></button>
+            </div>
+            <small v-if="mask.combined" class="maskRisk">多人共用整屏遮挡，请先逐一核对人物。</small>
+            <small v-else-if="mask.away">离场时只暂停当前遮挡。若人物仍在画面里，请重新框选。</small>
+            <small v-else-if="mask.ready&&mask.locked&&!mask.seeking" class="maskRisk">此处已锁定遮挡。能看清目标时，可重新框选。</small>
+            <small v-else-if="mask.loss!=null" class="maskRisk">跟踪中断后已整屏遮挡。点中断时间可重新框选。</small>
+            <small v-else-if="mask.part&&!mask.points.length">请播放核对。拖动、缩放只影响本段，之前的画面保持不变。</small>
+            <small v-else-if="!mask.points.length">暂停后拖动框内对准人脸，马赛克会继续跟随人物。</small>
+            <div class="maskPointTools" v-else>
+              <span>{{mask.points.length}} 个修正点<em>{{mask.points.length===1?' · 整段跟随':' · 平滑过渡'}}</em></span>
+              <button :disabled="!mask.canMove" @click="mask.originalHere" title="在当前时间点恢复自动跟踪的位置，保留其他修正点">此处用自动位置</button>
+              <button :disabled="mask.pointIndex<0||mask.playing||mask.seeking" @click="mask.removePoint" title="点击进度条下方的菱形再删除">删除此点</button>
+            </div>
+          </div>
+          <div class="maskSizing">
+            <div class="row">
+              <b>遮挡范围</b>
+              <small v-if="mask.part">仅本次框选段</small>
+              <div class="maskScope" role="group" aria-label="大小调整范围" v-else-if="mask.canResize">
+                <button @click="mask.changeScope(false)" :aria-pressed="!mask.localOnly">全部镜头</button>
+                <button @click="mask.changeScope(true)" :aria-pressed="mask.localOnly">仅此镜头</button>
+              </div>
+            </div>
+            <div class="maskScale" v-if="mask.canResize">
+              <input aria-label="遮挡范围" type="range" min="75" max="180" step="1" :disabled="mask.locked" :value="mask.coverage" @input="mask.scaleTo($event.target.value)"><output>{{mask.coverage}}%</output>
+            </div>
+            <small v-if="!mask.canResize" class="maskRisk">此镜头缺少可靠位置，已锁定全画面遮挡。</small>
+            <small v-else-if="mask.away">返回后沿用当前的大小和样式。</small>
+            <small v-else-if="mask.part">以手动画框为 100%，拖动右下角可缩放。</small>
+            <small v-else-if="!mask.localOnly&&Object.keys(mask.sizes).length" class="maskRisk">统一调节会覆盖 {{Object.keys(mask.sizes).length}} 个镜头的单独设置。</small>
+            <small v-else>拖动右下角可缩放。{{mask.localOnly?'只调整当前镜头的大小。':'大小会随人物远近自动变化。'}}</small>
+          </div>
+          </template>
+        </section>
+        <section v-if="mask.selecting" class="maskGuide">
+          <h3><i-c n="target" s="20"></i-c>{{mask.tracking?'正在跟踪框选的人物':'框住正确的人'}}</h3>
+          <template v-if="mask.tracking">
+            <progress :value="mask.fraction" max="100"></progress>
+            <p role="status">正在本机处理 · {{mask.fraction}}%</p>
+          </template>
+          <template v-else>
+            <p>拖动框住整张脸，四周留一点余量。没框准可以重画。</p>
+            <div class="maskBoxState maskRisk" role="alert" v-if="mask.message">{{mask.message}}</div>
+            <div class="maskBoxState" role="status" v-else><i-c :n="mask.selection?'check':'move'" s="17"></i-c>{{mask.selection?'已框选，可以开始跟踪':'等待画框'}}</div>
+          </template>
+          <p>从当前帧跟到镜头结束或下个重选点，之前的画面保持不变。</p>
+          <small>确认离场后暂停打码，位置不确定时整屏遮挡。应用后，清晰的人脸还可用于匹配后续镜头。</small>
+        </section>
+        <section class="maskPalette" v-show="!mask.phoneMode&&!mask.selecting">
+          <div class="row maskSamples"><b>内置样式</b><small>点击预览</small></div>
+          <div class="maskTiles">
+            <button v-for="item in mask.presets" :key="item.id" @click="mask.chooseStyle(item.id)" :aria-pressed="mask.style===item.id">
+              <canvas :ref="el=>mask.tileRef(item.id,el)" width="168" height="112" aria-hidden="true"></canvas>
+              <span>{{item.title}}</span><i-c v-if="mask.style===item.id" n="check" s="18"></i-c>
+            </button>
+          </div>
+          <div class="maskImport" @dragover.prevent @drop.prevent="mask.importFile($event.dataTransfer.files[0])">
+            <div class="row"><b>用自己的图片</b><small>{{mask.uploading?'导入中…':'居中裁切填满'}}</small></div>
+            <div class="maskSources">
+              <input hidden type="file" ref="maskFile" accept="image/*" @change="mask.importFile($event.target.files[0]);$event.target.value=''">
+              <button class="btn" :disabled="mask.uploading" @click="$refs.maskFile.click()"><i-c n="photo" s="17"></i-c>本地图片</button>
+              <button class="btn" :disabled="mask.uploading" @click="mask.phone"><i-c n="phone" s="17"></i-c>手机相册</button>
+            </div>
+            <div class="maskRecent" v-if="mask.styles.length" role="group" aria-label="最近图片">
+              <button v-for="(s,i) in mask.styles" :key="s" :aria-pressed="mask.style===s" @click="mask.chooseStyle(s)"><img :src="mask.imageUrl(s)" :alt="'自选图片 '+(i+1)"></button>
+            </div>
+            <small>导入的图片会保存在本机工程中。</small>
+          </div>
+          <div class="maskGrain" v-if="mask.canStrength">
+            <b>{{mask.style==='blur'?'柔焦强度':'颗粒大小'}}</b>
+            <div class="maskScale">
+              <input :aria-label="mask.style==='blur'?'柔焦强度':'颗粒大小'" type="range" min="60" max="200" step="5" v-model.number="mask.strength"><output>{{mask.strength}}%</output>
+            </div>
+          </div>
+          <small class="maskRisk" v-if="mask.coverage<100||mask.canStrength&&mask.strength<100">缩小范围或减弱效果可能露出五官，请逐段检查。</small>
+          <small v-else-if="mask.gaps.length">蓝线标出离场时段，点蓝色三角可检查恢复打码的位置。</small>
+          <small class="maskRisk" v-else-if="mask.shot.mosaic_partial">位置不确定时会遮挡全画面，请播放核对。</small>
+          <small class="maskRisk" v-else-if="mask.shot.mosaic_review&&!mask.shot.mosaic_full">位置为估计值，请播放核对遮挡效果。</small>
+          <div class="maskLinks" v-if="mask.matches.length">
+            <div class="row">
+              <strong><i-c n="target" s="15"></i-c>跨镜头跟踪 · {{mask.matches.length}} 处</strong>
+              <button @click="mask.nextMatch" :disabled="mask.seeking">{{mask.matches.length===1?'查看匹配':'下一处匹配'}}<i-c n="right" s="13"></i-c></button>
+            </div>
+            <small role="status">{{mask.link?.kind==='selection'?'根据之前的框选匹配到此人。':mask.link?.camera?'换机位后已沿用此人的样式。':mask.link?'已沿用此人的样式。':'切换镜头后自动沿用样式。'}}每个镜头单独定位。</small>
+          </div>
+        </section>
+        <section v-if="mask.phoneMode" class="maskPhone">
+          <button class="maskBack" @click="mask.stopPhone">‹　返回样式</button>
+          <b>从手机相册选图</b>
+          <p>手机和电脑连上同一可信 Wi-Fi 后，用手机相机扫码，选好一张图片再发送。</p>
+          <template v-if="mask.ticket">
+            <img :src="mask.ticket.qr" alt="一次性传图二维码">
+            <strong>{{fmt(mask.seconds)}} 后失效</strong>
+          </template>
+          <small v-else>正在生成一次性二维码…</small>
+          <small>局域网 HTTP 传输，未加密。收到一张图片、返回或超时后会自动关闭。</small>
+          <small>无法连接时，可把图片复制到电脑再选「本地图片」。</small>
+        </section>
+      </div>
+      <div v-if="mask.message&&!mask.selecting" class="caution" role="alert">{{mask.message}}</div>
+      <div class="maskFoot maskConfirm" v-if="mask.selecting">
+        <button class="btn" @click="mask.cancelSelection">{{mask.tracking?'放弃本次结果':'取消框选'}}</button>
+        <button class="btn accent" :disabled="!mask.selection||mask.tracking" @click="mask.follow">{{mask.tracking?'跟踪中…':'开始跟踪'}}</button>
+      </div>
+      <div class="maskFoot" v-else-if="mask.samples.length">
+        <button class="maskReset" @click="mask.reset" :disabled="mask.phoneMode" :title="mask.part?'重置本段大小':'重置所选范围的大小及颗粒，保留位置修正'"><i-c n="undo" s="14"></i-c>重置大小{{!mask.part&&mask.canStrength?'和强度':''}}</button>
+        <small>样式用于此人的所有打码镜头</small>
+        <button class="btn" @click="close" :disabled="saving">取消</button>
+        <button class="btn accent" :disabled="!mask.ready||mask.seeking||saving||mask.uploading||mask.phoneMode" @click="mask.apply">{{saving?'保存中…':'应用打码'}}</button>
+      </div>
+    </template>
+    <template v-if="modal==='import'">
+      <label class="field">工程名称<input type="text" maxlength="70" placeholder="默认使用首段视频的名称" v-model="newName"></label>
+      <label class="drop" v-for="role in ['main','alt']" :class="{drag:drag===role}" @dragover.prevent="drag=role" @dragleave="drag=''" @drop.prevent="addFiles(role,$event.dataTransfer.files)">
+        <input type="file" multiple accept="video/*,.mkv,.avi,.m4v" @change="addFiles(role,$event.target.files);$event.target.value=''">
+        <i-c n="plus"></i-c>{{role==='main'?'添加主片（必选）':'添加备用素材（可选）'}} <small>拖入或选择文件</small>
+        <div class="chosenFiles" v-if="files[role].length"><button type="button" v-for="(f,i) in files[role]" @click.prevent.stop="files[role].splice(i,1)" title="移除">{{i+1}}. {{f.name}} ×</button></div>
+      </label>
+      <p>本机逐帧追踪全身与人脸，按外观比对不同机位中的人物。建议保留同期原声并使用未变速素材。请仅使用获授权的素材，导出前核对相似穿着和遮挡片段。</p>
+      <div class="footer"><small>建议先用 1–3 分钟的短片</small><button class="btn accent" :disabled="!files.main.length" @click="importAll">开始分析</button></div>
+    </template>
+    <template v-if="modal==='busy'"><p>{{job.message}}</p><progress max="1" :value="job.fraction"></progress><small>正在本机处理　{{Math.round(job.fraction*100)}}%</small></template>
+    <template v-if="modal==='projects'"><button v-for="item in list" class="projectLink" @click="openProject(item.id)"><i-c n="folder"></i-c><b>{{item.name}}</b><small>{{item.id==='sync'?'机位匹配示例':item.id==='edge'?'动态裁切示例':item.id==='demo'?'替换示例':new Date(item.stamp*1000).toLocaleDateString()}}</small></button>
+      <button class="btn accent" @click="begin"><i-c n="plus"></i-c>新建工程</button></template>
+    <template v-if="modal==='person'"><label class="field">人物名称<input type="text" v-model="newPerson" maxlength="30" @keyup.enter="storePerson" placeholder="输入名字或代号"></label><p v-if="!renameId">添加后，在「镜头设置」里逐个勾选包含此人物的主片和备用镜头。</p><button class="btn accent" :disabled="!newPerson.trim()" @click="storePerson">保存人物</button></template>
+    <template v-if="modal==='clues'">
+      <div class="clueSplit">
+        <section class="clueSide">
+          <h3>文字线索</h3>
+          <label class="field">全片关键词<input type="text" v-model="globalWords" placeholder="如社团名、班级、地址"></label>
+          <small>用逗号分隔，每项至少两个字。自动检查画面中的常见联系方式和证件编号。</small>
+          <div class="clueRule"></div>
+          <label class="field" v-if="p.people.length">关联人物
+            <select v-model="cluePerson" aria-label="关联人物">
+              <option v-for="a in p.people" :key="a.id" :value="a.id">{{name(a)}}{{denied(a.id)?' · 受限':''}}</option>
+            </select>
+          </label>
+          <template v-if="personClues">
+            <label class="field">姓名、别名或工号<input type="text" v-model="personClues.words" placeholder="如陈示例，示例同学，A01234"></label>
+            <small v-if="denied(cluePerson)">此人已限制出镜。手动填写的人物名称也参与匹配。</small>
+            <p class="caution" v-else>当前允许出镜。请在左侧关闭此人的出镜权限，才会启用个人线索。</p>
+          </template>
+          <p v-else>可在「出镜管理」添加画外说话人，并关闭其出镜权限。</p>
+        </section>
+        <section class="clueSide">
+          <div class="row"><h3>声音参照</h3><small v-if="personClues">{{personLabel(cluePerson)}} · {{personClues.samples.length}} / 5</small></div>
+          <template v-if="personClues&&availableAudio.length">
+            <select v-model="audioSource" @change="setSegment()" aria-label="声音来源">
+              <option v-for="v in availableAudio" :value="v.id" :key="v.id">{{v.role==='main'?'主片':'备用'}} · {{v.name}}</option>
+            </select>
+            <video controls playsinline preload="metadata" ref="samplePlayer" :key="audioSource" :src="path(audioClip.proxy)" @timeupdate="checkSampleTime" @loadedmetadata="samplePlayer.currentTime=sampleIn"></video>
+            <div class="sampleRange">
+              <label>开始秒<input aria-label="开始秒" type="number" min="0" step="0.01" :max="audioClip.duration" v-model.number="sampleIn"></label>
+              <button class="auditLink" @click="markPoint(true)">设为起点</button>
+              <label>结束秒<input aria-label="结束秒" type="number" min="0" step="0.01" :max="audioClip.duration" v-model.number="sampleOut"></label>
+              <button class="auditLink" @click="markPoint(false)">设为终点</button>
+            </div>
+            <small>播放到合适位置后标记起止点，或直接输入秒数。选 2–20 秒单人讲话，建议 3–10 秒，避开伴奏与重叠说话。</small>
+            <div class="row">
+              <button class="btn" :disabled="!(sampleOut>sampleIn&&sampleIn>=0&&sampleOut<=audioClip.duration)" @click="listen()"><i-c n="sound" s="15"></i-c>试听选段</button>
+              <button class="btn" :disabled="!canAdd" @click="addSample"><i-c n="plus" s="15"></i-c>添加参照</button>
+            </div>
+            <div v-for="(item,i) in personClues.samples" :key="i" class="row sampleRow">
+              <button @click="listen(item)" :title="camera(item.video).name"><i-c n="play" s="13"></i-c>{{camera(item.video).name.slice(0,12)}} · {{exact(item.start)}} – {{exact(item.end)}}</button>
+              <button class="ico" :aria-label="'移除参照 '+(i+1)" @click="personClues.samples.splice(i,1)"><i-c n="x" s="16"></i-c></button>
+            </div>
+          </template>
+          <p v-else class="noSamples"><i-c n="mute" s="24"></i-c>{{!personClues?'先添加人物再选择声音参照。':'没有至少 2 秒的有声素材。导入保留了人声的原片后，可在这里标记说话片段。'}}</p>
+        </section>
+      </div>
+      <div class="footer"><small>只在本机保存关键词和素材时间，声纹向量仅在比对时使用。</small><button class="btn accent" @click="saveClues" :disabled="saving">保存线索</button></div>
+    </template>
+    <template v-if="modal==='bodies'">
+      <div class="row bodySummary"><span>全身轨迹 <b>{{tracks.length}}</b>　跨素材关联 <b>{{across}}</b></span>
+        <div class="tabs"><button v-for="(label,key) in {all:'全部',...(hitReviews.length?{used:'入选待辨 '+hitReviews.length}:{}),cross:'跨素材',...(uniformTracks.length?{uniform:'同款服装'}:{}),review:'全部待辨 '+reviewTracks.length}" :class="{active:filterBody===key}" @click="selectFilter(key)">{{label}}</button></div>
+      </div>
+      <p v-if="!visibleBodies.length" class="emptyBody">{{filterBody==='review'?'没有待核对的外观匹配。':'没有可对比的跨素材轨迹。'}}</p>
+      <div v-else-if="body" class="bodyBoard">
+        <div class="bodyRail">
+          <button v-for="b in visibleBodies" :key="b.id" :class="{chosen:b.id===body.id}" @click="chooseBody(b)">
+            <img v-if="b.thumb" :src="path(b.thumb)" alt=""><span class="details"><strong>{{personLabel(b.owner)}}</strong>
+            <small>{{b.shot.role==='main'?'主':'备'}} {{pad(sequence(b.shot))}} · <em :class="{pending:held.has(b.id)||(!b.manual&&b.method==='review')}">{{held.has(b.id)?'受限待辨':trackKind(b)}}</em></small></span>
+          </button>
+        </div>
+        <div class="bodyDetail">
+          <div class="bodyCompare">
+            <button v-for="(b,i) in [body,reference]" class="bodyView" :key="i" :disabled="!b" @click="b&&locate(b)">
+              <small>{{i?'参考轨迹':'当前轨迹'}}<span v-if="b">{{b.shot.role==='main'?'主片':'备用'}} {{pad(sequence(b.shot))}}</span></small>
+              <img v-if="b?.thumb" :src="path(b.thumb)" :alt="personLabel(b.owner)+' 的全身截图'">
+              <span v-else class="noReference">{{b?'缺少截图':'没有明确参照'}}</span>
+              <strong v-if="b">{{personLabel(b.owner)}} · {{exact(b.shot.start+b.time)}}</strong>
+              <small v-if="b" :title="camera(b.shot.video).name">{{camera(b.shot.video).name}}</small>
+            </button>
+          </div>
+          <div class="row linkScore"><strong>{{trackKind(body)}}{{body.uniform?' · 相似衣着':''}}</strong><span v-if="(choice?.similarity??body.similarity)!=null">外观相似度 {{(choice?.similarity??body.similarity).toFixed(2)}}</span></div>
+          <div v-if="bodyChoices.length>1&&!body.manual" class="choiceRow"><button v-for="c in bodyChoices" :key="c.reference" :class="{active:choice===c}" @click="choiceKey=c.reference">{{personLabel(trackMap[c.reference].owner)}} {{c.similarity.toFixed(2)}}{{denied(trackMap[c.reference].owner)?' · 受限':''}}</button></div>
+          <p class="bodyReason" v-if="body.reason&&!body.manual">{{body.reason}}{{choice?.detail?'。'+choice.detail:''}}</p>
+          <p v-if="held.has(body.id)" class="caution">其中一人已限制出镜。核对前，系统会根据出镜设置避开相关镜头或打码。</p>
+          <p v-else-if="body.anchor">该轨迹也检出人脸。变更全身归属后，人脸标记仍会保留，请到镜头中核对。</p>
+          <p v-else>点截图定位原片。相似度仅供比较，穿着相近时可能认错。改派受限轨迹会保留出镜限制。</p>
+          <div v-if="body.method==='review'&&!body.manual&&reference" class="judge">
+            <button class="btn" :disabled="saving" @click="rejectChoice">{{bodyChoices.length>1?'排除这位候选':'保持分开'}}</button>
+            <button class="btn accent" :disabled="saving" @click="bindBody(reference.owner)">是同一人</button>
+          </div>
+          <div class="bodyAssign">
+            <select v-model="assignTo" aria-label="全身轨迹归属">
+              <option v-for="person in p.people" :key="person.id" :value="person.id">{{name(person)}}{{denied(person.id)?' · 受限':''}}</option>
+              <option value="new">另立人物</option>
+            </select>
+            <button class="btn" :disabled="saving||assignTo===body.owner" @click="bindBody(assignTo)">更改归属</button>
+          </div>
+          <div class="row bodyFooter"><button class="textBtn" @click="locate(body)">查看原片轨迹</button>
+          <button v-if="body.manual||p.settings.dismissed?.[body.id]?.length" class="textBtn" :disabled="saving" @click="bindBody('reset')">恢复自动归属</button>
+          <button v-else-if="body.reference||body.anchor" class="textBtn" :disabled="saving" @click="bindBody('new')">拆为独立人物</button></div>
+        </div>
+      </div>
+    </template>
+    <template v-if="modal==='sync'">
+      <div class="syncSummary"><strong>已关联 {{linkCount}} / {{mainShots.length}} 个主镜头</strong><small>时间差 = 备用机位时间 − 主片时间</small></div>
+      <div class="cameraEvidence" v-if="p.sync_reports?.length">
+        <div v-for="r in p.sync_reports" :key="r.main+'-'+r.alt">
+          <b>{{camera(r.main).name}} → {{camera(r.alt).name}}</b>
+          <small>{{syncMethods[r.method]}} {{lagText(r.offset)}} {{r.evidence?'· '+r.evidence+' 段证据':''}} · {{r.reason}}</small>
+        </div>
+      </div>
+      <p v-if="!pairs.length" class="caution">{{p.sync_reports?.length?'本次没有可以自动关联的完整时段。':'旧工程没有同步分析结果，重新导入可启用自动匹配。'}}也可在主片和备用素材中给同一事件设置相同的标签。</p>
+      <template v-if="pair">
+        <div class="pairRail"><button v-for="s in pairs" :key="s.id" :class="{chosen:s.id===pairId,unlinked:!linked(s)}" @click="choosePair(s)">主 {{shotNo(s.paired)}} ↔ 备 {{pad(sequence(s))}}{{linked(s)?'':' · 已解除'}}</button></div>
+        <div class="twoCams">
+          <div><video ref="leftCam" playsinline muted preload="auto" :src="path(camera(pairMain.video).proxy)" @loadedmetadata="scrubPair(0)"></video><span>主片 {{shotNo(pairMain.id)}}　{{exact(pairMain.start+pairPos)}}</span></div>
+          <div><video ref="rightCam" playsinline muted preload="auto" :src="path(camera(pair.video).proxy)" @loadedmetadata="scrubPair(0)"></video><span>备用 {{pad(sequence(pair))}}　{{exact(pair.start+pairPos)}}</span></div>
+        </div>
+        <div class="pairPlayback"><button class="circle" @click="startCompare" :aria-label="comparing?'暂停对比':'同步播放'"><i-c :n="comparing?'pause':'play'" s="16"></i-c></button><input type="range" min="0" :max="pairLength" step=".01" :value="pairPos" aria-label="双机位进度" @input="scrubPair($event.target.valueAsNumber)"><small>{{pairLength.toFixed(2)}} s</small></div>
+        <div class="row"><strong>{{syncMethods[pair.sync.method]}} · {{lagText(pair.sync.offset)}}</strong>
+          <span class="pill" :class="restricted(pair)?'skip':'keep'">{{restricted(pair)?'备用镜头受限':linked(pair)?'已关联':'已解除'}}</span></div>
+        <small>{{pair.sync.method==='anchors'?'此段由前后片段的时间差推算，请重点检查。':'匹配分 '+pair.sync.score+'，用于对齐时间。'}}同步不能保证事件相同，人物限制仍然生效。双机位对比只播放画面。</small>
+        <div class="footer"><button class="btn" @click="editPair">查看备用镜头</button>
+          <button class="btn" :disabled="saving||pairMain.event!==pair.auto_event||(!linked(pair)&&!!pair.event)" @click="togglePair">{{linked(pair)?'解除关联':'恢复关联'}}</button></div>
+      </template>
+    </template>
+    <template v-if="modal==='cuts'">
+      <div class="scoreRow"><div><small>原片切点评分</small><strong>{{report.original??'—'}}</strong></div><div><small>重剪切点评分</small><strong class="teal">{{report.edited??'—'}}</strong></div><div><small>原速时长变化</small><strong>{{report.duration_delta>0?'+':''}}{{report.duration_delta}} s</strong></div></div>
+      <p>{{report.duration_reason}}。按亮度、色彩和明暗布局比较相邻画面，满分 100。分数高表示画面接近，无法判断动作、声音或故事是否连贯。</p>
+      <p v-if="!report.cuts.length" class="caution">当前方案不足两个镜头，无法比较切点。</p>
+      <div class="cutList" v-else>
+        <button v-for="c in report.cuts" class="cutRow" :key="c.after" :title="'回看 '+exact(c.time)+' 附近的切点'" @click="watchCut(c)">
+          <div class="cutScore" :class="{needs:c.warning}">{{c.score??'—'}}</div>
+          <div><strong>{{shotNo(c.before)}} → {{shotNo(c.after)}}　{{exact(c.time)}}</strong><small>{{c.reason}}{{c.baseline!==null?' · 原切点 '+c.baseline+' 分':''}}</small>
+            <small v-if="c.method==='rgb'">亮度 {{c.brightness}}　色彩 {{c.color}}　布局 {{c.structure}}</small>
+            <small class="needs" v-if="c.warning">{{c.warning}}</small></div>
+          <span class="inline"><i-c n="play" s="14"></i-c>回看</span>
+        </button>
+      </div>
+      <small>低于 60 分或比对应原切点下降至少 15 分时提示复看。回看按备用素材原速播放。</small>
+    </template>
+    <template v-if="modal==='export'"><div class="summary">{{p.name}}　 ·　{{halfSeconds(exportTime)}}　 ·　MP4　 ·　最高 720p</div>
+      <p>保留 {{stats.keep}} 段，<template v-if="stats.mosaic">打码 {{stats.mosaic}} 段，</template>裁切 {{stats.crop}} 段，替换 {{stats.replace}} 段，跳过 {{stats.skip}} 段。</p>
+      <p v-if="stats.mosaic" class="maskExport"><template v-if="maskWarnings.length">{{maskWarnings.length}} 段打码需重点复核。<button class="auditLink" @click="close();selectShot(maskWarnings[0].id,'cut')">查看第一段</button><br></template>马赛克仅遮挡画面。要保留讲话声，请确认有权使用原声，再选「沿用主片声音」。</p>
+      <div class="row"><span>本轮已复核 {{reviewed.size}} / {{edited.length}} 个镜头</span><button class="inspectSource" v-if="remaining.length" @click="pendingReview">去复核 <i-c n="right" s="14"></i-c></button></div>
+      <div class="soundChoice" role="radiogroup" aria-label="成片声音与时长">
+        <label v-for="a in soundModes" :class="{selected:audioMode===a.id}"><input type="radio" v-model="audioMode" name="audio" :value="a.id"><strong>{{a.name}}</strong><small>{{a.help}}</small></label>
+      </div>
+      <div>
+        <label class="ban"><input type="checkbox" :checked="lockedLength" :disabled="audioMode==='main'" @change="align=$event.target.checked">匹配主片各段时长</label>
+        <small>{{speedRange}}{{stats.skip?'跳过的时段会一同删除。':''}}{{audioMode==='main'?'主片原声需要对齐画面。手动禁用的主片段不取原声。':''}}</small>
+      </div>
+      <p class="caution">{{audioMode==='mute'?'导出不含音轨。':hasAudio?(unavailable?unavailable+' 位受限人物没有声音参照，需人工核听。':'将用已登记的声音参照检查成片音轨。'):'所选片段没有可用的声音，成片仍将无声。'}}短句和多人同时说话仍可能漏检。</p>
+      <div class="row"><p class="auditHint"><i-c n="shield" s="15"></i-c>合成后复检人物、文字和声音。</p><button class="auditLink" @click="showClues">设置声音与文字</button></div>
+      <div class="footer"><button class="btn" @click="render(true)"><i-c n="play" s="16"></i-c>合成试映</button><button class="btn accent" @click="render()">保存到本机</button></div>
+    </template>
+    <template v-if="modal==='audit' && inspection">
+      <div class="auditHeader"><div><strong :class="{auditWarning:inspection.requires_review}">{{statusNames[inspection.status]}}</strong>
+        <small>{{lastCheck.filename?'已保存的成片':'试映区 · 尚未正式保存'}}　·　{{exact(inspection.duration)}}</small></div>
+        <span>解码 {{inspection.frames}} 帧 · 人物 {{inspection.checked}} 帧 · 文字 {{inspection.text.checked}} 帧 · {{!inspection.audio?'无音轨':inspection.voice.status==='checked'?'已比对声音':inspection.voice.status==='no_targets'?'无声音目标':'声音待核听'}}</span>
+      </div>
+      <div class="auditLayout">
+        <div class="auditWatch">
+          <div class="auditStage">
+            <div class="auditMedia">
+              <video ref="auditPlayer" controls playsinline preload="auto" :src="lastCheck.url"
+                @loadedmetadata="pickRisk(selectedRisk)" @timeupdate="auditTick" @seeking="auditTime=$event.target.currentTime"
+                @play="auditTime=-1" @pause="auditTime=$event.target.currentTime"></video>
+              <span class="auditBox" v-if="evidenceStyle" :style="evidenceStyle"></span>
+            </div>
+          </div>
+          <div class="auditStrip" v-if="inspection.events.length" aria-label="成片风险时间轴">
+            <button v-for="e in inspection.events" :key="e.id" :title="riskLabel(e)+' · '+exact(e.at)"
+              :style="{left:100*e.start/inspection.duration+'%',width:100*(e.end-e.start)/inspection.duration+'%'}"
+              :class="{active:selectedRisk===e,checked:checkedAlerts.has(e.id)}" @click="pickRisk(e)"></button>
+          </div>
+          <div class="auditClock"><span>成片 {{exact(Math.max(0,auditTime))}}</span>
+            <button v-if="selectedRisk?.kind==='voice'" class="auditLink" @click="listenRisk()"><i-c n="sound" s="15"></i-c>试听命中时段</button>
+            <button v-else-if="selectedRisk" class="auditLink" @click="pickRisk(selectedRisk)">定位第 {{selectedRisk.frame+1}} 帧</button>
+          </div>
+          <p v-if="selectedRisk">第 {{shotNo(selectedRisk.origin)}} 段 · {{riskLabel(selectedRisk)}}　{{selectedRisk.reason}}<template v-if="selectedRisk.count">。{{selectedRisk.count}} 帧有提示</template></p>
+          <div v-if="voiceRange" class="voiceAdjust">
+            <div class="sampleRange">
+              <label>静音起点（秒）<input type="number" step="0.01" min="0" :max="inspection.duration" v-model.number="voiceRange.start"></label>
+              <label>静音终点（秒）<input type="number" step="0.01" min="0" :max="inspection.duration" v-model.number="voiceRange.end"></label>
+              <button class="auditLink" @click="resetRange(selectedRisk)">恢复建议</button>
+            </div>
+            <small :class="{auditWarning:!validRange(voiceRange)}">{{validRange(voiceRange)?'试听后选中静音。处理时前后各多静音 0.12 秒，保护字头和尾音。':'时间范围须在片内，并与原提示重叠。'}}</small>
+          </div>
+          <div class="row auditButtons" v-if="selectedRisk">
+            <button class="btn" @click="fixRisk">回到来源镜头</button>
+            <button class="btn" v-if="['voice','text'].includes(selectedRisk.kind)" :aria-pressed="protectIds.has(selectedRisk.id)" @click="toggleProtect(selectedRisk.id)">{{protectIds.has(selectedRisk.id)?'取消选择':selectedRisk.kind==='text'?'选中遮挡':'选中静音'}}</button>
+            <button class="btn" v-if="lastCheck.draft" @click="reviewRisk">{{checkedAlerts.has(selectedRisk.id)?'撤回复核':'已核对这一段'}}</button>
+          </div>
+        </div>
+        <div class="auditNotes">
+          <div class="row"><strong>风险提示</strong><small>{{inspection.events.length}} 段</small></div>
+          <div class="riskList" v-if="inspection.events.length">
+            <button v-for="e in inspection.events" :key="e.id" :class="{active:selectedRisk===e}" @click="pickRisk(e)">
+              <span><b>{{riskLabel(e)}}</b><em :class="{strong:e.reliable}">{{protectIds.has(e.id)?'已选处理':checkedAlerts.has(e.id)?'已核对':e.reliable?'重点检查':'需核对'}}</em></span>
+              <small>{{displayInterval(e)}}</small>
+              <small>{{e.kind==='text'?'识别得分':'相似度'}} {{e.score.toFixed(2)}} · 来源 {{shotNo(e.origin)}}</small>
+            </button>
+          </div>
+          <p v-else>暂无命中提示。请复核遮挡、快速闪现的小字与重叠人声。</p>
+          <p v-if="inspection.visual_status==='illustration'">动画按标注剪辑，请人工核对人物。</p>
+          <p v-if="inspection.visual_status==='no_targets'">没有指定受限人物，只检查画面文字。</p>
+          <template v-if="p.settings.blocked.length&&inspection.visual_status!=='illustration'">
+            <strong>参照覆盖</strong>
+            <div class="coverage"><small v-for="(kinds,pid) in inspection.coverage" :key="pid">
+              <span>{{personLabel(pid)}}</span><span :class="{auditWarning:!kinds.length}">{{kinds.map(k=>k==='face'?'人脸':'全身').join(' + ')||'无图像参照'}}{{inspection.audio?(inspection.voice.coverage[pid]?' · 声音':' · 缺声音'):''}}</span>
+            </small></div>
+          </template>
+          <p class="caution" v-for="line in inspection.warnings" :key="line">{{line}}</p>
+          <template v-if="lastCheck.applied?.length">
+            <strong>回看已处理时段</strong>
+            <div class="riskList"><button v-for="(item,i) in lastCheck.applied" :key="i" @click="revisit(item)">{{item.kind==='voice'?'试听静音':'查看遮挡'}} · {{exact(item.start)}} – {{exact(item.end)}}</button></div>
+          </template>
+          <small>文字检测覆盖常见隐私格式及 {{inspection.text.terms}} 个关键词。相似度仅供核对，无法判断身份概率。</small>
+        </div>
+      </div>
+      <div class="protectBar" v-if="actionable.length">
+        <div>
+          <button class="auditLink" @click="selectActions">{{selection.length===actionable.length?'清空选择':'全选声音与文字'}} · {{actionable.length}} 项</button>
+          <small>静音会同时消除该时段其他声音。文字用实心框遮挡。{{lastCheck.filename?'原成片仍会保留。':'处理后生成新试映版。'}}</small>
+        </div>
+        <button class="btn accent" :disabled="!selection.length" @click="applyProtection">应用处理并复检{{selection.length?' · '+selection.length:''}}</button>
+      </div>
+      <p class="protectionDone" v-if="lastCheck.changes">已执行 {{lastCheck.changes.voice||0}} 项局部静音、{{lastCheck.changes.text||0}} 项文字遮挡。请试听和回看处理边界。重新合成会从原素材开始。</p>
+      <label class="ban auditConfirm" v-if="lastCheck.draft&&inspection.requires_review"><input type="checkbox" v-model="ack" :disabled="selection.length>0||!inspection.events.every(e=>checkedAlerts.has(e.id))">我已检查所有提示及未覆盖部分，确认保存当前版本</label>
+      <div class="footer" v-if="lastCheck.draft">
+        <button class="btn" @click="close">返回剪辑</button>
+        <button class="btn accent" :disabled="!mayPublish" @click="render(false,true)">保存已复核版本</button>
+      </div>
+      <div class="footer" v-else><button class="btn" @click="rescan">重新检测成片</button><button class="btn accent" @click="close">完成</button></div>
+    </template>
+    <template v-if="modal==='screen'">
+      <video controls playsinline :src="draft.url" class="result"></video>
+      <p>{{halfSeconds(exportTime)}}　·　{{soundModes.find(a=>a.id===audioMode).name}}　·　{{audioMode==='mute'||!hasAudio?'无声':'含原声'}}。确认画面和切点后可直接保存这份文件。</p>
+      <div class="footer"><button class="btn" @click="modal='export'">调整设置</button><button class="btn" @click="openCheck()">查看复检</button><button class="btn accent" @click="render(false,true)">保存试映版</button></div>
+    </template>
+    <template v-if="modal==='done'"><video controls playsinline :src="'/api/output/'+output" class="result"></video><p>已保存至工程目录的 data\output 文件夹。</p><code>{{output}}</code><p v-if="inspection">复检结果 · {{statusNames[inspection.status]}}　人物 {{inspection.checked}} 帧 · 文字 {{inspection.text.checked}} 帧{{lastCheck.approved?' · 已人工确认':''}}</p><div class="footer"><button class="btn" @click="openCheck()">查看复检报告</button><button class="btn accent" @click="close">完成</button></div></template>
+    <template v-if="modal==='help'"><div class="guideBody">
+      <h3>01　添加素材</h3><p>按顺序加入主片，再加入同一活动的其他机位。系统会逐帧追踪全身与人脸，并比较同期声音和画面变化。动画示例里的人物来自标注。</p>
+      <h3>核对不同机位中的人物</h3><p>在「人物关联」比较两段轨迹的截图，点击可定位原片。对待核对项选择「是同一人」或「保持分开」。错配可更改归属或另立人物。核对前，系统会根据出镜设置避开相关镜头或打码。</p>
+      <h3>02　确认人物与事件</h3><p>打开画面右上角的「追踪框」，核对遮挡和交叉处的轨迹。点标签补标或取消误识别。打开「机位匹配」同步回看两路画面，错配可以解除。未匹配的镜头仍可以手动填入相同事件标签。</p>
+      <h3>03　设置出镜限制</h3><p>点人物右侧的眼睛，系统自动避开此人，优先换用同期机位，无可用镜头时跳过。再次点眼睛恢复出镜。</p>
+      <p>想保留讲话镜头时点人物旁的「打码」。已经限制出镜的人，选「自动打码」。系统按人物位置添加马赛克，位置不明时可能遮挡整个画面。开启后会重置相关镜头的手动选择，可撤销。手动禁用和其他人的避开要求优先。可在「重剪方案」中单独换镜头或跳过。</p>
+      <h3>切换镜头或机位</h3>
+      <p>为同一个人选一次样式即可。系统在本机比对多帧人脸，在匹配到的镜头里重新定位。点「下一处匹配」核对结果，拖动位置只会修正当前镜头。应用重新框选后，清晰的人脸也能帮助匹配后续镜头。侧脸、遮挡和相似面孔可能造成漏码或误码，请导出前逐段检查。</p>
+      <h3>离场和返回</h3>
+      <p>同一镜头里，系统会判断人物是否已离开，重新识别到同一个人后恢复跟踪。进度条上的蓝线标记暂停遮挡的时段，点蓝色三角可跳到恢复跟踪的位置。同框其他人的打码保持不变。低头、遮挡或人物交错时，如果还不能确认离场，会继续保护画面。</p>
+      <h3>修正跟踪位置</h3>
+      <p>跟错人时，暂停在第一帧出错的画面，点「从此帧重新框选」。在画面上拖出一个框，框住正确的人脸，点「开始跟踪」。此前的画面保持不变，之后的拖动和缩放只作用于这次框选的跟踪段。点进度条上的绿色圆点可以回到重选起点。如果一直无法识别到目标，可在他再次露面时重新框选。播放核对后点「应用打码」。</p>
+      <p>暂停在打码偏离人脸的画面，拖动框内对准人脸，或用方向键微调。拖一次，当前镜头的遮挡会沿原轨迹一起移动。后面又偏了，可再次暂停拖动，软件会在两个修正点之间平滑过渡。其他镜头和人物的位置不变。</p>
+      <p>点进度条下方的菱形回到修正点，再点「删除此点」可移除单次调整。「此处用自动位置」让遮挡在当前时刻回到原轨迹。「还原位置」清除当前段的位置修正。人物交错或转头时仍可能跟偏，请回放核对。</p>
+      <h3>选择样式，随时调整大小</h3>
+      <p>点样式缩略图看实际效果。暂停后拖遮挡框右下角，或调「遮挡范围」。选「仅此镜头」可以单独修正远景或特写。「全部镜头」下调节大小会覆盖此人各段的单独大小设置。样式和颗粒大小对这个人的所有打码镜头生效。点「应用打码」后，仍可在人物旁点「调整」或在成片复核里点「调整位置、大小和样式」。</p>
+      <p>可从「本地图片」导入照片，或在同一可信 Wi-Fi 下点「手机相册」扫码发送一张。局域网传图使用未加密的 HTTP。图片会居中裁切，透明区域填成深色。导入后即保存在本机工程中，取消预览也会保留。请避免使用带有隐私信息的图片。</p>
+      <p>重剪预览会自动合成连续画面，合成期间可分段查看。打码只处理画面，衣着、声音和字幕仍可能暴露身份。分享前请逐段核对。</p>
+      <h3>04　动态裁切与切点</h3><p>受限人物持续靠近画面边缘时可试用动态裁切。请检查整段画面，必要时切回自动匹配。在时间轴上方打开「切点分析」，逐一回看跳变。</p>
+      <h3>05　同款服装</h3><p>在「人物关联」中筛选相似衣着，逐个对照候选的脸、下装和鞋。排除一位候选后，其余候选仍需核对。</p>
+      <h3>06　声音与文字</h3><p>在「声音与文字」设置全片关键词，也可为禁止出镜的人添加姓名、工号与声音参照。先在有声素材中选 2 至 20 秒单人讲话，试听后点「添加参照」，再点「保存线索」。画外说话人也可用「添加人物」登记并关闭出镜。</p>
+      <h3>07　复核和导出</h3><p>合成后逐帧检查人物，抽帧检查画面文字。保留原声时，使用已登记的声音参照检查成片音轨。点击「回到来源镜头」修正人物标记。也可以选择对提示时段静音、遮挡文字，再点「应用处理并复检」。处理只应用于本次成片，重新合成需要重新处理。</p><p>时间轴按原镜头对齐。重剪预览按原速播放，修改工程或刷新会清空复核进度。默认导出静音。保存后可从最新报告重新检测。</p>
+    </div></template>
+  </div>
+</div>
+<div v-if="error" role="alert" class="toast" @click="error=''">{{error}}　×</div>
+</div>
+</body></html>

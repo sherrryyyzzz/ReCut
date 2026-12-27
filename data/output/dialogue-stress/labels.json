@@ -1,0 +1,483 @@
+{
+  "source": "panel96-cfr.mp4",
+  "sha256": "a4d8b4deca88f9bb91933b313e2faad16ef49cbb59748a7aae1787ac395a573d",
+  "origin": 0,
+  "duration": 96,
+  "fps": 25,
+  "frames": 2400,
+  "clock": "excerpt seconds, half-open",
+  "labels": "local manual estimates of speech and visible movement; not official transcript or gaze annotations",
+  "camera": {
+    "A": "Closeup1",
+    "B": "Closeup2",
+    "C": "Closeup3",
+    "D": "Closeup4"
+  },
+  "spoken": {
+    "A": [
+      [
+        0,
+        0.22
+      ],
+      [
+        0.74,
+        3.32
+      ],
+      [
+        3.64,
+        5.96
+      ],
+      [
+        6.54,
+        8.86
+      ],
+      [
+        9.76,
+        10.36
+      ],
+      [
+        11.64,
+        12.9
+      ],
+      [
+        13.34,
+        15.02
+      ]
+    ],
+    "B": [
+      [
+        59.38,
+        60.58
+      ],
+      [
+        61.46,
+        61.84
+      ]
+    ],
+    "C": [
+      [
+        62.66,
+        69.44
+      ],
+      [
+        70.04,
+        70.84
+      ],
+      [
+        71.14,
+        79.46
+      ],
+      [
+        79.88,
+        86.62
+      ],
+      [
+        86.96,
+        93.22
+      ],
+      [
+        93.72,
+        96.0
+      ]
+    ],
+    "D": [
+      [
+        16.18,
+        25.9
+      ],
+      [
+        26.3,
+        34.22
+      ],
+      [
+        34.58,
+        37.04
+      ],
+      [
+        37.32,
+        40.98
+      ],
+      [
+        41.32,
+        47.46
+      ],
+      [
+        47.84,
+        52.06
+      ]
+    ]
+  },
+  "exclusive": [
+    {
+      "agent": "A",
+      "start": 0,
+      "end": 0.22
+    },
+    {
+      "agent": "A",
+      "start": 0.74,
+      "end": 3.32
+    },
+    {
+      "agent": "A",
+      "start": 3.64,
+      "end": 5.96
+    },
+    {
+      "agent": "A",
+      "start": 6.54,
+      "end": 8.86
+    },
+    {
+      "agent": "A",
+      "start": 9.76,
+      "end": 10.36
+    },
+    {
+      "agent": "A",
+      "start": 11.64,
+      "end": 12.9
+    },
+    {
+      "agent": "A",
+      "start": 13.34,
+      "end": 15.02
+    },
+    {
+      "agent": "D",
+      "start": 16.18,
+      "end": 25.9
+    },
+    {
+      "agent": "D",
+      "start": 26.3,
+      "end": 34.22
+    },
+    {
+      "agent": "D",
+      "start": 34.58,
+      "end": 37.04
+    },
+    {
+      "agent": "D",
+      "start": 37.32,
+      "end": 40.98
+    },
+    {
+      "agent": "D",
+      "start": 41.32,
+      "end": 47.46
+    },
+    {
+      "agent": "D",
+      "start": 47.84,
+      "end": 52.06
+    },
+    {
+      "agent": "B",
+      "start": 59.38,
+      "end": 60.58
+    },
+    {
+      "agent": "B",
+      "start": 61.46,
+      "end": 61.84
+    },
+    {
+      "agent": "C",
+      "start": 62.66,
+      "end": 69.44
+    },
+    {
+      "agent": "C",
+      "start": 70.04,
+      "end": 70.84
+    },
+    {
+      "agent": "C",
+      "start": 71.14,
+      "end": 79.46
+    },
+    {
+      "agent": "C",
+      "start": 79.88,
+      "end": 86.62
+    },
+    {
+      "agent": "C",
+      "start": 86.96,
+      "end": 93.22
+    },
+    {
+      "agent": "C",
+      "start": 93.72,
+      "end": 96.0
+    }
+  ],
+  "total": {
+    "A": 10.98,
+    "B": 1.58,
+    "C": 31.18,
+    "D": 34.12
+  },
+  "solo": {
+    "A": 10.98,
+    "B": 1.58,
+    "C": 31.18,
+    "D": 34.12
+  },
+  "unknown": [
+    [
+      10.36,
+      11.64
+    ]
+  ],
+  "unscored_gaps": [
+    [
+      0.22,
+      0.74
+    ],
+    [
+      3.32,
+      3.64
+    ],
+    [
+      5.96,
+      6.54
+    ],
+    [
+      8.86,
+      9.76
+    ],
+    [
+      12.9,
+      13.34
+    ],
+    [
+      15.02,
+      16.18
+    ],
+    [
+      25.9,
+      26.3
+    ],
+    [
+      34.22,
+      34.58
+    ],
+    [
+      37.04,
+      37.32
+    ],
+    [
+      40.98,
+      41.32
+    ],
+    [
+      47.46,
+      47.84
+    ],
+    [
+      52.06,
+      59.38
+    ],
+    [
+      60.58,
+      61.46
+    ],
+    [
+      61.84,
+      62.66
+    ],
+    [
+      69.44,
+      70.04
+    ],
+    [
+      70.84,
+      71.14
+    ],
+    [
+      79.46,
+      79.88
+    ],
+    [
+      86.62,
+      86.96
+    ],
+    [
+      93.22,
+      93.72
+    ]
+  ],
+  "quiet": 16.86,
+  "overlap": 0,
+  "confirmed_overlap_only": true,
+  "switches": 3,
+  "gestures": [
+    {
+      "agent": "D",
+      "start": 5.6,
+      "end": 6.68,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns to screen right and returns"
+    },
+    {
+      "agent": "D",
+      "start": 6.88,
+      "end": 10.12,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Mouth corners rise, broad grin while leaning back"
+    },
+    {
+      "agent": "B",
+      "start": 12.28,
+      "end": 13.52,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Expression changes from closed lips to visible smile"
+    },
+    {
+      "agent": "C",
+      "start": 12.84,
+      "end": 15.0,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Mouth corners rise and cheeks lift"
+    },
+    {
+      "agent": "D",
+      "start": 13.4,
+      "end": 15.04,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Looks down to screen right then raises face"
+    },
+    {
+      "agent": "C",
+      "start": 24.08,
+      "end": 25.24,
+      "form": "nod",
+      "kind": "nod",
+      "note": "Short repeated vertical dips, then settles"
+    },
+    {
+      "agent": "C",
+      "start": 29.28,
+      "end": 33.08,
+      "form": "nod",
+      "kind": "nod",
+      "note": "Repeated down-up motion, several dips counted as a single bout"
+    },
+    {
+      "agent": "C",
+      "start": 34.6,
+      "end": 35.96,
+      "form": "nod",
+      "kind": "nod",
+      "note": "Repeated small dips"
+    },
+    {
+      "agent": "C",
+      "start": 40.92,
+      "end": 43.84,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Cheeks lift, smile fades back"
+    },
+    {
+      "agent": "C",
+      "start": 45.52,
+      "end": 46.36,
+      "form": "lift",
+      "kind": "lift",
+      "note": "Raises chin and returns"
+    },
+    {
+      "agent": "C",
+      "start": 50.8,
+      "end": 51.92,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Raises and tilts head then looks down"
+    },
+    {
+      "agent": "D",
+      "start": 64.64,
+      "end": 65.6,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Looks up to screen right and returns"
+    },
+    {
+      "agent": "D",
+      "start": 71.72,
+      "end": 73.6,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns to screen right and returns"
+    },
+    {
+      "agent": "D",
+      "start": 76.24,
+      "end": 78.2,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Clear smile with head tilted"
+    },
+    {
+      "agent": "D",
+      "start": 77.2,
+      "end": 77.8,
+      "form": "nod",
+      "kind": "nod",
+      "note": "Distinct dip and rebound during smile"
+    },
+    {
+      "agent": "B",
+      "start": 77.0,
+      "end": 78.8,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Smiles and leans sideways then returns"
+    },
+    {
+      "agent": "D",
+      "start": 81.32,
+      "end": 85.52,
+      "form": "nod",
+      "kind": "nod",
+      "note": "Series of down-up movements including raised brows"
+    }
+  ],
+  "head_known": [],
+  "focus": [],
+  "focus_known": [],
+  "laughs": [],
+  "offscreen": [],
+  "ui_focus": [
+    {
+      "agent": "A",
+      "start": 0,
+      "end": 16.32
+    },
+    {
+      "agent": "D",
+      "start": 16.32,
+      "end": 59.56
+    },
+    {
+      "agent": "B",
+      "start": 59.56,
+      "end": 63.12
+    },
+    {
+      "agent": "C",
+      "start": 63.12,
+      "end": 96
+    }
+  ],
+  "frozen_before_product_review": "2026-12-26T18:11:49+08:00"
+}

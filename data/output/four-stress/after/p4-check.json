@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "project": "2973817be04144b3",
+  "revision": 1,
+  "file": "p4.mp4",
+  "mode": "main",
+  "align": true,
+  "shots": 20,
+  "container_seconds": 96.0,
+  "duration_ok": true,
+  "picture": {
+    "ok": true,
+    "expected_frames": 2880,
+    "decoded_frames": 2880,
+    "checked_frames": 2880,
+    "fps": 30.0,
+    "width": 720,
+    "height": 540,
+    "expected_seconds": 96.0,
+    "seconds": 96.0,
+    "frames_by_action": {
+      "keep": 1806,
+      "mosaic": 1074
+    },
+    "max_allowed_mae": 12.0,
+    "mean_mae": 0.971,
+    "worst_mae": 2.972,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "mosaic_checked_frames": 1074,
+    "mosaic_mismatches": 0,
+    "worst_mosaic_mae": 2.972
+  },
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 4608000,
+    "decoded_samples": 4608000,
+    "windows": 32,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9979,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  }
+}

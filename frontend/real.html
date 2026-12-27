@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<title>电视遥控器设计组会 · 镜外 ReCut</title>
+<link rel="icon" href="/logo.svg">
+<script src="/real.js" defer></script>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--text:#eff0f3;--muted:#a6aab4;--line:#303237;--mint:#87edca;--gap:clamp(24px,2.8vw,48px);--rail:clamp(246px,21.5vw,334px);--outer:min(93vw,1690px)}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;background:#101113;color:var(--text);font:14px/1.55 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;display:grid;grid-template-rows:auto 1fr auto}
+a{color:inherit;text-underline-offset:4px}
+button{border:0;background:none;color:inherit;cursor:pointer;font:inherit;padding:0}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+header{border-bottom:1px solid var(--line);background:#17181b}
+.bar,footer{display:flex;align-items:center;width:var(--outer);margin:auto;justify-content:space-between;gap:16px}
+.bar{min-height:64px}
+.brand,.open,.info,.toggle button,.jump{display:flex;align-items:center}
+.brand{font-size:18px;font-weight:650;letter-spacing:-.45px;gap:10px}
+.brand img{width:31px;height:31px}
+.brand small{margin-left:9px;padding-left:18px;border-left:1px solid #42444a;color:#b6b8c2;font-size:13px;font-weight:450;letter-spacing:.06em}
+.open{justify-content:center;gap:7px;background:var(--mint);border-radius:7px;color:#102b22;text-decoration:none;font-size:13px;font-weight:600;min-height:35px;padding:0 15px}
+.open:hover{background:#a6f6db}
+svg{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+main{width:var(--outer);max-width:calc((100dvh - 166px)*1.77778 + var(--rail) + var(--gap));align-self:center;justify-self:center;display:grid;grid-template-columns:minmax(0,1fr) var(--rail);grid-template-rows:auto auto 1fr;column-gap:var(--gap);row-gap:clamp(18px,3.5vh,38px);margin:22px 0}
+.stage{grid-column:1;grid-row:1/4;position:relative;align-self:center;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#050608;box-shadow:0 0 0 1px #ffffff12}
+video{display:block;width:100%;height:100%;object-fit:contain;background:#050608;position:absolute;inset:0}
+#error{position:absolute;top:10%;left:5%;width:90%;background:#241c19;color:#ffcfaf;padding:12px;text-align:center;border-radius:7px}
+.intro,.toggle,nav{grid-column:2;min-width:0}
+.intro{align-self:start}
+.info{gap:10px;color:var(--mint);font-size:12px;font-weight:550;letter-spacing:.065em}
+.info time{font-weight:450;color:#aaadb6;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.info i{width:3px;height:3px;background:#74767d;border-radius:50%}
+h1{margin:12px 0 13px;font-weight:650;font-size:clamp(23px,2vw,31px);line-height:1.4;letter-spacing:-.03em}
+p{margin:0}
+.intro p{font-size:14px;line-height:1.85;color:#bdc0ca}
+.intro strong{color:#f5f6fa;font-weight:550}
+.toggle{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#212329;border:1px solid #33353c;border-radius:9px;padding:3px}
+.toggle.four{grid-template-columns:1fr 1fr 1.22fr .8fr}
+.toggle button{justify-content:center;min-height:37px;gap:7px;font-size:13px;color:#c3c6cf;border-radius:6px;white-space:nowrap}
+.toggle button:hover{background:#ffffff08;color:#fff}
+.toggle button[aria-pressed=true]{background:#394140;color:#a2f7d8;font-weight:600}
+nav{align-self:end}
+h2{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px;font-size:14px;font-weight:550}
+h2 small{font-weight:400;font-size:12px;color:#979ba5}
+.jump{gap:13px;width:100%;border-top:1px solid var(--line);min-height:clamp(46px,6.8vh,68px);text-align:left;color:#d4d6dd;font-size:14px;transition:color .15s}
+.jump:last-child{border-bottom:1px solid var(--line)}
+.jump time{font:13px/1.4 Consolas,monospace;color:#9ea2ad}
+.jump svg{margin-left:auto;width:15px;height:15px;color:#83878f}
+.jump:hover,.jump:hover time,.jump:hover svg,.jump[aria-current] time,.jump[aria-current] svg{color:var(--mint)}
+.jump[aria-current] svg{fill:currentColor}
+footer{min-height:56px;padding:13px 0;border-top:1px solid var(--line);font-size:12px;color:#989ca6}
+footer span{white-space:nowrap}
+footer a{color:#babecc}
+footer a:hover{color:var(--mint)}
+@media(min-width:901px) and (max-height:630px){
+ .bar{min-height:49px}.brand img{width:26px;height:26px}
+ main{max-width:calc((100dvh - 117px)*1.77778 + var(--gap) + var(--rail));margin:11px 0;row-gap:13px}
+ h1{font-size:22px;margin:6px 0}.intro p{font-size:13px;line-height:1.55}
+ .jump{min-height:37px;font-size:13px}.toggle button{min-height:30px}h2{margin-bottom:6px}
+ footer{min-height:40px;padding:8px 0}
+}
+@media(max-width:900px){
+ :root{--outer:min(92vw,760px)}
+ .bar{min-height:55px}.brand{font-size:16px;gap:8px}.brand img{width:27px;height:27px}
+ .open{font-size:12px;min-height:33px;padding:0 11px}
+ main{max-width:none;display:flex;flex-direction:column;gap:15px;margin:19px auto;align-self:start}
+ .intro{order:-1;width:100%}.intro p{font-size:13px;line-height:1.7}
+ h1{font-size:22px;margin:5px 0 7px}
+ .stage{width:100%}.toggle button{min-height:35px}
+ .jump{min-height:43px}nav{align-self:stretch}
+ footer{flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;font-size:11px;line-height:1.65}
+}
+@media(max-width:500px){.brand small{display:none}.intro p{font-size:12.5px}.info{font-size:11px}h1{font-size:20px}}
+.moreFilm{color:#c1c7d1;text-decoration:none;font-size:12px}.moreFilm:hover,#otherEdit:hover{color:var(--mint)!important}
+@media(max-width:600px){.bar{gap:8px;flex-wrap:wrap;padding:9px 0}.open{font-size:12px;padding:0 9px}.brand small{display:none}.brand{font-size:14px}.brand img{width:22px;height:22px}.moreFilm{order:4;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><img src="/logo.svg" alt="">镜外 ReCut<small>真人演示</small></div>
+    <a id="otherEdit" style="margin-left:auto;color:#b9bcc5;font-size:12px;text-decoration:none">对照上一版</a>
+    <a id="otherFilm" class="moreFilm" href="/real.html?version=field" hidden>看四人实拍 · 96 秒</a>
+    <a class="open" id="editor">打开剪辑工程<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+  </div>
+</header>
+<main>
+  <div class="stage">
+    <video id="compare" controls playsinline preload="auto" poster="/media/6e027e2ea10a4d3b/thumbs/meeting.jpg" aria-label="左侧主剪，右侧重剪"></video>
+    <video id="result" controls playsinline preload="auto" aria-label="单独播放重剪成片" hidden></video>
+    <p id="error" role="alert" hidden></p>
+  </div>
+  <section class="intro">
+    <div class="info">四人会议实录<i></i><time id="runtime"></time></div>
+    <h1>电视遥控器设计组会</h1>
+    <p>假设<strong>浅色短发的界面设计师</strong>撤回出镜许可，看看同一场讨论如何从其他机位继续。</p>
+  </section>
+  <div class="toggle" role="group" aria-label="播放版本">
+    <button aria-pressed="true" aria-controls="compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M12 5v14"/></svg>左右对比</button>
+    <button aria-pressed="false" aria-controls="result"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>重剪成片</button>
+  </div>
+  <nav aria-label="关键片段">
+    <h2>关键片段<small>点击跳转播放</small></h2>
+    <div id="chapters"></div>
+  </nav>
+</main>
+<footer>
+  <span><a href="https://groups.inf.ed.ac.uk/ami/corpus/" target="_blank" rel="noopener noreferrer">AMI Meeting Corpus · ES2002a</a>　/　<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></span>
+  <p>四位参与者扮演设计团队成员。视频经节选与重剪，撤回出镜许可为演示设定。</p>
+</footer>
+</body>
+</html>

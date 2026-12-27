@@ -1,0 +1,33 @@
+{
+  "scene": "talk",
+  "version": "before",
+  "job": "final",
+  "sha256": "b258615457ab93424b34ef2ccdbba3455a96dd938f65497a7ef4ec93568123ec",
+  "scan": 19.46762559999479,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 102,
+    "BodyModels.detect": 87,
+    "BodyModels.embed": 55,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 1.099212000030093,
+    "FaceIndex.add": 11.02168999996502,
+    "BodyModels.detect": 1.8153530000708997,
+    "BodyModels.embed": 0.1724967003101483,
+    "BodyIndex.observe": 3.702137500338722,
+    "engine._scan": 16.6973316000076,
+    "motion_heads.prepare": 4.060001811012626e-05,
+    "return_tracks.prepare": 8.100003469735384e-06
+  },
+  "people": 3,
+  "shots": 3,
+  "target": "p2",
+  "plan": 0.3414782000472769,
+  "export": 4.706737999978941,
+  "total": 24.515841800021008
+}

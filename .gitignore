@@ -1,0 +1,25 @@
+# Machine-local dependencies and scratch space
+/runtime/
+/cache/
+/logs/
+__pycache__/
+*.py[cod]
+/.venv/
+# Local projects contain original media, face thumbnails and names
+/data/*
+!/data/samples/
+!/data/samples/**
+*.sqlite3*
+*.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite-*
+.DS_Store
+Thumbs.db
+*.log

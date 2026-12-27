@@ -1,0 +1,19 @@
+{
+  "highlights": [
+    [
+      1,
+      11
+    ],
+    [
+      15,
+      25
+    ],
+    [
+      27,
+      37
+    ]
+  ],
+  "differences_s": 2.4,
+  "scored": "2026-12-26T19:40:27+08:00",
+  "labels_sha256": "370892fea29341b4bb5ebb6fecc7b0d50a3f8c0f6be6b36e74bb2d0f2bfa78e7"
+}

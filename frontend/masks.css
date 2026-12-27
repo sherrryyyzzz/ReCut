@@ -1,0 +1,184 @@
+.maskAdjust,.maskEditHere{font-size:12px;color:#d1befd;background:#b59aff13;border:1px solid #b59aff22;padding:6px 8px;min-width:0}
+.maskAdjust{flex:1 1 100%;justify-content:flex-start;gap:5px;margin-top:2px}
+.maskAdjust span,.maskShot span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.maskAdjust b{margin-left:auto;font-weight:500;white-space:nowrap}
+.maskEditHere{width:100%;margin:4px 0}
+.dialog.maskDialog{width:min(912px,100%);max-height:calc(100dvh - 40px);gap:14px;padding:18px 22px;overscroll-behavior:contain}
+.maskDialog>.row{border-bottom:1px solid var(--line);padding-bottom:12px}
+.maskLoading{padding:32px 0;text-align:center;color:var(--muted)}
+.maskDecoder{position:fixed;top:0;left:0;width:1px;height:1px;pointer-events:none;opacity:0}
+.maskSplit{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);gap:24px}
+.maskPreview,.maskPalette,.maskPhone{min-width:0;align-self:start}
+.maskDialog b{font-size:14px}
+.maskShot,.maskSamples{height:32px;margin-bottom:10px}
+.maskShot b{min-width:0;display:flex;gap:7px;align-items:center}
+.maskShot svg{color:#cbafff}
+.maskShot select{width:auto;max-width:66%;padding:4px 8px;font-size:12px;background:#27292f}
+.maskLinks{margin-top:12px;padding:10px 12px;border:1px solid #b59aff26;border-radius:9px;background:#b59aff0b}
+.maskLinks strong,.maskLinks button{display:flex;align-items:center;gap:4px;color:#d4beff;font-size:12px}
+.maskLinks button{color:var(--accent);padding:3px 0;white-space:nowrap}
+.maskLinks small{margin-top:3px}
+.maskPlayer{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;min-height:130px;background:#090a0d;border-radius:10px;overflow:hidden}
+.maskView{position:relative;max-width:100%}
+.maskView canvas{display:block;cursor:pointer;max-width:100%;max-height:clamp(180px,42vh,356px);margin:auto}
+.maskBounds{position:absolute;pointer-events:none;box-shadow:0 0 0 1px #0006,inset 0 0 0 1.5px var(--accent)}
+.maskBounds:before{content:"";display:block;position:absolute;inset:0;background:
+  linear-gradient(white,white) top left / 8px 2px,
+  linear-gradient(white,white) top left / 2px 8px,
+  linear-gradient(white,white) top right / 8px 2px,
+  linear-gradient(white,white) top right / 2px 8px,
+  linear-gradient(white,white) bottom left / 8px 2px,
+  linear-gradient(white,white) bottom left / 2px 8px;background-repeat:no-repeat}
+.maskBounds.active{z-index:1}
+.maskBounds:not(.active){opacity:.65}
+.maskBounds button{position:absolute;pointer-events:auto;touch-action:none;user-select:none}
+.maskBounds .maskMove{inset:0;cursor:grab;width:100%;height:100%;border-radius:0}
+.maskMove svg{pointer-events:none;border-radius:50%;width:min(65%,27px);height:auto;max-height:65%;color:white;background:#0c1726a6;box-shadow:0 0 0 1px #fff6;padding:3px;transition:opacity .14s}
+.maskMove:hover svg,.maskMove:focus-visible svg{background:#12332eeb;color:var(--accent)}
+.maskBounds.moving .maskMove{cursor:grabbing}
+.maskBounds.moving .maskMove svg{opacity:.15}
+.maskBounds.moving{box-shadow:0 0 0 1px #092721cc,inset 0 0 0 2px var(--accent)}
+.maskBounds .maskGrip{right:-10px;bottom:-10px;width:24px;height:24px;cursor:nwse-resize}
+.maskGrip:after{content:"";width:12px;height:12px;background:var(--accent);border-radius:3px;border:2px solid #f8ffff;box-shadow:0 1px 5px #0009}
+.maskBounds button:hover:not(:disabled){background:transparent}
+.maskGrip:hover:after,.maskBounds.resizing .maskGrip:after{transform:scale(1.15);background:#4bdea9}
+.maskDialog input[type=range]{accent-color:var(--accent);width:100%;min-width:0;margin:0;height:19px;cursor:pointer}
+.maskScrub,.maskScale{display:flex;align-items:center;gap:12px;font-variant-numeric:tabular-nums}
+.maskScrub{height:40px}
+.maskScrub>button{width:24px;height:26px}
+.maskScrub small{white-space:nowrap;color:#c3c7d1;font-size:11px}
+.maskSeek{flex:1;min-width:0;position:relative;display:flex;align-items:center}
+.maskMarks{position:absolute;top:calc(50% + 4px);left:8px;right:8px}
+.maskMarks button{position:absolute;width:15px;height:15px;transform:translateX(-50%)}
+.maskMarks button:after{content:"";width:7px;height:7px;background:#bd9dff;border-radius:1px;transform:rotate(45deg);box-shadow:0 0 0 1px #15161a}
+.maskMarks button.here,.maskMarks button:hover{z-index:1}
+.maskMarks button.here:after,.maskMarks button:hover:after{background:var(--accent);box-shadow:0 0 0 1px #101113,0 0 0 2px var(--accent)}
+.maskMarks .maskSegment{bottom:6px}
+.maskMarks .maskSegment:after{width:8px;height:8px;border-radius:100%;background:var(--accent)}
+.maskMarks .maskGap,.maskMarks .maskReturn{bottom:8px;z-index:1;height:12px}
+.maskMarks .maskGap{min-width:2px;transform:none;padding:0}
+.maskMarks .maskGap:after{transform:none;background:#90c9ff;width:100%;height:3px;border-radius:2px}
+.maskMarks .maskReturn:after{clip-path:polygon(0 0,100% 0,50% 100%);transform:none;background:#90c9ff;width:10px;height:8px}
+.maskPresence{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:5px;font-size:12px;gap:3px}
+.maskPresence span,.maskPresence button{color:#a6d6ff;display:flex;gap:3px;align-items:center}
+.maskPresence button:hover:not(:disabled){color:white}
+.maskSelectSurface{position:absolute;inset:0;cursor:crosshair;touch-action:none;user-select:none;overflow:hidden;box-shadow:inset 0 0 0 1px #fff4}
+.maskSelectSurface .drawn{box-shadow:0 0 0 1px #0005,inset 0 0 0 2px var(--accent),0 0 0 100vmax #080b146e}
+.maskFrozen,.maskTrackInfo{display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.maskFrozen{justify-content:space-between;color:#b5bbc8;padding:10px 0}
+.maskFrozen span{color:#f6bd8e}
+.maskTrackInfo{margin-top:5px;flex-wrap:wrap}
+.maskTrackInfo button:last-child{margin-left:auto;color:#c3b1f7}
+.maskGuide{align-self:start;min-width:0;padding-top:5px}
+.maskGuide h3,.maskBoxState{display:flex;align-items:center;gap:8px}
+.maskGuide h3{font-size:16px;margin:0}
+.maskGuide h3 svg,.maskBoxState{color:var(--accent)}
+.maskGuide p,.maskGuide small{display:block;line-height:1.7}
+.maskGuide p{margin:12px 0;color:#c7cbd6}
+.maskBoxState{background:#66edc00d;border:1px dashed #66edc044;border-radius:8px;padding:11px;font-size:13px}
+.maskGuide progress{accent-color:var(--accent);width:100%;height:9px;margin-top:20px}
+.maskFoot.maskConfirm{justify-content:flex-end}
+.maskPosition{border-top:1px solid var(--line);padding:9px 0}
+.maskPosition .row{height:24px;justify-content:flex-start;gap:7px}
+.maskPosition b{white-space:nowrap}
+.maskPosition b span{font-weight:400;font-size:11px;background:#b799ea16;color:#d2bafa;padding:2px 6px;border-radius:5px;margin-left:4px}
+.maskPosition select{width:auto;padding:2px 6px;font-size:12px}
+.maskPosition small,.maskPointTools{display:flex;align-items:center;min-height:22px;margin-top:3px}
+.maskPointTools,.maskPosition button{font-size:12px}
+.maskPointTools{gap:10px}
+.maskPointTools span,.maskPosition button{color:#c3b1f7;white-space:nowrap}
+.maskPointTools span{margin-right:auto}
+.maskPointTools em{color:var(--muted);font-style:normal}
+.maskPosition button{gap:3px;color:var(--accent);padding-block:2px}
+.maskPosition .maskRestore{margin-left:auto;color:#c4c8d0}
+.maskPosition .maskRetarget{margin-left:auto;gap:5px;padding:5px 9px;background:#66edc011;border:1px solid #66edc02e;border-radius:7px}
+.maskPosition .maskRetarget:hover:not(:disabled){background:#66edc01c;border-color:#66edc06b}
+.maskPosition .maskRestore+.maskRetarget{margin-left:4px}
+.maskPosition .maskPointTools button:last-child{color:#ffb4a5}
+.maskDialog input[type=range]:disabled{cursor:default}
+.maskSizing,.maskGrain,.maskImport{border-top:1px solid var(--line);padding-top:12px}
+.maskScope{display:flex;gap:3px;padding:3px;background:#121317;border-radius:8px}
+.maskScope button{font-size:12px;color:#b7bbc6;padding:4px 10px;border-radius:5px}
+.maskScope button[aria-pressed=true]{background:#223d38;color:var(--accent)}
+.maskScale{margin:7px 0}
+.maskScale output{flex:0 0 54px;padding:3px 6px;text-align:center;font-size:13px;border:1px solid #3b3e45;background:#15161a;border-radius:6px;color:var(--accent)}
+.maskSizing small,.maskPalette small{display:block;line-height:1.6}
+.maskDialog .maskRisk{color:#f6bd8e;font-size:12px}
+.maskTiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.maskTiles button,.maskRecent button{position:relative;display:block;color:#c9cbd4;overflow:hidden;background:#26282e;border-radius:9px;border:1px solid #383b43}
+.maskTiles button[aria-pressed=true],.maskRecent button[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);background:#1d3933;color:var(--accent)}
+.maskTiles button:hover:not(:disabled),.maskRecent button:hover:not(:disabled){border-color:var(--accent)}
+.maskTiles canvas,.maskRecent img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:cover}
+.maskTiles span{display:block;font-size:12px;line-height:26px}
+.maskTiles svg{position:absolute;top:5px;right:5px;border-radius:50%;background:var(--accent);stroke-width:3;color:#12362a;padding:3px}
+.maskImport,.maskGrain{margin-top:15px}
+.maskSources{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 6px}
+.maskDialog .maskSources button{font-weight:500;padding:0 8px;height:37px}
+.maskSources svg{color:#d2c0ff}
+.maskRecent{margin:10px 0 6px;display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.maskRecent img{aspect-ratio:1}
+.maskPhone{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:4px 14px}
+.maskPhone img{width:min(205px,100%);image-rendering:pixelated;border-radius:8px;background:#fff;padding:7px}
+.maskPhone strong{color:var(--accent);font-variant-numeric:tabular-nums}
+.maskPhone small{line-height:1.6}
+.maskBack{align-self:start;color:var(--accent);margin-bottom:4px}
+.maskFoot{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;gap:10px}
+.maskReset{font-size:12px;color:#b9bcc8;margin-right:auto;gap:5px}
+.maskFoot small{margin-right:7px}
+@media(max-height:740px) and (min-width:761px){
+  .dialog.maskDialog{gap:10px;padding-block:13px}
+  .maskDialog>.row{padding-bottom:9px}
+  .maskFoot{padding-top:10px}
+  .maskImport,.maskGrain{margin-top:10px;padding-top:9px}
+  .maskLinks{margin-top:7px;padding:6px 10px}
+  .maskTiles canvas{max-height:9.25vh}
+  .maskView canvas{max-height:clamp(180px,calc(100vh - 455px),288px)}
+  .maskPosition{padding:6px 0}
+  .maskSizing{padding-top:8px}
+}
+@media(max-width:760px){
+  .dialog.maskDialog{max-height:calc(100dvh - 22px);padding:13px 15px;gap:10px}
+  .maskSplit{grid-template-columns:minmax(0,1fr);gap:8px}
+  .maskPreview{display:contents}
+  .maskSplit:not(.maskShowQR) .maskPlayer{position:sticky;top:-13px;z-index:2;box-shadow:0 0 0 6px #1c1d22,0 5px 10px #10111444}
+  .maskShowQR .maskPreview{display:none}
+  .maskFoot{position:sticky;bottom:-14px;background:#1c1d22;z-index:3;padding:9px 0 12px;gap:7px}
+  .maskFoot small{display:none}
+  .maskView canvas{max-height:min(28vh,280px)}
+  .maskShot,.maskSamples{margin-bottom:0}
+  .maskTiles{gap:7px}
+  .maskTiles canvas{max-height:70px}
+  .maskSamples{height:23px}
+  .maskScope button{padding-inline:7px}
+  .maskScrub{height:31px}
+  .maskPosition{padding:5px 0 0}
+  .maskPosition .row{height:auto;min-height:28px;flex-wrap:wrap}
+  .maskGuide{padding-top:0}
+  .maskGuide p{font-size:13px;margin:6px 0;line-height:1.45}
+  .maskGuide small{font-size:12px;line-height:1.45}
+  .maskGuide h3{font-size:14px}
+  .maskBoxState{padding:6px 8px}
+  .maskSizing{padding-top:7px}
+  .maskTiles button,.maskSources button,.maskGrain input{scroll-margin-top:calc(28vh + 18px)}
+  .maskPhone{padding-inline:4px}
+}
+@media(max-height:480px){
+  .maskSplit:not(.maskShowQR) .maskPlayer{position:static;box-shadow:none}
+}
+@media(max-width:430px){
+  .maskPointTools em,.maskPosition select+.maskRestore svg{display:none}
+  .maskPointTools{gap:5px}
+  .maskPosition .row{gap:4px}
+  .maskPosition .maskRetarget{padding:5px 6px;margin-left:auto}
+  .maskPosition .maskRestore{order:1}
+  .maskPosition .maskRestore+.maskRetarget{margin-left:auto}
+  .maskTrackInfo{gap:3px}
+  .maskPosition select{padding-inline:3px}
+  .maskFoot .maskReset{font-size:11px}
+  .maskFoot .maskReset svg{display:none}
+  .maskScrub small{font-size:10px}
+  .maskFrameNote{display:none}
+  .maskScrub{gap:6px}
+  .dialog.maskDialog{padding-inline:12px}
+  .maskScope button{padding-inline:6px}
+}

@@ -1,0 +1,87 @@
+{
+  "main": [
+    {
+      "start": 0,
+      "end": 3,
+      "people": [
+        "p1"
+      ],
+      "event": "开场"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "people": [
+        "p2"
+      ],
+      "event": "传球"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "people": [
+        "p3"
+      ],
+      "event": "接应"
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "people": [
+        "p1"
+      ],
+      "event": "出手"
+    },
+    {
+      "start": 12,
+      "end": 15,
+      "people": [],
+      "event": "进球"
+    },
+    {
+      "start": 15,
+      "end": 18,
+      "people": [
+        "p3"
+      ],
+      "event": "庆祝"
+    }
+  ],
+  "alt": [
+    {
+      "start": 0,
+      "end": 3,
+      "people": [],
+      "event": "开场"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "people": [],
+      "event": "出手"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "people": [],
+      "event": "进球"
+    }
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "name": "7 号球员",
+      "thumb": "p1.jpg"
+    },
+    {
+      "id": "p2",
+      "name": "12 号球员",
+      "thumb": "p2.jpg"
+    },
+    {
+      "id": "p3",
+      "name": "3 号球员",
+      "thumb": "p3.jpg"
+    }
+  ]
+}

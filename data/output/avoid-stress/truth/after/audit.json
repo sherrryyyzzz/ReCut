@@ -1,0 +1,369 @@
+{
+  "p1": {
+    "duration": 96.0,
+    "review_seconds": {
+      "people": {
+        "cropped": 0,
+        "uncropped": 0
+      },
+      "fragments": {
+        "cropped": 16.8,
+        "uncropped": 0
+      }
+    },
+    "events": [
+      {
+        "shot": "v1_s9",
+        "use": "v1_s9",
+        "kind": "fragments",
+        "source": [
+          41.04,
+          41.76
+        ],
+        "crop": true,
+        "master": [
+          41.04,
+          41.76
+        ],
+        "output": [
+          41.04,
+          41.76
+        ]
+      },
+      {
+        "shot": "v1_s9",
+        "use": "v1_s9",
+        "kind": "fragments",
+        "source": [
+          42.52,
+          43.2
+        ],
+        "crop": true,
+        "master": [
+          42.52,
+          43.2
+        ],
+        "output": [
+          42.52,
+          43.2
+        ]
+      },
+      {
+        "shot": "v1_s15",
+        "use": "v5_s16",
+        "kind": "fragments",
+        "source": [
+          69.4,
+          75.0
+        ],
+        "crop": true,
+        "master": [
+          67.4,
+          73.0
+        ],
+        "output": [
+          67.4,
+          73.0
+        ]
+      },
+      {
+        "shot": "v1_s16",
+        "use": "v5_s17",
+        "kind": "fragments",
+        "source": [
+          75.0,
+          80.2
+        ],
+        "crop": true,
+        "master": [
+          73.0,
+          78.2
+        ],
+        "output": [
+          73.0,
+          78.2
+        ]
+      },
+      {
+        "shot": "v1_s18",
+        "use": "v1_s18",
+        "kind": "fragments",
+        "source": [
+          82.2,
+          86.8
+        ],
+        "crop": true,
+        "master": [
+          82.2,
+          86.8
+        ],
+        "output": [
+          82.2,
+          86.8
+        ]
+      }
+    ],
+    "sample_count": 53,
+    "sheets": [
+      "p1-01.jpg",
+      "p1-02.jpg"
+    ]
+  },
+  "p4": {
+    "duration": 96.0,
+    "review_seconds": {
+      "people": {
+        "cropped": 0.44,
+        "uncropped": 0
+      },
+      "fragments": {
+        "cropped": 0.28,
+        "uncropped": 0
+      }
+    },
+    "events": [
+      {
+        "shot": "v1_s6",
+        "use": "v2_s7",
+        "kind": "fragments",
+        "source": [
+          28.2,
+          28.32
+        ],
+        "crop": true,
+        "master": [
+          26.6,
+          26.72
+        ],
+        "output": [
+          26.6,
+          26.72
+        ]
+      },
+      {
+        "shot": "v1_s6",
+        "use": "v2_s7",
+        "kind": "people",
+        "source": [
+          28.32,
+          28.76
+        ],
+        "crop": true,
+        "master": [
+          26.72,
+          27.16
+        ],
+        "output": [
+          26.72,
+          27.16
+        ]
+      },
+      {
+        "shot": "v1_s6",
+        "use": "v2_s7",
+        "kind": "fragments",
+        "source": [
+          28.76,
+          28.92
+        ],
+        "crop": true,
+        "master": [
+          27.16,
+          27.32
+        ],
+        "output": [
+          27.16,
+          27.32
+        ]
+      }
+    ],
+    "sample_count": 8,
+    "sheets": [
+      "p4-01.jpg"
+    ]
+  },
+  "p6": {
+    "duration": 96.0,
+    "review_seconds": {
+      "people": {
+        "cropped": 0,
+        "uncropped": 0
+      },
+      "fragments": {
+        "cropped": 18.68,
+        "uncropped": 0
+      }
+    },
+    "events": [
+      {
+        "shot": "v1_s5",
+        "use": "v1_s5",
+        "kind": "fragments",
+        "source": [
+          23.32,
+          24.0
+        ],
+        "crop": true,
+        "master": [
+          23.32,
+          24.0
+        ],
+        "output": [
+          23.32,
+          24.0
+        ]
+      },
+      {
+        "shot": "v1_s10",
+        "use": "v2_s11",
+        "kind": "fragments",
+        "source": [
+          48.0,
+          50.0
+        ],
+        "crop": true,
+        "master": [
+          46.4,
+          48.4
+        ],
+        "output": [
+          46.4,
+          48.4
+        ]
+      },
+      {
+        "shot": "v1_s11",
+        "use": "v1_s11",
+        "kind": "fragments",
+        "source": [
+          48.4,
+          53.6
+        ],
+        "crop": true,
+        "master": [
+          48.4,
+          53.6
+        ],
+        "output": [
+          48.4,
+          53.6
+        ]
+      },
+      {
+        "shot": "v1_s15",
+        "use": "v2_s16",
+        "kind": "fragments",
+        "source": [
+          69.0,
+          74.6
+        ],
+        "crop": true,
+        "master": [
+          67.4,
+          73.0
+        ],
+        "output": [
+          67.4,
+          73.0
+        ]
+      },
+      {
+        "shot": "v1_s16",
+        "use": "v1_s16",
+        "kind": "fragments",
+        "source": [
+          73.0,
+          78.2
+        ],
+        "crop": true,
+        "master": [
+          73.0,
+          78.2
+        ],
+        "output": [
+          73.0,
+          78.2
+        ]
+      }
+    ],
+    "sample_count": 57,
+    "sheets": [
+      "p6-01.jpg",
+      "p6-02.jpg"
+    ]
+  },
+  "p22": {
+    "duration": 96.0,
+    "review_seconds": {
+      "people": {
+        "cropped": 0,
+        "uncropped": 0
+      },
+      "fragments": {
+        "cropped": 14.6,
+        "uncropped": 0
+      }
+    },
+    "events": [
+      {
+        "shot": "v1_s9",
+        "use": "v1_s9",
+        "kind": "fragments",
+        "source": [
+          38.4,
+          43.2
+        ],
+        "crop": true,
+        "master": [
+          38.4,
+          43.2
+        ],
+        "output": [
+          38.4,
+          43.2
+        ]
+      },
+      {
+        "shot": "v1_s18",
+        "use": "v1_s18",
+        "kind": "fragments",
+        "source": [
+          82.2,
+          86.8
+        ],
+        "crop": true,
+        "master": [
+          82.2,
+          86.8
+        ],
+        "output": [
+          82.2,
+          86.8
+        ]
+      },
+      {
+        "shot": "v1_s20",
+        "use": "v5_s21",
+        "kind": "fragments",
+        "source": [
+          92.8,
+          98.0
+        ],
+        "crop": true,
+        "master": [
+          90.8,
+          96.0
+        ],
+        "output": [
+          90.8,
+          96.0
+        ]
+      }
+    ],
+    "sample_count": 43,
+    "sheets": [
+      "p22-01.jpg",
+      "p22-02.jpg"
+    ]
+  }
+}

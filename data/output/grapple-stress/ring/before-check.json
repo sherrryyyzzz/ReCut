@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "project": "ring",
+  "revision": 0,
+  "file": "output.mp4",
+  "mode": "mute",
+  "align": false,
+  "shots": 4,
+  "container_seconds": 20.0,
+  "duration_ok": true,
+  "picture": {
+    "ok": true,
+    "expected_frames": 600,
+    "decoded_frames": 600,
+    "checked_frames": 600,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "expected_seconds": 20.0,
+    "seconds": 20.0,
+    "frames_by_action": {
+      "mosaic": 582,
+      "keep": 18
+    },
+    "max_allowed_mae": 12.0,
+    "mean_mae": 0.534,
+    "worst_mae": 1.151,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "mosaic_checked_frames": 582,
+    "mosaic_mismatches": 0,
+    "worst_mosaic_mae": 1.139
+  },
+  "audio": {
+    "ok": true,
+    "status": "silent_export"
+  }
+}

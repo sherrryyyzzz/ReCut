@@ -1,0 +1,31 @@
+{
+  "scene": "ring",
+  "version": "before",
+  "job": "final2",
+  "sha256": "3361279eb0ab2b95fc2d5044deffb43cd0ec7a85c194ad3d9866f0ed8ae640de",
+  "scan": 17.353201999969315,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 126,
+    "BodyModels.detect": 188,
+    "BodyModels.embed": 151,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1,
+    "scene_heads.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 1.320000900013838,
+    "FaceIndex.add": 7.772984600276686,
+    "BodyModels.detect": 3.381928699556738,
+    "BodyModels.embed": 0.4416099005029537,
+    "BodyIndex.observe": 4.826590300013777,
+    "engine._scan": 13.575554899987765,
+    "motion_heads.prepare": 1.969997538253665e-05,
+    "return_tracks.prepare": 6.999995093792677e-06,
+    "scene_heads.prepare": 2.6399968191981316e-05
+  },
+  "people": 59,
+  "shots": 4
+}

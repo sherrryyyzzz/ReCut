@@ -1,0 +1,27 @@
+{
+  "freeze": "8bfd09f645d4cb0b30c4fde63471fc8e5a54fb7761179caa2cf52cb9149f41c4",
+  "recorded": "2026-12-26T21:06:55+08:00",
+  "selector": "f0a6c350f7c76a283533778332e9ce600325f669c03743acbfb41c75572e6c47",
+  "sha256": "b6b3c9e08ee5319fa984dffba229445e388097ebd119aab770db388b61aef151",
+  "archive_index": "57a0928a6fa23ffea6c30cfe90c30b3789bc4cc656f95886c5072ccbc2ead553",
+  "site_order": [
+    "ES",
+    "IS",
+    "TS"
+  ],
+  "excluded": [
+    "EN2001",
+    "ES2002",
+    "ES2003",
+    "ES2008",
+    "IN1002",
+    "IS1000",
+    "IS1008",
+    "IS1009"
+  ],
+  "start": 0,
+  "stop": 296,
+  "step": 8,
+  "ordering": "listener minimum 2 then 0; start, site, ID, blocked seat A-D",
+  "n": 9
+}

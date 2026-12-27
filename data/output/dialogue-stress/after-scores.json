@@ -1,0 +1,284 @@
+{
+  "duration_s": 96,
+  "eligible_s": 66.88,
+  "matched_s": 56.3,
+  "matched_pct": 84.18,
+  "all_solo_s": 66.88,
+  "all_solo_pct": 84.18,
+  "solo_off_camera_s": 0.0,
+  "blocked_solo_s": 10.98,
+  "each": {
+    "B": {
+      "eligible_s": 1.58,
+      "matched_s": 1.58,
+      "matched_pct": 100.0
+    },
+    "C": {
+      "eligible_s": 31.18,
+      "matched_s": 26.38,
+      "matched_pct": 84.61
+    },
+    "D": {
+      "eligible_s": 34.12,
+      "matched_s": 28.34,
+      "matched_pct": 83.06
+    }
+  },
+  "closeup_s": 96.0,
+  "longest_s": 11.6,
+  "runs": 15,
+  "runs_over_12s": 0,
+  "runs_under_2s": 0,
+  "no_word_s": 18.14,
+  "overlap_s": 0,
+  "cut_gap_s": 0,
+  "non_closeup_s": 0,
+  "shown_off_camera_s": 0,
+  "blocked_closeup_s": 0,
+  "listener_s": 21.56,
+  "gaze_known_s": 0,
+  "gazing_at_speaker_s": null,
+  "gazing_pct": null,
+  "gaze_missing_s": 21.56,
+  "head_missing_s": 10.3,
+  "when_blocked_speaks": {
+    "listener_s": 10.98,
+    "gaze_known_s": 0,
+    "gazing_at_speaker_s": null,
+    "gazing_pct": null,
+    "gaze_missing_s": 10.98,
+    "head_missing_s": 6.28
+  },
+  "reaction_total": 17,
+  "reaction_hits": 7,
+  "reaction_events": [
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 5.6,
+      "end": 6.68,
+      "shown_s": 0.28,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "form": "smile",
+      "start": 6.88,
+      "end": 10.12,
+      "shown_s": 3.24,
+      "hit": true
+    },
+    {
+      "agent": "B",
+      "form": "smile",
+      "start": 12.28,
+      "end": 13.52,
+      "shown_s": 1.24,
+      "hit": true
+    },
+    {
+      "agent": "C",
+      "form": "smile",
+      "start": 12.84,
+      "end": 15.0,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 13.4,
+      "end": 15.04,
+      "shown_s": 1.44,
+      "hit": true
+    },
+    {
+      "agent": "C",
+      "form": "nod",
+      "start": 24.08,
+      "end": 25.24,
+      "shown_s": 1.16,
+      "hit": true
+    },
+    {
+      "agent": "C",
+      "form": "nod",
+      "start": 29.28,
+      "end": 33.08,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "C",
+      "form": "nod",
+      "start": 34.6,
+      "end": 35.96,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "C",
+      "form": "smile",
+      "start": 40.92,
+      "end": 43.84,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "C",
+      "form": "lift",
+      "start": 45.52,
+      "end": 46.36,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "C",
+      "form": "turn",
+      "start": 50.8,
+      "end": 51.92,
+      "shown_s": 1.12,
+      "hit": true
+    },
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 64.64,
+      "end": 65.6,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 71.72,
+      "end": 73.6,
+      "shown_s": 1.88,
+      "hit": true
+    },
+    {
+      "agent": "D",
+      "form": "smile",
+      "start": 76.24,
+      "end": 78.2,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "form": "nod",
+      "start": 77.2,
+      "end": 77.8,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "B",
+      "form": "smile",
+      "start": 77.0,
+      "end": 78.8,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "form": "nod",
+      "start": 81.32,
+      "end": 85.52,
+      "shown_s": 2.4,
+      "hit": true
+    }
+  ],
+  "nod_total": 5,
+  "nod_hits": 2,
+  "nod_events": [
+    {
+      "agent": "C",
+      "start": 24.08,
+      "end": 25.24,
+      "shown_s": 1.16,
+      "hit": true
+    },
+    {
+      "agent": "C",
+      "start": 29.28,
+      "end": 33.08,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "C",
+      "start": 34.6,
+      "end": 35.96,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "start": 77.2,
+      "end": 77.8,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "start": 81.32,
+      "end": 85.52,
+      "shown_s": 2.4,
+      "hit": true
+    }
+  ],
+  "speaker": {
+    "eligible_s": 66.88,
+    "correct_s": 65.5,
+    "wrong_s": 0.0,
+    "undecided_s": 1.38,
+    "overall_pct": 97.94,
+    "each": {
+      "B": {
+        "eligible_s": 1.58,
+        "matched_s": 1.58,
+        "matched_pct": 100.0
+      },
+      "C": {
+        "eligible_s": 31.18,
+        "matched_s": 31.18,
+        "matched_pct": 100.0
+      },
+      "D": {
+        "eligible_s": 34.12,
+        "matched_s": 32.74,
+        "matched_pct": 95.96
+      }
+    }
+  },
+  "all_speakers": {
+    "eligible_s": 77.86,
+    "correct_s": 65.5,
+    "wrong_s": 2.12,
+    "undecided_s": 10.24,
+    "overall_pct": 84.13,
+    "each": {
+      "A": {
+        "eligible_s": 10.98,
+        "matched_s": 0,
+        "matched_pct": 0.0
+      },
+      "B": {
+        "eligible_s": 1.58,
+        "matched_s": 1.58,
+        "matched_pct": 100.0
+      },
+      "C": {
+        "eligible_s": 31.18,
+        "matched_s": 31.18,
+        "matched_pct": 100.0
+      },
+      "D": {
+        "eligible_s": 34.12,
+        "matched_s": 32.74,
+        "matched_pct": 95.96
+      }
+    }
+  }
+}

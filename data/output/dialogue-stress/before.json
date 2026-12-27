@@ -1,0 +1,370 @@
+{
+  "blocked": "A",
+  "pid": "seat",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "agent": "D",
+      "source_start": 0.0,
+      "source_end": 8.0,
+      "master_start": 0.0,
+      "master_end": 8.0
+    },
+    {
+      "start": 8.0,
+      "end": 16.0,
+      "agent": "D",
+      "source_start": 8.0,
+      "source_end": 16.0,
+      "master_start": 8.0,
+      "master_end": 16.0
+    },
+    {
+      "start": 16.0,
+      "end": 24.0,
+      "agent": "B",
+      "source_start": 16.0,
+      "source_end": 24.0,
+      "master_start": 16.0,
+      "master_end": 24.0
+    },
+    {
+      "start": 24.0,
+      "end": 32.0,
+      "agent": "B",
+      "source_start": 24.0,
+      "source_end": 32.0,
+      "master_start": 24.0,
+      "master_end": 32.0
+    },
+    {
+      "start": 32.0,
+      "end": 40.0,
+      "agent": "D",
+      "source_start": 32.0,
+      "source_end": 40.0,
+      "master_start": 32.0,
+      "master_end": 40.0
+    },
+    {
+      "start": 40.0,
+      "end": 48.0,
+      "agent": "D",
+      "source_start": 40.0,
+      "source_end": 48.0,
+      "master_start": 40.0,
+      "master_end": 48.0
+    },
+    {
+      "start": 48.0,
+      "end": 56.0,
+      "agent": "B",
+      "source_start": 48.0,
+      "source_end": 56.0,
+      "master_start": 48.0,
+      "master_end": 56.0
+    },
+    {
+      "start": 56.0,
+      "end": 64.0,
+      "agent": "C",
+      "source_start": 56.0,
+      "source_end": 64.0,
+      "master_start": 56.0,
+      "master_end": 64.0
+    },
+    {
+      "start": 64.0,
+      "end": 72.0,
+      "agent": "C",
+      "source_start": 64.0,
+      "source_end": 72.0,
+      "master_start": 64.0,
+      "master_end": 72.0
+    },
+    {
+      "start": 72.0,
+      "end": 80.0,
+      "agent": "B",
+      "source_start": 72.0,
+      "source_end": 80.0,
+      "master_start": 72.0,
+      "master_end": 80.0
+    },
+    {
+      "start": 80.0,
+      "end": 88.0,
+      "agent": "C",
+      "source_start": 80.0,
+      "source_end": 88.0,
+      "master_start": 80.0,
+      "master_end": 88.0
+    },
+    {
+      "start": 88.0,
+      "end": 96.0,
+      "agent": "C",
+      "source_start": 88.0,
+      "source_end": 96.0,
+      "master_start": 88.0,
+      "master_end": 96.0
+    }
+  ],
+  "plan": [
+    {
+      "id": "v1_s1",
+      "use": "v4_s1",
+      "action": "replace",
+      "reason": "比较 3 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s1",
+          "score": 100
+        },
+        {
+          "id": "v4_s1",
+          "score": 100
+        },
+        {
+          "id": "v3_s1",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s2",
+      "use": "v4_s2",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s2",
+          "score": 100
+        },
+        {
+          "id": "v4_s2",
+          "score": 100
+        },
+        {
+          "id": "v3_s2",
+          "score": 98
+        }
+      ]
+    },
+    {
+      "id": "v1_s3",
+      "use": "v2_s3",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s3",
+          "score": 100
+        },
+        {
+          "id": "v4_s3",
+          "score": 100
+        },
+        {
+          "id": "v3_s3",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s4",
+      "use": "v2_s4",
+      "action": "replace",
+      "reason": "比较 3 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s4",
+          "score": 100
+        },
+        {
+          "id": "v4_s4",
+          "score": 100
+        },
+        {
+          "id": "v3_s4",
+          "score": 98
+        }
+      ]
+    },
+    {
+      "id": "v1_s5",
+      "use": "v4_s5",
+      "action": "replace",
+      "reason": "比较 3 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s5",
+          "score": 100
+        },
+        {
+          "id": "v4_s5",
+          "score": 100
+        },
+        {
+          "id": "v3_s5",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s6",
+      "use": "v4_s6",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s6",
+          "score": 100
+        },
+        {
+          "id": "v4_s6",
+          "score": 100
+        },
+        {
+          "id": "v3_s6",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s7",
+      "use": "v2_s7",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s7",
+          "score": 100
+        },
+        {
+          "id": "v4_s7",
+          "score": 100
+        },
+        {
+          "id": "v3_s7",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s8",
+      "use": "v3_s8",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s8",
+          "score": 100
+        },
+        {
+          "id": "v4_s8",
+          "score": 100
+        },
+        {
+          "id": "v3_s8",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s9",
+      "use": "v3_s9",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s9",
+          "score": 100
+        },
+        {
+          "id": "v4_s9",
+          "score": 100
+        },
+        {
+          "id": "v3_s9",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s10",
+      "use": "v2_s10",
+      "action": "replace",
+      "reason": "比较 3 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s10",
+          "score": 100
+        },
+        {
+          "id": "v4_s10",
+          "score": 100
+        },
+        {
+          "id": "v3_s10",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s11",
+      "use": "v3_s11",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s11",
+          "score": 100
+        },
+        {
+          "id": "v4_s11",
+          "score": 100
+        },
+        {
+          "id": "v3_s11",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "v1_s12",
+      "use": "v3_s12",
+      "action": "replace",
+      "reason": "结合主片讲话、停顿和连续构图时长选择同期机位。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s12",
+          "score": 100
+        },
+        {
+          "id": "v4_s12",
+          "score": 100
+        },
+        {
+          "id": "v3_s12",
+          "score": 99
+        }
+      ]
+    }
+  ],
+  "speakers": [],
+  "picture_source": "same-seat conform"
+}

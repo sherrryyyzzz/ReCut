@@ -1,0 +1,33 @@
+{
+  "scene": "cook",
+  "version": "before",
+  "job": "final",
+  "sha256": "d033d9c63cc611396456a6f530a7e8d9719a3897044759f11e39de515f6568ff",
+  "scan": 35.67032079998171,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 133,
+    "BodyModels.detect": 201,
+    "BodyModels.embed": 746,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 1.8265010999748483,
+    "FaceIndex.add": 20.714041400467977,
+    "BodyModels.detect": 3.89645400037989,
+    "BodyModels.embed": 2.1487559992820024,
+    "BodyIndex.observe": 8.482971900491975,
+    "engine._scan": 31.12199110002257,
+    "motion_heads.prepare": 3.880000440403819e-05,
+    "return_tracks.prepare": 9.599956683814526e-06
+  },
+  "people": 116,
+  "shots": 3,
+  "target": "p1",
+  "plan": 0.3201948999776505,
+  "export": 6.677462000050582,
+  "total": 42.66797770000994
+}

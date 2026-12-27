@@ -1,0 +1,8570 @@
+{
+  "ring": {
+    "before": {
+      "miss": 0,
+      "visible": 28,
+      "spill": 51,
+      "others": 51,
+      "local": 2,
+      "full": 18.533,
+      "full_frames": 556,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.93081,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": null,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        }
+      ],
+      "scan": 21.975752700003795,
+      "plan": 0.2240421999595128,
+      "export": 5.318195300002117,
+      "total": 27.517990199965425,
+      "median": 19.664477349986555,
+      "extra": {
+        "miss": 0,
+        "visible": 29,
+        "spill": 47,
+        "others": 47,
+        "local": 2,
+        "full": 18.533,
+        "full_frames": 556,
+        "light": 0,
+        "wrong": 0,
+        "area": 0.93081,
+        "events": [
+          {
+            "frame": 0,
+            "seconds": 0.0,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 12,
+            "seconds": 0.4,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 24,
+            "seconds": 0.8,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 36,
+            "seconds": 1.2,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 48,
+            "seconds": 1.6,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 60,
+            "seconds": 2.0,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 72,
+            "seconds": 2.4,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 84,
+            "seconds": 2.8,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 96,
+            "seconds": 3.2,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 108,
+            "seconds": 3.6,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 120,
+            "seconds": 4.0,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 132,
+            "seconds": 4.4,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 144,
+            "seconds": 4.8,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 156,
+            "seconds": 5.2,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 168,
+            "seconds": 5.6,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 180,
+            "seconds": 6.0,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 192,
+            "seconds": 6.4,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 204,
+            "seconds": 6.8,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 216,
+            "seconds": 7.2,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 228,
+            "seconds": 7.6,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 240,
+            "seconds": 8.0,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 252,
+            "seconds": 8.4,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 264,
+            "seconds": 8.8,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 276,
+            "seconds": 9.2,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 288,
+            "seconds": 9.6,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 300,
+            "seconds": 10.0,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 312,
+            "seconds": 10.4,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 324,
+            "seconds": 10.8,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 336,
+            "seconds": 11.2,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 348,
+            "seconds": 11.6,
+            "target": 1.0,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 360,
+            "seconds": 12.0,
+            "target": 1.0,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 372,
+            "seconds": 12.4,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 384,
+            "seconds": 12.8,
+            "target": 1.0,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 396,
+            "seconds": 13.2,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 408,
+            "seconds": 13.6,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 420,
+            "seconds": 14.0,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 432,
+            "seconds": 14.4,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 444,
+            "seconds": 14.8,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 456,
+            "seconds": 15.2,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 468,
+            "seconds": 15.6,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 480,
+            "seconds": 16.0,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 492,
+            "seconds": 16.4,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 504,
+            "seconds": 16.8,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 516,
+            "seconds": 17.2,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 528,
+            "seconds": 17.6,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 540,
+            "seconds": 18.0,
+            "target": 1.0,
+            "others": [
+              1.0,
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 2
+          },
+          {
+            "frame": 552,
+            "seconds": 18.4,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 564,
+            "seconds": 18.8,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 576,
+            "seconds": 19.2,
+            "target": 1.0,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 588,
+            "seconds": 19.6,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          }
+        ]
+      },
+      "dense": {
+        "visible": 68,
+        "miss": 0,
+        "local": 4,
+        "centers": 95,
+        "center_miss": 0,
+        "center_local": 4,
+        "events": [
+          {
+            "frame": 3,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 9,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 15,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 21,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 27,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 33,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 39,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 45,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 51,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 57,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 63,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 69,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 75,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 81,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 87,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 93,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 99,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 105,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 111,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 117,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 123,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 129,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 135,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 141,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 147,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 153,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 159,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 165,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 171,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 177,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 183,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 189,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 195,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 201,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 207,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 213,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 219,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 225,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 231,
+            "target": null,
+            "center": null,
+            "full": true
+          },
+          {
+            "frame": 237,
+            "target": null,
+            "center": null,
+            "full": true
+          },
+          {
+            "frame": 243,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 249,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 255,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 261,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 267,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 273,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 279,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 285,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 291,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 297,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 303,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 309,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 315,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 321,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 327,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 333,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 339,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 345,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 351,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 357,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 363,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 369,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 375,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 381,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 387,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 393,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 399,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 405,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 411,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 417,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 423,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 429,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 435,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 441,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 447,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 453,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 459,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 465,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 471,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 477,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 483,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 489,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 495,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 501,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 507,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 513,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 519,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 525,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 531,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 537,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 543,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 549,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 555,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 561,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 567,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 573,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 579,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 585,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 591,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 597,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          }
+        ]
+      }
+    },
+    "after": {
+      "miss": 0,
+      "visible": 28,
+      "spill": 7,
+      "others": 51,
+      "local": 28,
+      "full": 3.633,
+      "full_frames": 109,
+      "light": 1,
+      "wrong": 0,
+      "area": 0.196832,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": null,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": null,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": null,
+          "others": [
+            0.4583333333333333
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 28.96538079995662,
+      "plan": 0.20114189997548237,
+      "export": 6.612317199993413,
+      "total": 35.778839899925515,
+      "median": 29.582138799974928,
+      "extra": {
+        "miss": 0,
+        "visible": 29,
+        "spill": 6,
+        "others": 47,
+        "local": 29,
+        "full": 3.633,
+        "full_frames": 109,
+        "light": 1,
+        "wrong": 0,
+        "area": 0.196832,
+        "events": [
+          {
+            "frame": 0,
+            "seconds": 0.0,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 12,
+            "seconds": 0.4,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 24,
+            "seconds": 0.8,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 36,
+            "seconds": 1.2,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 48,
+            "seconds": 1.6,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 60,
+            "seconds": 2.0,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 72,
+            "seconds": 2.4,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 84,
+            "seconds": 2.8,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 96,
+            "seconds": 3.2,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 108,
+            "seconds": 3.6,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 120,
+            "seconds": 4.0,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 132,
+            "seconds": 4.4,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 144,
+            "seconds": 4.8,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 156,
+            "seconds": 5.2,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 168,
+            "seconds": 5.6,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 180,
+            "seconds": 6.0,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 192,
+            "seconds": 6.4,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 204,
+            "seconds": 6.8,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 216,
+            "seconds": 7.2,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 228,
+            "seconds": 7.6,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 240,
+            "seconds": 8.0,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 252,
+            "seconds": 8.4,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 264,
+            "seconds": 8.8,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 276,
+            "seconds": 9.2,
+            "target": null,
+            "others": [
+              1.0
+            ],
+            "full": true,
+            "miss": false,
+            "spill": 1
+          },
+          {
+            "frame": 288,
+            "seconds": 9.6,
+            "target": null,
+            "others": [
+              0.125
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 300,
+            "seconds": 10.0,
+            "target": null,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 312,
+            "seconds": 10.4,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 324,
+            "seconds": 10.8,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 336,
+            "seconds": 11.2,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 348,
+            "seconds": 11.6,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 360,
+            "seconds": 12.0,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 372,
+            "seconds": 12.4,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 384,
+            "seconds": 12.8,
+            "target": 1.0,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 396,
+            "seconds": 13.2,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 408,
+            "seconds": 13.6,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 420,
+            "seconds": 14.0,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 432,
+            "seconds": 14.4,
+            "target": null,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 444,
+            "seconds": 14.8,
+            "target": null,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 456,
+            "seconds": 15.2,
+            "target": null,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 468,
+            "seconds": 15.6,
+            "target": null,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 480,
+            "seconds": 16.0,
+            "target": null,
+            "others": [],
+            "full": true,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 492,
+            "seconds": 16.4,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 504,
+            "seconds": 16.8,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 516,
+            "seconds": 17.2,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 528,
+            "seconds": 17.6,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 540,
+            "seconds": 18.0,
+            "target": 1.0,
+            "others": [
+              0.0,
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 552,
+            "seconds": 18.4,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 564,
+            "seconds": 18.8,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 576,
+            "seconds": 19.2,
+            "target": 1.0,
+            "others": [
+              0.0
+            ],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          },
+          {
+            "frame": 588,
+            "seconds": 19.6,
+            "target": null,
+            "others": [],
+            "full": false,
+            "miss": false,
+            "spill": 0
+          }
+        ]
+      },
+      "dense": {
+        "visible": 68,
+        "miss": 0,
+        "local": 63,
+        "centers": 95,
+        "center_miss": 0,
+        "center_local": 77,
+        "events": [
+          {
+            "frame": 3,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 9,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 15,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 21,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 27,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 33,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 39,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 45,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 51,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 57,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 63,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 69,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 75,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 81,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 87,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 93,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 99,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 105,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 111,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 117,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 123,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 129,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 135,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 141,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 147,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 153,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 159,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 165,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 171,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 177,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 183,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 189,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 195,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 201,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 207,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 213,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 219,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 225,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 231,
+            "target": null,
+            "center": null,
+            "full": true
+          },
+          {
+            "frame": 237,
+            "target": null,
+            "center": null,
+            "full": true
+          },
+          {
+            "frame": 243,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 249,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 255,
+            "target": null,
+            "center": null,
+            "full": false
+          },
+          {
+            "frame": 261,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 267,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 273,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 279,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 285,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 291,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 297,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 303,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 309,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 315,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 321,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 327,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 333,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 339,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 345,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 351,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 357,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 363,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 369,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 375,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 381,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 387,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 393,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 399,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 405,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 411,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 417,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 423,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 429,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 435,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 441,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 447,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 453,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 459,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 465,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 471,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 477,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 483,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 489,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 495,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 501,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 507,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 513,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 519,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 525,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 531,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 537,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 543,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 549,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 555,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 561,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 567,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 573,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 579,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 585,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 591,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 597,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          }
+        ]
+      }
+    }
+  },
+  "hold": {
+    "before": {
+      "miss": 3,
+      "visible": 47,
+      "spill": 14,
+      "others": 35,
+      "local": 27,
+      "full": 7.733,
+      "full_frames": 232,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.416747,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 0.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": true,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 0.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": true,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": 0.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": true,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": 1.0,
+          "others": [],
+          "full": true,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 1
+        }
+      ],
+      "scan": 21.310303100035526,
+      "plan": 0.3751549000153318,
+      "export": 6.574476199981291,
+      "total": 28.25993420003215,
+      "median": 19.594367650017375,
+      "dense": {
+        "visible": 37,
+        "miss": 5,
+        "local": 2,
+        "centers": 43,
+        "center_miss": 5,
+        "center_local": 2,
+        "events": [
+          {
+            "frame": 135,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 141,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 147,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 153,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 159,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 165,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 171,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 177,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 183,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 189,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 195,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 201,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 207,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 213,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 219,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 225,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 231,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 237,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 243,
+            "target": 0.0,
+            "center": false,
+            "full": false
+          },
+          {
+            "frame": 249,
+            "target": 0.0,
+            "center": false,
+            "full": false
+          },
+          {
+            "frame": 255,
+            "target": 0.0,
+            "center": false,
+            "full": false
+          },
+          {
+            "frame": 261,
+            "target": 0.0,
+            "center": false,
+            "full": false
+          },
+          {
+            "frame": 267,
+            "target": 0.0,
+            "center": false,
+            "full": false
+          },
+          {
+            "frame": 483,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 489,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 495,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 501,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 507,
+            "target": null,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 513,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 519,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 525,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 531,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 537,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 543,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 549,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 555,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 561,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 567,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 573,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 579,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 585,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 591,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          },
+          {
+            "frame": 597,
+            "target": 1.0,
+            "center": true,
+            "full": true
+          }
+        ]
+      }
+    },
+    "after": {
+      "miss": 0,
+      "visible": 47,
+      "spill": 6,
+      "others": 35,
+      "local": 47,
+      "full": 0.0,
+      "full_frames": 0,
+      "light": 1,
+      "wrong": 0,
+      "area": 0.061599,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            1.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": null,
+          "others": [
+            1.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            0.6896551724137931
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 1.0,
+          "others": [
+            0.027851851851851853
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 1.0,
+          "others": [
+            0.17709535903948279
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            0.6666666666666666
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            0.7361111111111112
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        }
+      ],
+      "scan": 23.351516099995933,
+      "plan": 0.32126150000840425,
+      "export": 5.133329599979334,
+      "total": 28.80610719998367,
+      "median": 21.330478299991228,
+      "dense": {
+        "visible": 37,
+        "miss": 0,
+        "local": 37,
+        "centers": 43,
+        "center_miss": 0,
+        "center_local": 43,
+        "events": [
+          {
+            "frame": 135,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 141,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 147,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 153,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 159,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 165,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 171,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 177,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 183,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 189,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 195,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 201,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 207,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 213,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 219,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 225,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 231,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 237,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 243,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 249,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 255,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 261,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 267,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 483,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 489,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 495,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 501,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 507,
+            "target": null,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 513,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 519,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 525,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 531,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 537,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 543,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 549,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 555,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 561,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 567,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 573,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 579,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 585,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 591,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          },
+          {
+            "frame": 597,
+            "target": 1.0,
+            "center": true,
+            "full": false
+          }
+        ]
+      }
+    }
+  },
+  "sport": {
+    "before": {
+      "miss": 0,
+      "visible": 22,
+      "spill": 2,
+      "others": 33,
+      "local": 22,
+      "full": 0.533,
+      "full_frames": 16,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.076801,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": null,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 26.832840499992017,
+      "plan": 0.10453630000120029,
+      "export": 6.241633200028446,
+      "total": 33.17901000002166,
+      "median": 25.57229844998801
+    },
+    "after": {
+      "miss": 0,
+      "visible": 22,
+      "spill": 2,
+      "others": 33,
+      "local": 22,
+      "full": 0.533,
+      "full_frames": 16,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.076801,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": null,
+          "others": [
+            1.0,
+            1.0
+          ],
+          "full": true,
+          "miss": false,
+          "spill": 2
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 19.48627460002899,
+      "plan": 0.09958150004968047,
+      "export": 6.975401999952737,
+      "total": 26.56125810003141,
+      "median": 20.067024949996267
+    }
+  },
+  "street": {
+    "before": {
+      "miss": 0,
+      "visible": 41,
+      "spill": 1,
+      "others": 130,
+      "local": 41,
+      "full": 0.0,
+      "full_frames": 0,
+      "light": 10,
+      "wrong": 0,
+      "area": 0.0054,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [
+            0.2064516129032258
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.5609756097560976,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [
+            0.0260950605778192,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [
+            0.10837438423645321
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [
+            0.2264808362369338,
+            0.4166666666666667
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.23809523809523808,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.21621621621621623,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.32085561497326204,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.35555555555555557,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            0.4222222222222222,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            0.43478260869565216,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 51.821121599990875,
+      "plan": 0.12409870000556111,
+      "export": 8.168274299998302,
+      "total": 60.11349459999474,
+      "median": 45.75931950000813
+    },
+    "after": {
+      "miss": 0,
+      "visible": 41,
+      "spill": 1,
+      "others": 130,
+      "local": 41,
+      "full": 0.0,
+      "full_frames": 0,
+      "light": 10,
+      "wrong": 0,
+      "area": 0.0054,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": 1.0,
+          "others": [
+            0.2064516129032258
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.5609756097560976,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [
+            0.0260950605778192,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [
+            0.10837438423645321
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [
+            0.2264808362369338,
+            0.4166666666666667
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.23809523809523808,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.21621621621621623,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.32085561497326204,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.35555555555555557,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            0.4222222222222222,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            0.43478260869565216,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 34.46026860002894,
+      "plan": 0.09894080000231043,
+      "export": 11.370014400046784,
+      "total": 45.929223800078034,
+      "median": 33.74988580000354
+    }
+  },
+  "blind": {
+    "before": {
+      "miss": 0,
+      "visible": 16,
+      "spill": 1,
+      "others": 67,
+      "local": 16,
+      "full": 0.0,
+      "full_frames": 0,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.02719,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.5294117647058824,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 21.455195499991532,
+      "plan": 0.33355580002535135,
+      "export": 5.213868899969384,
+      "total": 27.002620199986268,
+      "median": 18.91109919999144,
+      "away_frames_masked": [
+        540
+      ],
+      "return_frames_unmasked": []
+    },
+    "after": {
+      "miss": 0,
+      "visible": 16,
+      "spill": 1,
+      "others": 67,
+      "local": 16,
+      "full": 0.0,
+      "full_frames": 0,
+      "light": 0,
+      "wrong": 0,
+      "area": 0.02719,
+      "events": [
+        {
+          "frame": 6,
+          "seconds": 0.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 18,
+          "seconds": 0.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 30,
+          "seconds": 1.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 42,
+          "seconds": 1.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 54,
+          "seconds": 1.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 66,
+          "seconds": 2.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 78,
+          "seconds": 2.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 90,
+          "seconds": 3.0,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 102,
+          "seconds": 3.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 114,
+          "seconds": 3.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 126,
+          "seconds": 4.2,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 138,
+          "seconds": 4.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 150,
+          "seconds": 5.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 162,
+          "seconds": 5.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 174,
+          "seconds": 5.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 186,
+          "seconds": 6.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 198,
+          "seconds": 6.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 210,
+          "seconds": 7.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 222,
+          "seconds": 7.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 234,
+          "seconds": 7.8,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 246,
+          "seconds": 8.2,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 258,
+          "seconds": 8.6,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 282,
+          "seconds": 9.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 294,
+          "seconds": 9.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 306,
+          "seconds": 10.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 318,
+          "seconds": 10.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 330,
+          "seconds": 11.0,
+          "target": null,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 342,
+          "seconds": 11.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 354,
+          "seconds": 11.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 366,
+          "seconds": 12.2,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 378,
+          "seconds": 12.6,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 390,
+          "seconds": 13.0,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 402,
+          "seconds": 13.4,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 414,
+          "seconds": 13.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 426,
+          "seconds": 14.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 438,
+          "seconds": 14.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 462,
+          "seconds": 15.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 474,
+          "seconds": 15.8,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 486,
+          "seconds": 16.2,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 498,
+          "seconds": 16.6,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 510,
+          "seconds": 17.0,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 522,
+          "seconds": 17.4,
+          "target": null,
+          "others": [],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 534,
+          "seconds": 17.8,
+          "target": null,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 546,
+          "seconds": 18.2,
+          "target": 1.0,
+          "others": [
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 558,
+          "seconds": 18.6,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 570,
+          "seconds": 19.0,
+          "target": 1.0,
+          "others": [
+            0.5294117647058824,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 1
+        },
+        {
+          "frame": 582,
+          "seconds": 19.4,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        },
+        {
+          "frame": 594,
+          "seconds": 19.8,
+          "target": 1.0,
+          "others": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full": false,
+          "miss": false,
+          "spill": 0
+        }
+      ],
+      "scan": 20.118262200034223,
+      "plan": 0.3979025000007823,
+      "export": 4.5137467999593355,
+      "total": 25.02991149999434,
+      "median": 17.470853250008076,
+      "away_frames_masked": [
+        540
+      ],
+      "return_frames_unmasked": []
+    }
+  }
+}

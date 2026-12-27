@@ -1,0 +1,27 @@
+{
+  "selection": {
+    "meeting": "IS1001d",
+    "start": 24,
+    "end": 120,
+    "seconds": 96,
+    "blocked": "A",
+    "camera": {
+      "A": "Closeup1",
+      "B": "Closeup2",
+      "C": "Closeup3",
+      "D": "Closeup4"
+    },
+    "freeze": "8bfd09f645d4cb0b30c4fde63471fc8e5a54fb7761179caa2cf52cb9149f41c4",
+    "reference": "refs/IS1001d-24.json",
+    "sha256": "0af358023cf941c03ff570df4607b2e20492e454254357e17e6920dd226bdabf",
+    "minimum_listener_actions": 2,
+    "selected": "2026-12-26T21:07:24+08:00",
+    "rank": 1
+  },
+  "selection_sha": "d037c34da26c0251937d57a04289bf24271e1a9db4c75a3d70c91ef4e0d706e9",
+  "recorded": "2026-12-26T21:07:24+08:00",
+  "freeze": "8bfd09f645d4cb0b30c4fde63471fc8e5a54fb7761179caa2cf52cb9149f41c4",
+  "sha256": "0af358023cf941c03ff570df4607b2e20492e454254357e17e6920dd226bdabf",
+  "selector": "f0a6c350f7c76a283533778332e9ce600325f669c03743acbfb41c75572e6c47",
+  "acquisition_sha": "34d62f2800c5b22565173f949467532308467337de72ef7f08c464da933ab115"
+}

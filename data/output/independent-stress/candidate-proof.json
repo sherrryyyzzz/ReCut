@@ -1,0 +1,26 @@
+{
+  "freeze": "669fcf316d48231e461bfe49056a78abe64b8785de041f2d42025cd200fefc52",
+  "recorded": "2026-12-26T19:59:10+08:00",
+  "sha256": "ec3acde798c49c054083dd3d4abcd1a30f436e2c0c37bad3ae1fbd0e22ef48ba",
+  "selector": "40f8c65828b919b9ca777845851e5379c29b8178f1718d1e100749405f01e89b",
+  "archive": null,
+  "site_order": [
+    "ES",
+    "IS",
+    "TS"
+  ],
+  "excluded": [
+    "EN2001",
+    "ES2002",
+    "ES2003",
+    "ES2008",
+    "IN1002",
+    "IS1000",
+    "IS1009"
+  ],
+  "start": 0,
+  "stop": 300,
+  "step": 8,
+  "meeting": null,
+  "limit": 50
+}

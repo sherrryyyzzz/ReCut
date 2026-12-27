@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>FOSDEM 2022 线上圆桌跟拍对比 · 镜外 ReCut</title>
+<style>
+:root {
+  --back:#101317; --panel:#191e24; --line:#323a43; --soft:#a7b5c4; --text:#eff4f7;
+  --mint:#8ae6cb; --mono:Consolas,"SFMono-Regular",monospace; color-scheme:dark;
+  font:14px/1.5 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif
+}
+* {box-sizing:border-box}
+body,h1,p,figure,dl,dd {margin:0}
+body {background:var(--back); color:var(--text)}
+[hidden] {display:none!important}
+button,select,input,a {font:inherit; color:inherit; cursor:pointer; margin:0; touch-action:manipulation}
+button,a,select {border-radius:7px; padding:0; border:none; background:none; text-decoration:none}
+button,a {display:inline-flex; align-items:center; justify-content:center; gap:7px}
+button:hover,a:hover {background:#2a323b}
+button:disabled {cursor:default; opacity:.45}
+:focus-visible {outline:2px solid var(--mint); outline-offset:2px}
+svg {width:19px; height:19px; flex:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round;
+     stroke-linejoin:round; fill:none}
+.defs {position:absolute; width:0; height:0}
+main {width:min(96%,1410px,max(890px,calc(267vh - 930px))); margin:auto; padding:15px 0}
+header,.brand,.links,.tools,.tabs,.moments,figcaption,.controls,.clock,.audio,.guide,.legend,
+.legend span,.score dd,footer,.reading {display:flex;align-items:center}
+header,.tools,.guide {justify-content:space-between; gap:12px}
+.brand {gap:10px}
+.brand svg {color:var(--mint); width:30px; height:30px; stroke-width:2.5}
+.brand strong {font-size:18px}
+h1 {font-size:16px; font-weight:500; color:#d7e2eb; padding-left:15px; margin-left:5px; border-left:1px solid #46515e}
+#target {font-size:13px; color:var(--soft); margin-left:6px}
+.links {gap:8px}
+.links a {border:1px solid #3c4550; padding:6px 11px; color:#dbe5ed; font-size:13px}
+.links a:last-child {background:#19352f; color:#c8f7e7; border-color:#376157}
+.links a:last-child:hover {background:#23493f}
+.links svg {width:15px;height:15px}
+.tools {margin:16px 0 10px; font-size:13px}
+.tabs {background:#1b2128; padding:3px; gap:3px; border-radius:9px; flex:none}
+.tabs button {color:var(--soft); padding:5px 14px}
+.tabs button[aria-pressed=true] {background:#37424d; color:var(--text)}
+.moments {gap:7px; white-space:nowrap; color:var(--soft)}
+.moments button {border:1px solid #39424d; color:#dbe3ec; padding:5px 10px}
+.moments button[aria-current=true] {border-color:#589680; background:#1b332c}
+.moments time {font:13px var(--mono); color:var(--mint)}
+.panel {background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden}
+.stage {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; background:#39424e;
+        position:relative; user-select:none; cursor:pointer}
+.stage.solo {grid-template-columns:1fr; background:#0a0e11}
+.stage.solo figure {width:min(100%,max(445px,calc(133vh - 450px))); margin:auto}
+figcaption {padding:7px 12px; gap:10px; background:#242c35; font-size:13px}
+figcaption b {white-space:nowrap}
+#new figcaption b {color:var(--mint)}
+.seat {font:bold 14px var(--mono); color:#12171c; background:#8996a6; padding:2px 6px; border-radius:4px}
+.role {color:#c4d0de; flex:1; overflow:hidden; white-space:nowrap; text-overflow:ellipsis}
+figcaption time {font:13px var(--mono); color:var(--soft); white-space:nowrap}
+video {display:block; width:100%; aspect-ratio:4/3; background:#080c10; object-fit:contain}
+#status {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:#0f1419ef;
+         border:1px solid #424f5c; padding:9px 14px; border-radius:8px; pointer-events:none}
+#status:empty {display:none}
+.controls {padding:8px 13px; gap:6px; border-bottom:1px solid var(--line)}
+.controls button {width:32px; height:32px; flex:none}
+#play {background:var(--mint); color:#142821; width:37px; height:37px; border-radius:50%; margin-right:5px}
+#play:hover {background:#adf5e0}
+#play svg {fill:currentColor}
+.clock {margin-left:6px; font:14px var(--mono); color:var(--soft); gap:7px}
+#now {color:var(--text)}
+input {accent-color:var(--mint); min-width:0}
+#seek {flex:1; margin:0 10px; height:25px}
+select {font:14px var(--mono); padding:5px 6px; border:1px solid #3d464f; background:#232b34}
+.audio {gap:5px; margin-left:5px}
+#volume {width:72px}
+#audible {font-size:12px; color:var(--soft); min-width:52px}
+.tracks {padding:10px 16px 13px}
+.guide {color:var(--soft); font-size:12px; flex-wrap:wrap; gap:5px}
+.reading {gap:9px; font-size:13px; color:#e5edf5; flex-wrap:wrap}
+#talk {font-weight:600; color:var(--mint)}
+#action {font-size:12px; color:#c5d3e5}
+.legend {gap:12px; flex-wrap:wrap}
+.legend span {gap:5px}
+.legend i {background:#343f4a; width:12px; height:10px; border-radius:3px}
+.legend .mix {background:linear-gradient(#adbcca 45%,#546371 45% 55%,#adbcca 55%)}
+#lanes {display:grid; grid-template-columns:61px minmax(0,1fr); gap:6px 8px; margin-top:8px; align-items:center}
+#lanes b {font-weight:500; color:#cdd7e1; font-size:12px}
+#lanes .after {color:var(--mint)}
+.track {height:19px; background:#2b343e; position:relative; border-radius:4px}
+.track button {position:absolute; top:0; height:100%; border-radius:3px; flex-direction:column; gap:0;
+               overflow:hidden; box-shadow:inset 0 0 0 1px #182028; opacity:.82; cursor:crosshair}
+.track span {font:bold 13px var(--mono); width:100%; min-height:0; flex:1; display:grid; place-items:center;
+             color:#152029; pointer-events:none}
+.track button:hover,.track button.here {opacity:1; filter:brightness(1.13)}
+.track button.here {outline:1px solid white; outline-offset:1px}
+.track.events button {min-width:3px; border-radius:2px}
+.track.events {height:13px}
+.track::after {content:""; position:absolute; top:-2px; height:calc(100% + 4px); left:var(--pos,0%);
+               transform:translateX(-1px); width:2px; background:#fff; pointer-events:none; box-shadow:0 0 4px #101a26}
+#scores {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:17px 0 12px}
+.score {padding:0 20px; border-left:1px solid var(--line)}
+.score:first-child {padding-left:5px; border-left:0}
+.score dt {font-size:13px; color:#bbcad9}
+.score dd {font:clamp(15px,1.63vw,18px) var(--mono); color:#c5d0dd; gap:8px; margin-top:5px}
+.score strong {color:var(--mint)}
+.score span {color:#8092a5; font:14px system-ui}
+#note {font-size:13px; margin:10px 0; color:#d8e4ec}
+#warning {font-size:13px; color:#efc59b; margin:8px 0}
+details,.help,footer,#sample {font-size:12px; color:var(--soft)}
+#sample {line-height:1.7; color:#c0ceda}
+details {margin:10px 0}
+details p {margin:6px 0; max-width:86em}
+summary {cursor:pointer; width:fit-content; color:#c3cfdd}
+#reactions summary {font-size:13px; color:var(--mint)}
+#reactionList {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr)); gap:5px}
+#reactionList button {padding:7px 9px; border:1px solid var(--line); gap:7px}
+#reactionList button[aria-current=true] {background:#1d3530; border-color:#509e86}
+#reactionList b {margin-right:auto; font-weight:500; color:var(--text)}
+#reactionList time,#reactionList span {font:13px var(--mono)}
+#reactionList .hit {color:var(--mint)}
+#reactionList .seat {padding:1px 5px}
+footer {margin-top:13px; border-top:1px solid var(--line); padding-top:10px; gap:3px 10px; flex-wrap:wrap}
+footer a {text-decoration:underline; text-underline-offset:3px; text-decoration-color:#728495; color:#c3cfdd}
+footer p {flex-basis:100%; line-height:1.7}
+@media(max-height:780px) {
+  main {padding-top:8px}
+  .tools {margin:9px 0}
+  .controls {padding:5px 9px}
+  .tracks {padding:7px 13px 10px}
+  #scores {margin:11px 0}
+}
+@media(max-width:1090px) {
+  .tabs button,.moments button {padding:4px 8px; font-size:12px}
+  .moments {gap:5px}
+  .moments>span,.links svg,#audible {display:none}
+  .tools {gap:6px}
+  #volume {width:55px}
+  .score {padding:0 12px}
+}
+@media(max-width:910px) {
+  header,.brand,.tools {flex-wrap:wrap}
+  .brand {gap:6px}
+  .brand strong {font-size:16px}
+  h1 {font-size:15px; padding-left:9px}
+  #target {font-size:12px}
+  .links a {padding:4px 8px; font-size:12px}
+  .moments {overflow:auto; padding:2px 0}
+  .score dd {font-size:15px; gap:6px}
+  #volume,.help {display:none}
+  .controls {gap:3px}
+  figcaption {padding:6px 8px; gap:6px; font-size:12px}
+  figcaption time {font-size:12px}
+  .tracks {padding:9px}
+}
+@media(max-width:695px) {
+  main {padding:9px 0}
+  .brand strong,.brand svg {display:none}
+  h1 {border:none; margin:0; padding:0}
+  header {gap:5px}
+  .tools {margin:9px 0 6px}
+  .tabs {width:100%}
+  .tabs button {flex:1}
+  .stage {grid-template-columns:1fr}
+  .stage figure {width:min(100%,max(250px,44vh)); margin:auto}
+  .controls {flex-wrap:wrap; padding:2px 7px 6px; justify-content:space-between}
+  .controls button {width:26px}
+  #seek {order:-1; flex:1 0 100%; margin:0}
+  .clock {font-size:12px; margin:0 4px; gap:5px; margin-right:auto}
+  #play {width:32px; height:32px; margin-right:0}
+  select {font-size:12px; padding:4px}
+  .legend {gap:7px}
+  #lanes {grid-template-columns:49px minmax(0,1fr); gap:7px 5px}
+  #scores {grid-template-columns:1fr 1fr; row-gap:14px}
+  .score:nth-child(odd) {border-left:0; padding-left:5px}
+}
+@media(orientation:landscape) and (max-height:530px) {
+  .stage {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stage figure {width:min(100%, max(190px,calc(133vh - 240px))); margin:auto}
+  .controls {padding:3px 7px; flex-wrap:nowrap}
+  #seek {order:0; flex:1; margin:0 7px}
+}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="start" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+ <symbol id="stop" viewBox="0 0 24 24"><path d="M6 4h3v16H6zm9 0h3v16h-3z"/></symbol>
+ <symbol id="step" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM19 5v14"/></symbol>
+ <symbol id="open" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14M9 5H4v15h15v-5"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 10l5 5m0-5-5 5"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 4H4v9m0 6v9h8m8 0h8v-9m0-6V4h-8M11 23 21 9"/></svg>
+      <strong>镜外 ReCut</strong><h1>线上圆桌跟拍对比</h1><span id="target">避开 A 席 · 不打码 · 保留全部原声</span>
+    </div>
+    <div class="links">
+      <a href="before.mp4" target="_blank" rel="noopener">优化前 MP4<svg aria-hidden="true"><use href="#open"/></svg></a>
+      <a href="after.mp4" target="_blank" rel="noopener">优化后 MP4<svg aria-hidden="true"><use href="#open"/></svg></a>
+    </div>
+  </header>
+  <div class="tools">
+    <div class="tabs" role="group" aria-label="回看方式">
+      <button data-mode="pair" aria-pressed="true">同屏对比</button>
+      <button data-mode="before" aria-pressed="false">只看优化前</button>
+      <button data-mode="after" aria-pressed="false">只看优化后</button>
+    </div>
+    <div id="moments" class="moments" role="group" aria-label="重点片段" hidden><span>跳到</span></div>
+  </div>
+  <section class="panel" aria-label="成片回放">
+    <div id="stage" class="stage">
+      <figure id="old">
+        <figcaption><b>优化前</b><span class="seat" hidden></span><span class="role"></span><time></time></figcaption>
+        <video id="before" src="before.mp4" muted playsinline preload="auto" aria-label="优化前"></video>
+      </figure>
+      <figure id="new">
+        <figcaption><b>优化后</b><span class="seat" hidden></span><span class="role"></span><time></time></figcaption>
+        <video id="after" src="after.mp4" playsinline preload="auto" aria-label="优化后"></video>
+      </figure>
+      <p id="status" role="status">正在读取本地成片…</p>
+    </div>
+    <div class="controls">
+      <button id="play" aria-label="播放" title="播放"><svg aria-hidden="true"><use href="#start"/></svg></button>
+      <button id="home" aria-label="回到开头" title="回到开头（Home）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16m17-16L7 12l13 8Z"/></svg></button>
+      <div class="clock"><output id="now">00:00.00</output><span>/</span><span id="total">--:--</span></div>
+      <input id="seek" type="range" step="1" min="0" max="0" value="0" aria-label="播放进度">
+      <button id="prev" aria-label="上一帧" title="上一帧（逗号键）"><svg style="transform:rotate(180deg)" aria-hidden="true"><use href="#step"/></svg></button>
+      <button id="next" aria-label="下一帧" title="下一帧（句号键）"><svg aria-hidden="true"><use href="#step"/></svg></button>
+      <select id="speed" aria-label="播放速度" title="播放速度">
+        <option value=".25">0.25×</option><option value=".5">0.5×</option>
+        <option value="1" selected>1×</option><option value="1.5">1.5×</option>
+      </select>
+      <div class="audio">
+        <button id="toggleSound" aria-label="静音" title="静音"><svg aria-hidden="true"><use href="#sound"/></svg></button>
+        <input id="volume" type="range" min="0" max="1" step=".01" value="1" aria-label="音量">
+        <span id="audible">右侧原声</span>
+      </div>
+    </div>
+    <div id="tracks" class="tracks" hidden>
+      <div class="guide">
+        <div class="reading">当前发言估计 <span id="talk">—</span><span id="action"></span></div>
+        <div id="legend" class="legend"></div>
+      </div>
+      <div id="lanes"></div>
+    </div>
+  </section>
+  <p id="warning" role="status" hidden></p>
+  <p id="note" hidden></p>
+  <dl id="scores" hidden></dl>
+  <p id="sample" hidden></p>
+  <details id="reactions" hidden>
+    <summary></summary>
+    <p>点击任一动作，定位到它开始时的画面。右侧数字为优化前 → 优化后实际展示该动作的秒数。✓ 表示画面覆盖了至少一半的动作时长。</p>
+    <div id="reactionList"></div>
+  </details>
+  <details id="method" hidden>
+    <summary>如何读时间线和统计</summary>
+    <p>上两行是两版画面选中的席位，相邻同席位片段合并计算。下方的发言估计来自原片的发言高亮、口型和音频停顿，独立于自动重剪，仅供复核。叠色表示多人同时发言，空白表示未标出发言。</p>
+    <p>发言起止时间为估计值，缺少逐词核对和视线标注。点击色块即可定位，用逐帧按钮核对换镜。两版对比时只播放优化后的音轨，包含 A 席在内的所有原声。</p>
+    <p id="reactionHelp" hidden>动作抽查行记录原录像各窗口可见的点头、转头、抬头和微笑。统计仅计允许出镜、本人没有发言且至少一半时间在画面的动作，包含讨论停顿时的反应。展示达到该动作时长的一半，计为拍到一次。抽查未覆盖所有反应。</p>
+    <p>统计按优化前 → 优化后排列。跟拍占比按时长计算，分母为应展示发言席位的单人讲话秒数，分子为实际展示该席位的秒数。避开的席位、多人同时发言及未标出发言的时段均不计入。</p>
+  </details>
+  <p class="help">空格播放或暂停　 ·　← → 前后 5 秒　 ·　逗号 / 句号逐帧　 ·　Home 回到开头</p>
+  <footer>
+    <a href="https://archive.fosdem.org/2022/schedule/event/open_research_knowledge_management_panel/" target="_blank" rel="noopener noreferrer">FOSDEM 2022 · Knowledge management communities panel</a>
+    <span>节选 09:55–11:31</span>
+    <a href="https://creativecommons.org/licenses/by/2.0/be/deed.en" target="_blank" rel="noopener noreferrer">CC BY 2.0 BE</a>
+    <p>圆桌嘉宾　Paul Girard、Damien Goutte-Gattat、Lozana Rossenova、Dragan Espenschied</p>
+    <p>合成录像中的四个固定摄像头窗口从上到下为 A、B、C、D。裁去边框和姓名后，按各窗画面与原声重剪。确认大窗与所选小窗来自同一摄像头时，成片改用同期高清大窗。其余小窗画质有限。</p>
+  </footer>
+</main>
+<script src="stats.js"></script>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const el = (tag, text='') => {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  return node;
+};
+const stamp = t => {
+  const x = Math.round(t*100), pad = n => String(n).padStart(2,'0');
+  return pad(Math.floor(x/6000))+':'+pad(Math.floor(x/100)%60)+'.'+pad(x%100);
+};
+const secs = t => Number(t.toFixed(2))+' 秒';
+const finite = Number.isFinite;
+const ok = row => row && finite(row.start) && finite(row.end) && row.end>row.start;
+const len = row => row.end-row.start;
+const at = (rows, t) => rows.find(r=>r.start<=t && t<r.end);
+const raw = window.DIALOGUE || {};
+const labels = raw.labels || {}, camera = labels.camera || {}, spoken = labels.spoken || {};
+const old = raw.before || {}, fresh = raw.after || {};
+const a = old.scores || {}, b = fresh.scores || {};
+const blocked = fresh.blocked || old.blocked || 'A';
+const lookup = new Map(Object.entries(camera).filter(([,cam])=>cam).map(([s,cam])=>[cam,s]));
+const FPS = [raw.fps,30].find(rate=>finite(rate) && rate>0);
+function merge(list) {
+  const rows=[];
+  for (const row of (list || []).filter(ok)) {
+    const agent = lookup.get(row.agent) || row.agent;
+    const prev = rows.at(-1);
+    if (agent && prev?.agent===agent && Math.abs(prev.end-row.start)<.00001) prev.end=row.end;
+    else rows.push({start:row.start,end:row.end,agent});
+  }
+  return rows;
+}
+const pre = merge(old.timeline), post = merge(fresh.timeline);
+const span = [labels.duration,b.duration_s,a.duration_s,post.at(-1)?.end,pre.at(-1)?.end]
+  .find(n=>finite(n) && n>0);
+const seats = [...new Set([...Object.keys(camera),...Object.keys(spoken),
+  ...pre.map(r=>r.agent),...post.map(r=>r.agent)].filter(Boolean))].sort();
+const palette = ['#ffbf8c','#73dcbc','#c4adff','#85c8ff','#f89cb5','#f6e277'];
+const color = seat => palette[seats.indexOf(seat)%palette.length] || '#98a6b3';
+const tracked = Object.keys(spoken).length>0;
+const marked = (key,seat,t) => (labels[key] || []).find(r=>r.agent===seat && r.start<=t && t<r.end);
+const off = (seat,t) => marked('offscreen',seat,t);
+const voice = [];
+if (tracked && span) {
+  const times = [...new Set([0,span,...Object.values(spoken).flat(2)])]
+    .filter(t=>finite(t)&&t>=0&&t<=span).sort((x,y)=>x-y);
+  for (let i=1;i<times.length;i++) {
+    const start=times[i-1], end=times[i];
+    const people=seats.filter(s=>spoken[s]?.some(([lo,hi])=>lo<=start && start<hi));
+    if (people.length) voice.push({start,end,people,agent:people.length===1?people[0]:null});
+  }
+}
+const turns = voice.filter(row=>row.agent);
+const actionNames={nod:'点头',turn:'转头',lift:'抬头',smile:'微笑'};
+const actions=(labels.gestures||[]).filter(r=>ok(r) && actionNames[r.form] && seats.includes(r.agent));
+const events=[];
+const boundaries=[...new Set(actions.flatMap(r=>[r.start,r.end]))].sort((x,y)=>x-y);
+for (let k=1;k<boundaries.length;k++) {
+  const start=boundaries[k-1], end=boundaries[k];
+  const here=actions.filter(r=>r.start<=start && start<r.end);
+  if (!here.length) continue;
+  const people=[...new Set(here.map(r=>r.agent))];
+  const description=here.map(r=>r.agent+' 席'+actionNames[r.form]).join('、');
+  events.push({start,end,people,description});
+}
+function role(row,t,talking) {
+  if (!row) return '';
+  const s=row.agent;
+  if (!s) return '非单人近景';
+  if (off(s,t)) return '标注离画';
+  if (!tracked) return '近景';
+  const gesture=actions.filter(r=>r.agent===s && r.start<=t && t<r.end).map(r=>actionNames[r.form]).join('、');
+  const status=!talking.length?'暂无发言标注':!talking.includes(s)?'听众':
+    talking.length===1?'发言中':'同时发言';
+  return gesture ? status+' · '+gesture : status;
+}
+const lanes=[];
+function buildLane(name,rows,kind) {
+  if (!rows.length && kind!=='voice') return;
+  const label=el('b',name), track=el('div');
+  label.className=kind;
+  track.className='track '+kind;
+  $('#lanes').append(label,track);
+  for (const row of rows) {
+    const btn=el('button');
+    const people=row.people || [row.agent];
+    btn.style.left=(100*row.start/span)+'%';
+    btn.style.width=(100*len(row)/span)+'%';
+    btn.title=name+' · '+(row.description||people.join(' + ')||'非单人近景')+'　'+stamp(row.start)+' – '+stamp(row.end);
+    btn.setAttribute('aria-label',btn.title);
+    for (const s of people) {
+      const tag=el('span',kind!=='events' && people.length===1 && len(row)/span>.036 ? (s || '') : '');
+      tag.style.backgroundColor=color(s);
+      btn.append(tag);
+    }
+    btn.onclick=e=>{
+      const ratio=e.detail && btn.clientWidth ? Math.min(1,Math.max(0,e.offsetX/btn.clientWidth)) : 0;
+      seekFrame(Math.ceil(row.start*FPS-1e-6)+Math.floor(ratio*Math.max(0,len(row)*FPS-1)));
+    };
+    row.button=btn;
+    track.append(btn);
+  }
+  lanes.push({rows,active:null});
+}
+function swatch(name,seat,kind='') {
+  const item=el('span'), icon=el('i');
+  if (seat) icon.style.backgroundColor=color(seat);
+  icon.className=kind;
+  item.append(icon,name);
+  $('#legend').append(item);
+}
+$('#target').textContent='避开 '+blocked+' 席 · 不打码 · 保留全部原声';
+if (span && (pre.length || post.length || tracked)) {
+  $('#tracks').hidden=false;
+  for (const s of seats) swatch(s+(s===blocked?' · 避开':''),s);
+  buildLane('优化前',pre,'before');
+  buildLane('优化后',post,'after');
+  if (tracked) {
+    if (voice.some(r=>r.people.length>1)) swatch('多人发言',null,'mix');
+    swatch('未标发言');
+    buildLane('发言估计',voice,'voice');
+  }
+  if (events.length) {
+    buildLane('动作抽查',events,'events');
+    $('#reactionHelp').hidden=false;
+  }
+  $('#method').hidden=false;
+}
+
+function stat(name,first,second) {
+  const box=el('div'), pair=el('dd');
+  box.className='score';
+  pair.append(first,el('span','→'),el('strong',second));
+  box.append(el('dt',name),pair);
+  $('#scores').append(box);
+}
+if (finite(a.duration_s) && finite(b.duration_s)) {
+  const pct=n=>finite(n)?Number(n.toFixed(2))+'%':'—';
+  const time=n=>finite(n)?secs(n):'—';
+  $('#scores').hidden=false;
+  stat('单人发言跟拍占比',pct(a.matched_pct),pct(b.matched_pct));
+  stat('实际跟拍时长',time(a.matched_s),time(b.matched_s));
+  if ([a.reaction_hits,a.reaction_total,b.reaction_hits,b.reaction_total].every(finite)) {
+    stat('拍到的听众动作',a.reaction_hits+'/'+a.reaction_total,b.reaction_hits+'/'+b.reaction_total);
+  } else stat('连续镜头数',String(a.runs ?? pre.length),String(b.runs ?? post.length));
+  stat('最长连续镜头',time(a.longest_s),time(b.longest_s));
+  if (finite(b.eligible_s)) {
+    $('#sample').hidden=false;
+    $('#sample').textContent='按独立标注估计，可跟拍的单人发言共 '+secs(b.eligible_s)+
+      '。跟拍占比衡量这些时段内发言人实际出镜的时间，不能用来判断说话人识别准确率。';
+  }
+}
+
+// Simultaneous reactions remain individually reviewable, even on the same seat.
+const reactionLinks=[];
+const eventKey=r=>[r.agent,r.form,r.start,r.end].join('/');
+const earlier=new Map((a.reaction_events||[]).filter(ok).map(r=>[eventKey(r),r]));
+const coverage=r=>{
+  const cell=el('span',r && finite(r.shown_s) ? (r.hit?'✓ ':'')+Number(r.shown_s.toFixed(3)) : '—');
+  if (r?.hit) cell.className='hit';
+  return cell;
+};
+for (const r of (b.reaction_events||[]).filter(ok).sort((u,v)=>u.start-v.start)) {
+  const prior=earlier.get(eventKey(r)), btn=el('button'), seat=el('span',r.agent);
+  const label=actionNames[r.form] || '动作';
+  seat.className='seat';
+  seat.style.backgroundColor=color(r.agent);
+  btn.append(el('time',stamp(r.start)),seat,el('b',label),coverage(prior),'→',coverage(r));
+  btn.title=stamp(r.start)+' – '+stamp(r.end)+'　'+r.agent+' 席'+label+'，共 '+secs(len(r));
+  btn.setAttribute('aria-label',btn.title+'，优化前展示 '+(prior?secs(prior.shown_s):'未知')+'，优化后展示 '+secs(r.shown_s));
+  btn.onclick=()=>{
+    seekFrame(Math.ceil(r.start*FPS-1e-6));
+    $('#stage').scrollIntoView?.({block:'nearest'});
+  };
+  $('#reactionList').append(btn);
+  reactionLinks.push({r,btn});
+}
+if (reactionLinks.length) {
+  $('#reactions').hidden=false;
+  $('#reactions summary').textContent='逐项对照 '+reactionLinks.length+' 个听众动作';
+}
+
+// Pick review points from the finished cuts and external observations only.
+const moments=[];
+function addMoment(t,title,note) {
+  const start=Math.max(0,t);
+  const btn=el('button');
+  btn.append(el('time',Number(start.toFixed(2))+'s'),title);
+  btn.title=note;
+  btn.onclick=()=>seekFrame(Math.round(start*FPS));
+  $('#moments').append(btn);
+  $('#moments').hidden=false;
+  moments.push({start,note,btn});
+}
+function highlights() {
+  if (!post.length) return;
+  const first = (items,score) => items.sort((u,v)=>score(v)-score(u))[0];
+  const handovers=[];
+  for (let i=1;i<turns.length;i++) {
+    const change=turns[i], prev=turns[i-1], s=change.agent;
+    if (s===blocked || prev.agent===s || change.start-prev.end>2 || len(change)<.5) continue;
+    const t=change.start+Math.min(.45,len(change)/2);
+    if (off(s,t)) continue;
+    const match=at(post,t), prior=at(pre,t);
+    const rank=(match?.agent===s?5:0)+(prior?.agent!==s?2:0)+
+      (match && Math.abs(match.start-change.start)<1.5?3:0)+Math.min(2,len(change)/2);
+    handovers.push({change,prev,rank});
+  }
+  const turn=first(handovers,r=>r.rank);
+  if (turn) {
+    const {change,prev}=turn;
+    addMoment(change.start-1.1,'接话 '+prev.agent+' → '+change.agent,
+      '在 '+secs(change.start)+'左右，'+change.agent+' 席接话。对比两版镜头跟上发言的时间。');
+  }
+  const reaction=first(actions.filter(r=>r.agent!==blocked),r=>{
+    const t=(r.start+r.end)/2, speaker=at(voice,t)?.agent;
+    const listener=speaker && speaker!==r.agent;
+    return (listener?4:0)+(at(post,t)?.agent===r.agent?3:0)+
+      (at(pre,t)?.agent!==r.agent?1:0)+Math.min(len(r),1);
+  });
+  if (reaction) {
+    const action=actionNames[reaction.form];
+    addMoment(reaction.start-.85,reaction.agent+' 席'+action,
+      '原片中 '+reaction.agent+' 席在约 '+secs(reaction.start)+'时'+action+'。对照两版画面，看是否保留这个动作。');
+  }
+  const denied=first(turns.filter(r=>r.agent===blocked),len);
+  if (denied) addMoment(denied.start-.7,blocked+' 席发言',
+    '从 '+secs(denied.start)+'开始，'+blocked+' 席单独发言。听原声，观察镜头如何选择听众。');
+  const long=first(pre.filter(r=>r.agent),len);
+  if (long) {
+    const middle=(long.start+long.end)/2;
+    const cuts=post.filter(r=>r.start>long.start+.2 && r.start<long.end-.2 && r.agent!==long.agent);
+    const cut=first(cuts,r=>-Math.abs(r.start-middle));
+    addMoment(cut?cut.start-1:middle,'长镜头',
+      '优化前从 '+secs(long.start)+'到 '+secs(long.end)+'一直拍摄 '+long.agent+' 席，连续 '+secs(len(long))+'。');
+  }
+}
+highlights();
+
+const left=$('#before'), right=$('#after'), videos=[left,right];
+const slider=$('#seek'), speed=$('#speed'), play=$('#play'), volume=$('#volume'), status=$('#status');
+const tabs=[...document.querySelectorAll('[data-mode]')];
+const active=()=>mode==='pair'?videos:[master()];
+const master=()=>mode==='before'?left:right;
+const last=()=>Math.max(0,Math.round(duration*FPS)-1);
+const clamp=n=>Math.min(last(),Math.max(0,Math.round(n)));
+const current=()=>playing && !seeking?clamp(Math.floor(master().currentTime*FPS+.00001)):frame;
+const captions=[['#old',pre],['#new',post]].map(([id,rows])=>({
+  rows,seat:$(id+' .seat'),role:$(id+' .role'),run:$(id+' time')
+}));
+let mode='pair', duration=span || 0, frame=0, muted=false;
+let playing=false, seeking=true, scrubbing=false, restart=false;
+let version=0, animation=0;
+function show(n,ended=false) {
+  frame=clamp(n);
+  const t=frame/FPS;
+  slider.value=frame;
+  const time=stamp(ended?duration:t);
+  $('#now').textContent=time;
+  slider.setAttribute('aria-valuetext',time);
+  if (!span) return;
+  const people=at(voice,t)?.people || [];
+  $('#talk').textContent=tracked ? people.join(' + ') || '未标发言' : '无独立标注';
+  const gesture=at(events,t);
+  $('#action').textContent=gesture ? '原片动作 · '+gesture.description : '';
+  for (const {r,btn} of reactionLinks) {
+    const active=String(r.start<=t && t<r.end);
+    if (btn.getAttribute('aria-current')!==active) btn.setAttribute('aria-current',active);
+  }
+  $('#tracks').style.setProperty('--pos',Math.min(100,(ended?duration:t)*100/span)+'%');
+  for (const lane of lanes) {
+    const row=at(lane.rows,t);
+    if (lane.active!==row) {
+      lane.active?.button.classList.remove('here');
+      row?.button.classList.add('here');
+      lane.active=row;
+    }
+  }
+  for (const caption of captions) {
+    const row=at(caption.rows,t);
+    caption.seat.hidden=!row?.agent;
+    if (row?.agent) {
+      caption.seat.textContent=row.agent;
+      caption.seat.style.backgroundColor=color(row.agent);
+    }
+    caption.role.textContent=role(row,t,people);
+    caption.run.textContent=row ? '本镜 '+secs(len(row)) : '';
+  }
+  const focus=moments.filter(m=>t>=m.start-.025 && t<m.start+3.5).sort((u,v)=>v.start-u.start)[0];
+  for (const m of moments) m.btn.setAttribute('aria-current',String(m===focus));
+  $('#note').hidden=!focus;
+  $('#note').textContent=focus?.note || '';
+}
+function sound() {
+  const quiet=muted || Number(volume.value)===0;
+  for (const v of videos) {
+    v.muted=v!==master() || quiet;
+    v.volume=Number(volume.value);
+  }
+  const btn=$('#toggleSound');
+  btn.title=quiet?'开启原声':'静音';
+  btn.setAttribute('aria-label',btn.title);
+  btn.querySelector('use').setAttribute('href',quiet?'#mute':'#sound');
+  $('#audible').textContent=quiet?'已静音':mode==='pair'?'右侧原声':'会议原声';
+}
+function refresh() {
+  play.title=playing?'暂停':'播放';
+  play.setAttribute('aria-label',play.title);
+  play.querySelector('use').setAttribute('href',playing?'#stop':'#start');
+}
+function halt() {
+  version++;
+  cancelAnimationFrame(animation);
+  for (const v of videos) v.pause();
+}
+function tick() {
+  if (!playing || seeking) return;
+  const n=current();
+  if (n!==frame) show(n);
+  if (mode==='pair' && !left.seeking) {
+    const error=right.currentTime-left.currentTime, rate=Number(speed.value);
+    if (Math.abs(error)>.07) {
+      left.currentTime=right.currentTime;
+      left.playbackRate=rate;
+    } else {
+      left.playbackRate=Math.max(.25,rate*(1+(Math.abs(error)<.016?0:.06*Math.sign(error))));
+    }
+  }
+  animation=requestAnimationFrame(tick);
+}
+function run() {
+  if (!playing || seeking || scrubbing || active().some(v=>v.error)) return;
+  const id=++version;
+  for (const v of videos) v.playbackRate=Number(speed.value);
+  Promise.all(active().map(v=>v.play())).then(()=>{
+    if (id!==version) return;
+    status.textContent='';
+    tick();
+  }).catch(()=>{
+    if (id!==version) return;
+    seekFrame(current());
+    status.textContent='播放已暂停，请再按一次播放键。';
+  });
+}
+function settle() {
+  if (!seeking || active().some(v=>v.error || v.readyState<1)) return;
+  if (finite(master().duration) && master().duration>0) duration=master().duration;
+  if (!duration) return;
+  slider.max=last();
+  $('#total').textContent=stamp(duration);
+  show(frame);
+  for (const v of active()) {
+    // Seek inside the selected output frame, avoiding boundary decode rounding.
+    const target=Math.min(frame/FPS+.003,v.duration-.002);
+    if (!v.seeking && Math.abs(v.currentTime-target)>.0035) v.currentTime=target;
+  }
+  if (active().some(v=>v.seeking || v.readyState<2)) return;
+  seeking=false;
+  status.textContent='';
+  run();
+}
+function seekFrame(n,resume=false) {
+  if (active().some(v=>v.error)) return;
+  halt();
+  seeking=true;
+  playing=resume;
+  show(n);
+  refresh();
+  status.textContent='正在对齐画面…';
+  settle();
+}
+function toggle() {
+  if (playing) seekFrame(current());
+  else if (frame===last() || master().ended) seekFrame(0,true);
+  else {
+    playing=true;
+    refresh();
+    run();
+  }
+}
+function selectMode(value) {
+  const n=current(), resume=playing;
+  mode=value;
+  $('#stage').classList.toggle('solo',mode!=='pair');
+  $('#old').hidden=mode==='after';
+  $('#new').hidden=mode==='before';
+  for (const tab of tabs) tab.setAttribute('aria-pressed',String(tab.dataset.mode===mode));
+  sound();
+  seekFrame(n,resume);
+}
+function mediaError() {
+  const broken=videos.filter(v=>v.error);
+  if (!broken.length) return;
+  for (const tab of tabs) {
+    tab.disabled=tab.dataset.mode==='pair' || broken.some(v=>tab.dataset.mode===v.id);
+  }
+  const warning=$('#warning');
+  warning.hidden=false;
+  warning.textContent='无法读取 '+broken.map(v=>v.id+'.mp4').join('、')+'，请检查本地成片文件。';
+  if (broken.length===2) {
+    halt();
+    playing=seeking=false;
+    refresh();
+    status.textContent='未能打开成片';
+    play.disabled=true;
+  } else if (active().some(v=>v.error)) selectMode(left.error?'after':'before');
+}
+
+for (const v of videos) {
+  for (const key of ['loadedmetadata','loadeddata','canplay','seeked']) v.addEventListener(key,settle);
+  v.addEventListener('error',mediaError);
+  v.onended=()=>{
+    if (v!==master() || !v.ended || seeking) return;
+    playing=false;
+    halt();
+    refresh();
+    show(last(),true);
+  };
+  v.onwaiting=()=>{ if (playing && !seeking && v===master()) status.textContent='正在读取成片…'; };
+  v.onplaying=()=>{ if (!seeking && v===master()) status.textContent=''; };
+}
+for (const tab of tabs) tab.onclick=()=>selectMode(tab.dataset.mode);
+$('#play').onclick=$('#stage').onclick=toggle;
+$('#home').onclick=()=>seekFrame(0);
+$('#prev').onclick=()=>seekFrame(current()-1);
+$('#next').onclick=()=>seekFrame(current()+1);
+$('#toggleSound').onclick=()=>{
+  if (Number(volume.value)===0) { volume.value=1; muted=false; }
+  else muted=!muted;
+  sound();
+};
+volume.oninput=()=>{ muted=false; sound(); };
+speed.onchange=()=>{ for (const v of videos) v.playbackRate=Number(speed.value); };
+slider.onpointerdown=e=>{
+  scrubbing=true;
+  restart=playing;
+  halt();
+  slider.setPointerCapture(e.pointerId);
+};
+slider.oninput=()=>seekFrame(Number(slider.value));
+function release() {
+  if (!scrubbing) return;
+  scrubbing=false;
+  seekFrame(Number(slider.value),restart);
+}
+slider.onlostpointercapture=release;
+window.addEventListener('pointerup',release);
+window.addEventListener('pointercancel',release);
+document.addEventListener('visibilitychange',()=>{ if (document.hidden && playing) seekFrame(current()); });
+document.addEventListener('keydown',e=>{
+  if (e.altKey || e.ctrlKey || e.metaKey || e.isComposing || [volume,speed].includes(e.target)) return;
+  if (e.code==='Space' && e.target.closest('button,a,summary') && e.target.matches(':focus-visible')) return;
+  switch(e.code) {
+    case 'Space': if (!e.repeat) toggle(); break;
+    case 'Home': seekFrame(0); break;
+    case 'ArrowLeft': seekFrame(current()-5*FPS,playing); break;
+    case 'ArrowRight': seekFrame(current()+5*FPS,playing); break;
+    case 'Comma': seekFrame(current()-1); break;
+    case 'Period': seekFrame(current()+1); break;
+    default: return;
+  }
+  e.preventDefault();
+});
+if (!pre.length || !post.length || !tracked) {
+  $('#warning').hidden=false;
+  $('#warning').textContent='部分时间线或发言标注未载入。可直接播放成片，或检查同目录 stats.js。';
+}
+if (duration) {
+  slider.max=last();
+  $('#total').textContent=stamp(duration);
+}
+sound();
+show(0);
+mediaError();
+settle();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "project": "demo",
+  "revision": 0,
+  "file": "before.mp4",
+  "mode": "mute",
+  "align": false,
+  "shots": 17,
+  "container_seconds": 116.0,
+  "duration_ok": true,
+  "picture": {
+    "ok": true,
+    "expected_frames": 3480,
+    "decoded_frames": 3480,
+    "checked_frames": 3480,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "expected_seconds": 116.0,
+    "seconds": 116.0,
+    "frames_by_action": {
+      "mosaic": 3139,
+      "keep": 341
+    },
+    "max_allowed_mae": 12.0,
+    "mean_mae": 1.075,
+    "worst_mae": 2.221,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "mosaic_checked_frames": 3139,
+    "mosaic_mismatches": 0,
+    "worst_mosaic_mae": 2.221
+  },
+  "audio": {
+    "ok": true,
+    "status": "silent_export"
+  }
+}

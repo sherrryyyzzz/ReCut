@@ -1,0 +1,27 @@
+{
+  "matched_sealed": true,
+  "measured": {
+    "B": {
+      "samples": 866,
+      "regular_active": 235,
+      "shadow_mode": false
+    },
+    "A": {
+      "samples": 858,
+      "regular_active": 287,
+      "shadow_mode": false
+    },
+    "C": {
+      "samples": 867,
+      "regular_active": 91,
+      "shadow_mode": false
+    },
+    "D": {
+      "samples": 930,
+      "regular_active": 113,
+      "shadow_mode": false
+    }
+  },
+  "weighted_gestures": [],
+  "short_return_calls": 2
+}

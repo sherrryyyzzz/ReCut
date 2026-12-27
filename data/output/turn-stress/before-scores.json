@@ -1,0 +1,333 @@
+{
+  "duration_s": 80.0,
+  "eligible_s": 54.82,
+  "matched_s": 35.23,
+  "matched_pct": 64.26,
+  "all_solo_s": 54.82,
+  "all_solo_pct": 64.26,
+  "solo_off_camera_s": 0.0,
+  "blocked_solo_s": 1.39,
+  "each": {
+    "B": {
+      "eligible_s": 45.12,
+      "matched_s": 29.55,
+      "matched_pct": 65.49
+    },
+    "C": {
+      "eligible_s": 6.72,
+      "matched_s": 5.68,
+      "matched_pct": 84.52
+    },
+    "D": {
+      "eligible_s": 2.98,
+      "matched_s": 0,
+      "matched_pct": 0.0
+    }
+  },
+  "closeup_s": 80.0,
+  "longest_s": 10.4,
+  "runs": 16,
+  "runs_over_12s": 0,
+  "runs_under_2s": 0,
+  "no_word_s": 21.36,
+  "overlap_s": 2.43,
+  "cut_gap_s": 0,
+  "non_closeup_s": 0,
+  "shown_off_camera_s": 0,
+  "blocked_closeup_s": 0,
+  "listener_s": 20.98,
+  "gaze_known_s": 0,
+  "gazing_at_speaker_s": null,
+  "gazing_pct": null,
+  "gaze_missing_s": 20.98,
+  "head_missing_s": 0.0,
+  "when_blocked_speaks": {
+    "listener_s": 1.39,
+    "gaze_known_s": 0,
+    "gazing_at_speaker_s": null,
+    "gazing_pct": null,
+    "gaze_missing_s": 1.39,
+    "head_missing_s": 0.0
+  },
+  "reaction_total": 11,
+  "reaction_hits": 2,
+  "reaction_events": [
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 5.6,
+      "end": 6.56,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "nod",
+      "start": 9.92,
+      "end": 10.64,
+      "shown_s": 0.72,
+      "hit": true,
+      "complete": true,
+      "with_context": true
+    },
+    {
+      "agent": "B",
+      "form": "nod",
+      "start": 13.72,
+      "end": 13.76,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "nod",
+      "start": 29.88,
+      "end": 31.32,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "look_up",
+      "start": 37.16,
+      "end": 38.44,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "turn",
+      "start": 39.32,
+      "end": 40.6,
+      "shown_s": 1.28,
+      "hit": true,
+      "complete": true,
+      "with_context": false
+    },
+    {
+      "agent": "D",
+      "form": "turn",
+      "start": 40.88,
+      "end": 42.24,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "turn",
+      "start": 61.56,
+      "end": 63.44,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "turn",
+      "start": 66.4,
+      "end": 71.8,
+      "shown_s": 2.2,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "C",
+      "form": "turn",
+      "start": 74.48,
+      "end": 76.48,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    },
+    {
+      "agent": "D",
+      "form": "nod",
+      "start": 75.08,
+      "end": 76.08,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    }
+  ],
+  "nod_total": 3,
+  "nod_hits": 1,
+  "nod_events": [
+    {
+      "agent": "C",
+      "start": 9.92,
+      "end": 10.64,
+      "shown_s": 0.72,
+      "hit": true
+    },
+    {
+      "agent": "B",
+      "start": 13.72,
+      "end": 13.76,
+      "shown_s": 0,
+      "hit": false
+    },
+    {
+      "agent": "D",
+      "start": 75.08,
+      "end": 76.08,
+      "shown_s": 0,
+      "hit": false
+    }
+  ],
+  "speaker": {
+    "solo_s": 56.21,
+    "correct_s": 28.33,
+    "wrong_s": 20.04,
+    "unknown_s": 7.84,
+    "pct": 50.4
+  },
+  "each_speaker": {
+    "A": {
+      "solo_s": 1.39,
+      "correct_s": 1.39,
+      "wrong_s": 0.0,
+      "unknown_s": 0.0,
+      "pct": 100.0
+    },
+    "B": {
+      "solo_s": 45.12,
+      "correct_s": 21.35,
+      "wrong_s": 16.74,
+      "unknown_s": 7.03,
+      "pct": 47.32
+    },
+    "C": {
+      "solo_s": 6.72,
+      "correct_s": 5.59,
+      "wrong_s": 0.32,
+      "unknown_s": 0.81,
+      "pct": 83.18
+    },
+    "D": {
+      "solo_s": 2.98,
+      "correct_s": 0.0,
+      "wrong_s": 2.98,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    }
+  },
+  "occluded": {
+    "solo_s": 5.48,
+    "correct_s": 4.67,
+    "wrong_s": 0.0,
+    "unknown_s": 0.81,
+    "pct": 85.22
+  },
+  "profile": {
+    "solo_s": 9.95,
+    "correct_s": 0.0,
+    "wrong_s": 7.23,
+    "unknown_s": 2.72,
+    "pct": 0.0
+  },
+  "full_reactions": 2,
+  "padded_reactions": 1,
+  "cuts": 15,
+  "inside_turn": 8,
+  "brief": [
+    {
+      "agent": "C",
+      "start": 20.58,
+      "end": 21.52,
+      "recognized": {
+        "solo_s": 0.94,
+        "correct_s": 0.72,
+        "wrong_s": 0.22,
+        "unknown_s": 0.0,
+        "pct": 76.6
+      },
+      "shown": {
+        "solo_s": 0.94,
+        "correct_s": 0.0,
+        "wrong_s": 0.94,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      }
+    },
+    {
+      "agent": "C",
+      "start": 26.3,
+      "end": 28.26,
+      "recognized": {
+        "solo_s": 1.96,
+        "correct_s": 1.06,
+        "wrong_s": 0.1,
+        "unknown_s": 0.8,
+        "pct": 54.08
+      },
+      "shown": {
+        "solo_s": 1.96,
+        "correct_s": 1.86,
+        "wrong_s": 0.1,
+        "unknown_s": 0.0,
+        "pct": 94.9
+      }
+    },
+    {
+      "agent": "D",
+      "start": 34.34,
+      "end": 36.3,
+      "recognized": {
+        "solo_s": 1.96,
+        "correct_s": 0.0,
+        "wrong_s": 1.96,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      },
+      "shown": {
+        "solo_s": 1.96,
+        "correct_s": 0.0,
+        "wrong_s": 1.96,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      }
+    },
+    {
+      "agent": "D",
+      "start": 39.84,
+      "end": 40.86,
+      "recognized": {
+        "solo_s": 1.02,
+        "correct_s": 0.0,
+        "wrong_s": 1.02,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      },
+      "shown": {
+        "solo_s": 1.02,
+        "correct_s": 0.0,
+        "wrong_s": 1.02,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      }
+    }
+  ],
+  "brief_hits": 1,
+  "brief_total": 4,
+  "interrupted": {
+    "solo_s": 56.21,
+    "correct_s": 21.16,
+    "wrong_s": 10.18,
+    "unknown_s": 24.87,
+    "pct": 37.64
+  }
+}

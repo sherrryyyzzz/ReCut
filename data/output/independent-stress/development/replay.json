@@ -1,0 +1,13 @@
+{
+  "tuning": true,
+  "held_out": false,
+  "credit": "FOSDEM 2022 / Open Hardware Panel / Matthieu Totet, Andre Maia Chagas, Ihor Sobianin, Julian Stirling / https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/ / CC BY 2.0 BE https://creativecommons.org/licenses/by/2.0/be/deed.en / excerpt 03:00-04:36, reframed webcam views and new edit with shared conference audio / same-camera resolution conform / tuning replay",
+  "freeze": "669fcf316d48231e461bfe49056a78abe64b8785de041f2d42025cd200fefc52",
+  "labels_sha256": "370892fea29341b4bb5ebb6fecc7b0d50a3f8c0f6be6b36e74bb2d0f2bfa78e7",
+  "reproduced": true,
+  "files": {
+    "after.mp4": "c91378cb35a9ef7b2360078c7f24ea6c97c354dc40a996ba080bfe14a9eb278a",
+    "before.mp4": "15194c1f310ee69a35973e12298d80c4ca16ac28df6378c1cb4832f8f96c9199",
+    "comparison.mp4": "56cbb41a2cc25686da30bfccb9db4df11bfab7b4d3ccd84a92e4b1ac6a6eaafc"
+  }
+}

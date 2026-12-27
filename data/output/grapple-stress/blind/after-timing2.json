@@ -1,0 +1,33 @@
+{
+  "scene": "blind",
+  "version": "after",
+  "job": "final2",
+  "sha256": "3d3d6cb70ffea51b5eb16bbeea80d77d82e7cf4f10876065b920f2511e23b966",
+  "scan": 14.82344429998193,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 117,
+    "BodyModels.detect": 182,
+    "BodyModels.embed": 87,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1,
+    "scene_heads.prepare": 1,
+    "contact.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 1.2555126000079326,
+    "FaceIndex.add": 8.978876299865078,
+    "BodyModels.detect": 5.0294791998458095,
+    "BodyModels.embed": 0.3379861004650593,
+    "BodyIndex.observe": 6.467888699495234,
+    "engine._scan": 11.046499099989887,
+    "motion_heads.prepare": 2.5800021830946207e-05,
+    "return_tracks.prepare": 7.299997378140688e-06,
+    "scene_heads.prepare": 1.4899997040629387e-05,
+    "contact.prepare": 0.3580687000066973
+  },
+  "people": 30,
+  "shots": 5
+}

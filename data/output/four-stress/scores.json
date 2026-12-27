@@ -1,0 +1,3822 @@
+{
+  "before": {
+    "p1": {
+      "masked_shots": 9,
+      "target": 133,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 451,
+      "collateral": 15,
+      "partial_spill": 20,
+      "local_spill": 15,
+      "full_samples": 4,
+      "full_target": 0,
+      "full_seconds": 1.4,
+      "full_intervals": [
+        [
+          0.0,
+          1.4
+        ]
+      ],
+      "events": [
+        {
+          "shot": 1,
+          "frame": 0,
+          "time": 0.0,
+          "full": true,
+          "miss": false,
+          "target": null,
+          "spill": [],
+          "others": {}
+        },
+        {
+          "shot": 1,
+          "frame": 10,
+          "time": 0.4,
+          "full": true,
+          "miss": false,
+          "target": null,
+          "spill": [],
+          "others": {}
+        },
+        {
+          "shot": 1,
+          "frame": 20,
+          "time": 0.8,
+          "full": true,
+          "miss": false,
+          "target": null,
+          "spill": [],
+          "others": {}
+        },
+        {
+          "shot": 1,
+          "frame": 30,
+          "time": 1.2,
+          "full": true,
+          "miss": false,
+          "target": null,
+          "spill": [],
+          "others": {}
+        },
+        {
+          "shot": 6,
+          "frame": 600,
+          "time": 24.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.172
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 605,
+          "time": 24.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p22"
+          ],
+          "others": {
+            "p22": 0.538
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 610,
+          "time": 24.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p22"
+          ],
+          "others": {
+            "p22": 0.63
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 615,
+          "time": 24.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p22"
+          ],
+          "others": {
+            "p22": 0.598
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 620,
+          "time": 24.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.422
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 625,
+          "time": 25.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.44
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 630,
+          "time": 25.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.422
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 635,
+          "time": 25.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.391
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 640,
+          "time": 25.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.375
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 645,
+          "time": 25.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.391
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 650,
+          "time": 26.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.422
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 655,
+          "time": 26.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.391
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 660,
+          "time": 26.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.422
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 665,
+          "time": 26.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.342
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 670,
+          "time": 26.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.323
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 675,
+          "time": 27.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.392
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 680,
+          "time": 27.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.368
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 685,
+          "time": 27.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.314
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 690,
+          "time": 27.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.412
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 695,
+          "time": 27.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.216
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 700,
+          "time": 28.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.103
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 710,
+          "time": 28.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.103
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 720,
+          "time": 28.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p22": 0.103
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1340,
+          "time": 53.6,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.759
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1350,
+          "time": 54.0,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.759
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1360,
+          "time": 54.4,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.759
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1370,
+          "time": 54.8,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.741
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1380,
+          "time": 55.2,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.753
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1390,
+          "time": 55.6,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.741
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1400,
+          "time": 56.0,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.738
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1410,
+          "time": 56.4,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.78
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1420,
+          "time": 56.8,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.778
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1430,
+          "time": 57.2,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.742
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1440,
+          "time": 57.6,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.767
+          }
+        },
+        {
+          "shot": 12,
+          "frame": 1450,
+          "time": 58.0,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.755
+          }
+        }
+      ]
+    },
+    "p4": {
+      "masked_shots": 7,
+      "target": 145,
+      "miss": 6,
+      "under_half": 4,
+      "partial": 0,
+      "bystander": 439,
+      "collateral": 80,
+      "partial_spill": 0,
+      "local_spill": 55,
+      "full_samples": 25,
+      "full_target": 25,
+      "full_seconds": 5.0,
+      "full_intervals": [
+        [
+          4.0,
+          5.2
+        ],
+        [
+          82.2,
+          86.0
+        ]
+      ],
+      "events": [
+        {
+          "shot": 2,
+          "frame": 100,
+          "time": 4.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 2,
+          "frame": 105,
+          "time": 4.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 2,
+          "frame": 110,
+          "time": 4.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 2,
+          "frame": 115,
+          "time": 4.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 2,
+          "frame": 120,
+          "time": 4.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 2,
+          "frame": 125,
+          "time": 5.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 605,
+          "time": 24.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 610,
+          "time": 24.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 615,
+          "time": 24.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 620,
+          "time": 24.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 625,
+          "time": 25.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 630,
+          "time": 25.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 635,
+          "time": 25.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 640,
+          "time": 25.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 645,
+          "time": 25.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 650,
+          "time": 26.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 655,
+          "time": 26.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 660,
+          "time": 26.4,
+          "full": false,
+          "miss": true,
+          "target": 0.633,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 665,
+          "time": 26.6,
+          "full": false,
+          "miss": true,
+          "target": 0.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 670,
+          "time": 26.8,
+          "full": false,
+          "miss": true,
+          "target": 0.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 675,
+          "time": 27.0,
+          "full": false,
+          "miss": true,
+          "target": 0.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 680,
+          "time": 27.2,
+          "full": false,
+          "miss": true,
+          "target": 0.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 685,
+          "time": 27.4,
+          "full": false,
+          "miss": true,
+          "target": 0.867,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 690,
+          "time": 27.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 695,
+          "time": 27.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 700,
+          "time": 28.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 705,
+          "time": 28.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 710,
+          "time": 28.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 715,
+          "time": 28.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 720,
+          "time": 28.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 725,
+          "time": 29.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 730,
+          "time": 29.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 735,
+          "time": 29.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1685,
+          "time": 67.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1690,
+          "time": 67.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1695,
+          "time": 67.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1700,
+          "time": 68.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1705,
+          "time": 68.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1710,
+          "time": 68.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1715,
+          "time": 68.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1720,
+          "time": 68.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1725,
+          "time": 69.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1730,
+          "time": 69.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1735,
+          "time": 69.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1740,
+          "time": 69.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1745,
+          "time": 69.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1750,
+          "time": 70.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1755,
+          "time": 70.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1760,
+          "time": 70.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1765,
+          "time": 70.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1770,
+          "time": 70.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1775,
+          "time": 71.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1780,
+          "time": 71.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1785,
+          "time": 71.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1790,
+          "time": 71.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1795,
+          "time": 71.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1800,
+          "time": 72.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1805,
+          "time": 72.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1810,
+          "time": 72.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1815,
+          "time": 72.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1820,
+          "time": 72.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2055,
+          "time": 82.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2060,
+          "time": 82.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2065,
+          "time": 82.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2070,
+          "time": 82.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2075,
+          "time": 83.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2080,
+          "time": 83.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2085,
+          "time": 83.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2090,
+          "time": 83.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2095,
+          "time": 83.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2100,
+          "time": 84.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2105,
+          "time": 84.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2110,
+          "time": 84.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2115,
+          "time": 84.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2120,
+          "time": 84.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2125,
+          "time": 85.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2130,
+          "time": 85.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2135,
+          "time": 85.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2140,
+          "time": 85.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 18,
+          "frame": 2145,
+          "time": 85.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p6"
+          ],
+          "others": {
+            "p6": 1.0
+          }
+        }
+      ]
+    },
+    "p6": {
+      "masked_shots": 10,
+      "target": 181,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 403,
+      "collateral": 22,
+      "partial_spill": 29,
+      "local_spill": 22,
+      "full_samples": 0,
+      "full_target": 0,
+      "full_seconds": 0.0,
+      "full_intervals": [],
+      "events": [
+        {
+          "shot": 6,
+          "frame": 600,
+          "time": 24.0,
+          "full": false,
+          "miss": false,
+          "target": null,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.875
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 605,
+          "time": 24.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.875
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 610,
+          "time": 24.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.85
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 615,
+          "time": 24.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.818
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 620,
+          "time": 24.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.58
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 625,
+          "time": 25.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.617
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 630,
+          "time": 25.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.595
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 635,
+          "time": 25.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.677
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 640,
+          "time": 25.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.676
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 645,
+          "time": 25.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.694
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 650,
+          "time": 26.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.711
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 655,
+          "time": 26.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.594
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 685,
+          "time": 27.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.267
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 690,
+          "time": 27.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.52
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 695,
+          "time": 27.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.679
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 700,
+          "time": 28.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.667
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 705,
+          "time": 28.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.704
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 710,
+          "time": 28.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.792
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 715,
+          "time": 28.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.8
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 720,
+          "time": 28.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.731
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 725,
+          "time": 29.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.821
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 730,
+          "time": 29.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.836
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 735,
+          "time": 29.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p4"
+          ],
+          "others": {
+            "p4": 0.828
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1685,
+          "time": 67.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.483
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1690,
+          "time": 67.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.483
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1695,
+          "time": 67.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.483
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1700,
+          "time": 68.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.483
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1705,
+          "time": 68.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.482
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1710,
+          "time": 68.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.483
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1715,
+          "time": 68.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.497
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1720,
+          "time": 68.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1725,
+          "time": 69.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.39
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1730,
+          "time": 69.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.389
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1735,
+          "time": 69.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.308
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1740,
+          "time": 69.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.308
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1745,
+          "time": 69.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.308
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1750,
+          "time": 70.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.308
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1755,
+          "time": 70.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.386
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1760,
+          "time": 70.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1765,
+          "time": 70.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1770,
+          "time": 70.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1775,
+          "time": 71.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.472
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1780,
+          "time": 71.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1785,
+          "time": 71.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1790,
+          "time": 71.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1795,
+          "time": 71.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.47
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1800,
+          "time": 72.0,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.489
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1805,
+          "time": 72.2,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.489
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1810,
+          "time": 72.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.489
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1815,
+          "time": 72.6,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.489
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1820,
+          "time": 72.8,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p4": 0.433
+          }
+        }
+      ]
+    },
+    "p22": {
+      "masked_shots": 7,
+      "target": 125,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 459,
+      "collateral": 193,
+      "partial_spill": 0,
+      "local_spill": 0,
+      "full_samples": 82,
+      "full_target": 82,
+      "full_seconds": 16.4,
+      "full_intervals": [
+        [
+          24.0,
+          29.6
+        ],
+        [
+          67.4,
+          78.2
+        ]
+      ],
+      "events": [
+        {
+          "shot": 6,
+          "frame": 600,
+          "time": 24.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 605,
+          "time": 24.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 610,
+          "time": 24.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 615,
+          "time": 24.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 620,
+          "time": 24.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 625,
+          "time": 25.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 630,
+          "time": 25.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 635,
+          "time": 25.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 640,
+          "time": 25.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 645,
+          "time": 25.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 650,
+          "time": 26.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 655,
+          "time": 26.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 660,
+          "time": 26.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 665,
+          "time": 26.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 670,
+          "time": 26.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 675,
+          "time": 27.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 680,
+          "time": 27.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 685,
+          "time": 27.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 690,
+          "time": 27.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 695,
+          "time": 27.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 700,
+          "time": 28.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 705,
+          "time": 28.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 710,
+          "time": 28.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 715,
+          "time": 28.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 720,
+          "time": 28.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 725,
+          "time": 29.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 730,
+          "time": 29.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 6,
+          "frame": 735,
+          "time": 29.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1685,
+          "time": 67.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1690,
+          "time": 67.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1695,
+          "time": 67.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1700,
+          "time": 68.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1705,
+          "time": 68.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1710,
+          "time": 68.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1715,
+          "time": 68.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1720,
+          "time": 68.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1725,
+          "time": 69.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1730,
+          "time": 69.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1735,
+          "time": 69.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1740,
+          "time": 69.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1745,
+          "time": 69.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1750,
+          "time": 70.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1755,
+          "time": 70.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1760,
+          "time": 70.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1765,
+          "time": 70.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1770,
+          "time": 70.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1775,
+          "time": 71.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1780,
+          "time": 71.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1785,
+          "time": 71.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1790,
+          "time": 71.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1795,
+          "time": 71.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1800,
+          "time": 72.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1805,
+          "time": 72.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1810,
+          "time": 72.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1815,
+          "time": 72.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1820,
+          "time": 72.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1",
+            "p4",
+            "p6"
+          ],
+          "others": {
+            "p1": 1.0,
+            "p4": 1.0,
+            "p6": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1825,
+          "time": 73.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1830,
+          "time": 73.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1835,
+          "time": 73.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1840,
+          "time": 73.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1845,
+          "time": 73.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1850,
+          "time": 74.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1855,
+          "time": 74.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1860,
+          "time": 74.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1865,
+          "time": 74.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1870,
+          "time": 74.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1875,
+          "time": 75.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1880,
+          "time": 75.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1885,
+          "time": 75.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1890,
+          "time": 75.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1895,
+          "time": 75.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1900,
+          "time": 76.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1905,
+          "time": 76.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1910,
+          "time": 76.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1915,
+          "time": 76.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1920,
+          "time": 76.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1925,
+          "time": 77.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1930,
+          "time": 77.2,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1935,
+          "time": 77.4,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1940,
+          "time": 77.6,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1945,
+          "time": 77.8,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        },
+        {
+          "shot": 16,
+          "frame": 1950,
+          "time": 78.0,
+          "full": true,
+          "miss": false,
+          "target": 1.0,
+          "spill": [
+            "p1"
+          ],
+          "others": {
+            "p1": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "after": {
+    "p1": {
+      "masked_shots": 8,
+      "target": 133,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 451,
+      "collateral": 0,
+      "partial_spill": 0,
+      "local_spill": 0,
+      "full_samples": 0,
+      "full_target": 0,
+      "full_seconds": 0.0,
+      "full_intervals": [],
+      "events": []
+    },
+    "p4": {
+      "masked_shots": 7,
+      "target": 145,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 439,
+      "collateral": 0,
+      "partial_spill": 2,
+      "local_spill": 0,
+      "full_samples": 0,
+      "full_target": 0,
+      "full_seconds": 0.0,
+      "full_intervals": [],
+      "events": [
+        {
+          "shot": 15,
+          "frame": 1685,
+          "time": 67.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p6": 0.101
+          }
+        },
+        {
+          "shot": 15,
+          "frame": 1735,
+          "time": 69.4,
+          "full": false,
+          "miss": false,
+          "target": 1.0,
+          "spill": [],
+          "others": {
+            "p6": 0.121
+          }
+        }
+      ]
+    },
+    "p6": {
+      "masked_shots": 10,
+      "target": 181,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 403,
+      "collateral": 0,
+      "partial_spill": 0,
+      "local_spill": 0,
+      "full_samples": 0,
+      "full_target": 0,
+      "full_seconds": 0.0,
+      "full_intervals": [],
+      "events": []
+    },
+    "p22": {
+      "masked_shots": 7,
+      "target": 125,
+      "miss": 0,
+      "under_half": 0,
+      "partial": 0,
+      "bystander": 459,
+      "collateral": 0,
+      "partial_spill": 0,
+      "local_spill": 0,
+      "full_samples": 0,
+      "full_target": 0,
+      "full_seconds": 0.0,
+      "full_intervals": [],
+      "events": []
+    }
+  }
+}

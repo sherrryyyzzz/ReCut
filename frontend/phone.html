@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101113">
+<title>上传打码图片 · 镜外 ReCut</title>
+<link rel="icon" href="data:,">
+<style nonce="__NONCE__">
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--mint:#87edca;--soft:#adb0ba;--line:#35373e}
+body{margin:0;background:#101113;color:#eff0f3;font:15px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif}
+main{max-width:470px;margin:auto;padding:max(20px,env(safe-area-inset-top)) 22px max(28px,env(safe-area-inset-bottom))}
+header,.brand,.timer,button{display:flex;align-items:center}
+header{justify-content:space-between;padding-bottom:18px;border-bottom:1px solid #2b2d31}
+.brand{gap:8px;font-size:18px;font-weight:650;letter-spacing:-.4px}
+.timer{gap:6px;color:var(--mint);font-size:13px;font-variant-numeric:tabular-nums}
+svg{flex-shrink:0;display:block}
+h1{font-size:26px;line-height:1.3;margin:clamp(22px,5vh,42px) 0 8px;font-weight:650}
+p{margin:0;color:var(--soft)}
+button{justify-content:center;gap:9px;border:0;font:inherit;font-weight:600;width:100%;border-radius:12px;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+button:active{opacity:.8}
+#choose{background:#191b20;color:var(--mint);border:1px dashed #527569;flex-direction:column;height:clamp(185px,35vh,310px);margin:24px 0 12px;position:relative;overflow:hidden;padding:0}
+#choose.ready{background:#171922;border:1px solid var(--line)}
+#hint{display:grid;justify-items:center;gap:15px}
+canvas{display:block;width:100%;height:100%;object-fit:contain}
+#change{background:#101113d9;position:absolute;bottom:12px;right:12px;border:1px solid #ffffff30;border-radius:20px;padding:6px 15px;color:#fff;font-size:13px}
+#detail{font-size:13px;text-align:center;color:var(--soft)}
+#error{margin-top:12px;color:#ffad9f;font-size:14px}
+#send{min-height:52px;margin-top:22px;background:var(--mint);color:#102b22;font-size:16px}
+#send:disabled{background:#25272d;color:#898d97;cursor:default}
+footer{display:flex;gap:9px;margin-top:20px;color:#9fa2ac;font-size:13px;line-height:1.65}
+footer svg{margin-top:3px}
+#result{text-align:center;padding-top:16vh}
+#result svg{margin:auto;color:var(--mint)}
+#result h1{margin:20px 0 10px}
+</style>
+</head>
+<body>
+<main data-seconds="__SECONDS__">
+  <header>
+    <div class="brand">
+      <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#88f0cd"/><path fill="#14201d" d="M10 8l11.5 6.5-11.5 7zm20 24-11.5-6.5 11.5-7zM8 27l22-13 2 3L10 30z"/></svg>
+      镜外 ReCut
+    </div>
+    <div class="timer">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>
+      <span id="clock"></span>
+    </div>
+  </header>
+  <section id="upload">
+    <h1>上传打码图片</h1>
+    <p>从相册选一张图，用来遮住视频里的人脸。</p>
+    <input type="file" id="photo" accept="image/*" hidden>
+    <button type="button" id="choose">
+      <span id="hint">
+        <svg width="80" height="72" viewBox="0 0 80 72" fill="none" stroke-linejoin="round" aria-hidden="true">
+          <rect x="10" y="17" width="49" height="39" rx="6" transform="rotate(-15 35 37)" fill="#22332e" stroke="#538776" stroke-width="1.8"/>
+          <rect x="21" y="16" width="51" height="41" rx="7" fill="#253b36" stroke="currentColor" stroke-width="2"/>
+          <circle cx="36" cy="29" r="4" fill="currentColor"/>
+          <path d="M22 48l12-10 9 7 12-14 16 17v2a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6z" fill="#487864" stroke="currentColor" stroke-width="2"/>
+          <circle cx="64" cy="54" r="12" fill="currentColor" stroke="#191b20" stroke-width="3"/>
+          <path d="M59 54h10m-5-5v10" stroke="#102b22" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        从相册选择
+      </span>
+      <canvas hidden aria-label="待发送图片预览"></canvas>
+      <span id="change" hidden>重新选择</span>
+    </button>
+    <p id="detail" role="status">先预览，确认后再发送</p>
+    <p id="error" role="alert" hidden></p>
+    <button type="button" id="send" disabled>发送到电脑</button>
+    <footer>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8 16a6 6 0 0 1 8 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>
+      图片会在手机上缩小后通过局域网 HTTP 发送。请使用可信 Wi-Fi，每个二维码仅接收一张图片。
+    </footer>
+  </section>
+  <section id="result" hidden role="status">
+    <svg id="check" width="66" height="66" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="31" fill="#20332f"/>
+      <path d="m18 33 10 10 18-21" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <h1 id="title"></h1><p id="message"></p>
+  </section>
+</main>
+<script nonce="__NONCE__">
+'use strict';
+const $ = selector => document.querySelector(selector);
+const choose = $('#choose'), input = $('#photo'), send = $('#send'), canvas = $('canvas');
+const deadline = Date.now() + Number($('main').dataset.seconds) * 1000;
+let picture = null, sending = false, finished = false;
+function error(text) {
+  $('#error').textContent = text;
+  $('#error').hidden = !text;
+}
+function clearPhoto() {
+  picture = null;
+  canvas.width = canvas.height = 0;
+  canvas.hidden = $('#change').hidden = send.disabled = true;
+  $('#hint').hidden = false;
+  choose.classList.remove('ready');
+}
+function finish(ok) {
+  finished = true;
+  clearInterval(timer);
+  clearPhoto();
+  $('#upload').hidden = $('.timer').hidden = true;
+  $('#result').hidden = false;
+  if (!ok) $('#check').setAttribute('hidden', '');
+  $('#title').textContent = ok ? '电脑已收到图片' : '二维码已过期';
+  $('#message').textContent = ok ? '请回到电脑上的镜外 ReCut，查看打码效果。' : '请回到电脑，重新生成二维码后再扫码。';
+}
+function tick() {
+  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  $('#clock').textContent = '剩余 ' + Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+  if (!left && !sending && !finished) finish(false);
+}
+const timer = setInterval(tick, 1000);
+tick();
+choose.onclick = () => input.click();
+input.onchange = async () => {
+  const file = input.files[0];
+  input.value = '';
+  if (!file || finished) return;
+  clearPhoto();
+  error('');
+  choose.disabled = true;
+  $('#detail').textContent = '正在准备预览…';
+  const source = URL.createObjectURL(file);
+  try {
+    if (file.type === 'image/svg+xml') throw Error();
+    // The browser applies the photo's EXIF orientation during decoding.
+    const image = new Image();
+    image.src = source;
+    await image.decode();
+    if (finished) return;
+    const w = image.naturalWidth, h = image.naturalHeight;
+    const scale = Math.min(1, 1024 / Math.max(w, h));
+    canvas.width = Math.max(1, Math.round(w * scale));
+    canvas.height = Math.max(1, Math.round(h * scale));
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#171922';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+    const jpeg = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', .91));
+    if (finished) return;
+    if (!jpeg || jpeg.size > 4 * 1024 * 1024) throw Error();
+    picture = jpeg;
+    canvas.hidden = $('#change').hidden = send.disabled = false;
+    $('#hint').hidden = true;
+    choose.classList.add('ready');
+    $('#detail').textContent = canvas.width + ' × ' + canvas.height + ' 像素 · ' + Math.ceil(jpeg.size / 1024) + ' KB';
+  } catch {
+    clearPhoto();
+    $('#detail').textContent = '请选择其他图片';
+    error('无法读取这张图，请换用 JPG 或 PNG 图片。');
+  } finally {
+    URL.revokeObjectURL(source);
+    choose.disabled = false;
+  }
+};
+send.onclick = async () => {
+  if (!picture || sending || finished) return;
+  sending = choose.disabled = send.disabled = true;
+  send.textContent = '发送中…';
+  error('');
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(location.pathname, {
+      method: 'POST', body: picture, credentials: 'omit', redirect: 'error', signal: controller.signal
+    });
+    if (response.status === 204) finish(true);
+    else if ([404, 410].includes(response.status)) finish(false);
+    else if ([400, 413, 415].includes(response.status)) error('电脑无法读取这张图，请重新选择。');
+    else error('电脑未能接收图片，请回到电脑检查后重试。');
+  } catch {
+    error('未收到确认。请检查两台设备是否在同一网络，并在电脑上确认接收结果。');
+  } finally {
+    clearTimeout(timeout);
+    sending = choose.disabled = send.disabled = false;
+    send.textContent = '发送到电脑';
+    if (!finished) tick();
+  }
+};
+</script>
+</body>
+</html>

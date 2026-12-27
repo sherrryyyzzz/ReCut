@@ -1,0 +1,19 @@
+{
+  "dataset": "Story 6, 84 s, non-commercial, separate diagnostic only",
+  "overlapping_reference": true,
+  "rule": "20ms RMS, loudest above -50dBFS and 9 dB above runner-up",
+  "mixed_vs_clear": {
+    "solo_s": 67.16,
+    "correct_s": 65.96,
+    "wrong_s": 1.2,
+    "unknown_s": 0.0,
+    "pct": 98.21
+  },
+  "dominant_channel_vs_reference": {
+    "solo_s": 69.06,
+    "correct_s": 64.49,
+    "wrong_s": 0.0,
+    "unknown_s": 4.57,
+    "pct": 93.38
+  }
+}

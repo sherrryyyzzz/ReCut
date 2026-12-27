@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "start_seconds": [
+    [
+      5,
+      11,
+      45,
+      80,
+      89
+    ],
+    [
+      7,
+      20,
+      56,
+      62,
+      90
+    ]
+  ],
+  "segment_length": 6,
+  "checked": 1800,
+  "worst_mae": 0.43132716049382713,
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 2880000,
+    "decoded_samples": 2880512,
+    "windows": 20,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9962,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  },
+  "sha256": "e5127550da5c1521c7eb9a5a4063e420b5c64086802ba91266d2048d7d419b7d"
+}

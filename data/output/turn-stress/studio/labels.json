@@ -1,0 +1,735 @@
+{
+  "source": "Story6_small.avi",
+  "sha256": "5edcd7dd6eb442ea4d1e3a4fccc1ae5a47c5687bcc0adc5d088a8647bced689b",
+  "audio": "Story6.flac",
+  "audio_sha256": "15523a1bbd4f1dc0d95ddfc01ffb6d6e4b2e207dc8ac4a90ceec75c4a4a7b6b2",
+  "origin": 0,
+  "duration": 84,
+  "fps": 25,
+  "frames": 2100,
+  "clock": "excerpt seconds, half-open",
+  "dataset": {
+    "title": "Audiovisual recordings of acted casual conversations between four speakers in German",
+    "authors": [
+      "Maartje M. E. Hendrikse",
+      "Giso Grimm",
+      "Gerard Llorach",
+      "Volker Hohmann"
+    ],
+    "doi": "10.5281/zenodo.1203198",
+    "license": "cc-by-nc-4.0",
+    "record": "https://zenodo.org/records/1203198",
+    "scene": "Story 6, acted German conversation, four participants filmed with two cameras and four separate microphones",
+    "script": "extra.zip / Script.docx / Story 6"
+  },
+  "labels": "Independent local estimates based on gated microphone channels, selected audio checks, supplied script turn order and visible mouth movements. Speech boundaries use 10 ms energy envelopes with short intra-word gaps bridged and isolated breaths excluded. The script is not verbatim. Visual events are selected examples at 25 fps, not an exhaustive annotation. No gaze labels.",
+  "camera": {
+    "A": "Closeup1",
+    "B": "Closeup2",
+    "C": "Closeup3",
+    "D": "Closeup4"
+  },
+  "seat_order": "ABCD, left to right in original video",
+  "audio_channel_1based": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 4
+  },
+  "blocked": "A",
+  "spoken": {
+    "A": [
+      [
+        3.14,
+        3.59
+      ],
+      [
+        4.0,
+        9.24
+      ],
+      [
+        9.85,
+        13.69
+      ],
+      [
+        14.11,
+        15.21
+      ],
+      [
+        15.46,
+        19.3
+      ],
+      [
+        19.63,
+        19.75
+      ],
+      [
+        20.01,
+        21.94
+      ],
+      [
+        25.96,
+        30.28
+      ],
+      [
+        30.51,
+        33.05
+      ],
+      [
+        33.48,
+        34.9
+      ],
+      [
+        35.35,
+        38.14
+      ],
+      [
+        78.85,
+        82.17
+      ]
+    ],
+    "B": [
+      [
+        54.23,
+        55.53
+      ],
+      [
+        64.96,
+        67.4
+      ],
+      [
+        72.66,
+        73.03
+      ],
+      [
+        73.32,
+        75.33
+      ],
+      [
+        75.5,
+        78.43
+      ],
+      [
+        82.37,
+        82.84
+      ]
+    ],
+    "C": [
+      [
+        0.53,
+        2.05
+      ],
+      [
+        22.63,
+        23.54
+      ],
+      [
+        24.0,
+        25.34
+      ],
+      [
+        38.76,
+        39.85
+      ],
+      [
+        46.65,
+        48.14
+      ],
+      [
+        48.47,
+        54.0
+      ],
+      [
+        56.11,
+        58.4
+      ],
+      [
+        58.83,
+        62.65
+      ],
+      [
+        63.26,
+        64.59
+      ]
+    ],
+    "D": [
+      [
+        40.29,
+        40.43
+      ],
+      [
+        40.78,
+        43.16
+      ],
+      [
+        43.98,
+        44.53
+      ],
+      [
+        45.02,
+        46.26
+      ],
+      [
+        67.34,
+        72.46
+      ]
+    ]
+  },
+  "exclusive": [
+    {
+      "agent": "C",
+      "start": 0.53,
+      "end": 2.05
+    },
+    {
+      "agent": "A",
+      "start": 3.14,
+      "end": 3.59
+    },
+    {
+      "agent": "A",
+      "start": 4.0,
+      "end": 9.24
+    },
+    {
+      "agent": "A",
+      "start": 9.85,
+      "end": 13.69
+    },
+    {
+      "agent": "A",
+      "start": 14.11,
+      "end": 15.21
+    },
+    {
+      "agent": "A",
+      "start": 15.46,
+      "end": 19.3
+    },
+    {
+      "agent": "A",
+      "start": 19.63,
+      "end": 19.75
+    },
+    {
+      "agent": "A",
+      "start": 20.01,
+      "end": 21.94
+    },
+    {
+      "agent": "C",
+      "start": 22.63,
+      "end": 23.54
+    },
+    {
+      "agent": "C",
+      "start": 24.0,
+      "end": 25.34
+    },
+    {
+      "agent": "A",
+      "start": 25.96,
+      "end": 30.28
+    },
+    {
+      "agent": "A",
+      "start": 30.51,
+      "end": 33.05
+    },
+    {
+      "agent": "A",
+      "start": 33.48,
+      "end": 34.9
+    },
+    {
+      "agent": "A",
+      "start": 35.35,
+      "end": 38.14
+    },
+    {
+      "agent": "C",
+      "start": 38.76,
+      "end": 39.85
+    },
+    {
+      "agent": "D",
+      "start": 40.29,
+      "end": 40.43
+    },
+    {
+      "agent": "D",
+      "start": 40.78,
+      "end": 43.16
+    },
+    {
+      "agent": "D",
+      "start": 43.98,
+      "end": 44.53
+    },
+    {
+      "agent": "D",
+      "start": 45.02,
+      "end": 46.26
+    },
+    {
+      "agent": "C",
+      "start": 46.65,
+      "end": 48.14
+    },
+    {
+      "agent": "C",
+      "start": 48.47,
+      "end": 54.0
+    },
+    {
+      "agent": "B",
+      "start": 54.23,
+      "end": 55.53
+    },
+    {
+      "agent": "C",
+      "start": 56.11,
+      "end": 58.4
+    },
+    {
+      "agent": "C",
+      "start": 58.83,
+      "end": 62.65
+    },
+    {
+      "agent": "C",
+      "start": 63.26,
+      "end": 64.59
+    },
+    {
+      "agent": "B",
+      "start": 64.96,
+      "end": 67.34
+    },
+    {
+      "agent": "D",
+      "start": 67.4,
+      "end": 72.46
+    },
+    {
+      "agent": "B",
+      "start": 72.66,
+      "end": 73.03
+    },
+    {
+      "agent": "B",
+      "start": 73.32,
+      "end": 75.33
+    },
+    {
+      "agent": "B",
+      "start": 75.5,
+      "end": 78.43
+    },
+    {
+      "agent": "A",
+      "start": 78.85,
+      "end": 82.17
+    },
+    {
+      "agent": "B",
+      "start": 82.37,
+      "end": 82.84
+    }
+  ],
+  "solo": {
+    "A": 30.91,
+    "B": 9.46,
+    "C": 19.32,
+    "D": 9.37
+  },
+  "total": {
+    "A": 30.91,
+    "B": 9.52,
+    "C": 19.32,
+    "D": 9.43
+  },
+  "quiet": 14.88,
+  "switches": 13,
+  "overlap": 0.06,
+  "overlap_spans": [
+    {
+      "agents": [
+        "B",
+        "D"
+      ],
+      "start": 67.34,
+      "end": 67.4
+    }
+  ],
+  "confirmed_overlap_only": false,
+  "overlap_note": "The only candidate is a roughly 60 ms overlap of a final consonant on channel 2 and a breathy onset on channel 4. Boundary and microphone gating uncertainty are comparable. No sustained simultaneous speech was confirmed.",
+  "gestures": [
+    {
+      "agent": "D",
+      "start": 0.72,
+      "end": 1.72,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Opens eyes and turns further left with chin and eyebrows raised"
+    },
+    {
+      "agent": "B",
+      "start": 1.8,
+      "end": 2.52,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Sweeps from right to left across the camera"
+    },
+    {
+      "agent": "D",
+      "start": 2.52,
+      "end": 4.12,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Lifts chin, tilts sideways and settles back"
+    },
+    {
+      "agent": "B",
+      "start": 8.6,
+      "end": 9.84,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Corners of mouth lift before pressing lips together"
+    },
+    {
+      "agent": "C",
+      "start": 9.36,
+      "end": 10.56,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Tilts head slightly toward screen right then levels it"
+    },
+    {
+      "agent": "D",
+      "start": 20.92,
+      "end": 22.44,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Lifts chin and squints with brow furrowed and lips pressed"
+    },
+    {
+      "agent": "B",
+      "start": 22.4,
+      "end": 22.96,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns from screen left to right"
+    },
+    {
+      "agent": "B",
+      "start": 25.36,
+      "end": 26.04,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Sweeps back toward screen left"
+    },
+    {
+      "agent": "B",
+      "start": 38.52,
+      "end": 39.12,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns across the camera to screen right"
+    },
+    {
+      "agent": "C",
+      "start": 40.44,
+      "end": 41.12,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns from screen left into a marked right-facing profile"
+    },
+    {
+      "agent": "C",
+      "start": 45.64,
+      "end": 46.56,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Mouth corners rise while facing right"
+    },
+    {
+      "agent": "B",
+      "start": 46.48,
+      "end": 48.4,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Breaks into a grin as the speaker changes"
+    },
+    {
+      "agent": "D",
+      "start": 47.6,
+      "end": 49.2,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Tightened lips open into a smile then close"
+    },
+    {
+      "agent": "C",
+      "start": 54.12,
+      "end": 54.88,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns from screen right through centre to screen left"
+    },
+    {
+      "agent": "D",
+      "start": 54.36,
+      "end": 55.84,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Broadens smile with head angled to screen left"
+    },
+    {
+      "agent": "B",
+      "start": 55.64,
+      "end": 57.68,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Holds a broad smile, briefly closing eyes"
+    },
+    {
+      "agent": "C",
+      "start": 65.36,
+      "end": 66.32,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Smiles more broadly then dips head while grinning"
+    },
+    {
+      "agent": "C",
+      "start": 66.32,
+      "end": 66.92,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Rotates from centre toward screen right"
+    },
+    {
+      "agent": "D",
+      "start": 66.44,
+      "end": 67.28,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Tilts backward smiling then lowers face sharply"
+    },
+    {
+      "agent": "B",
+      "start": 67.48,
+      "end": 69.76,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Grins and briefly closes eyes while leaning sideways"
+    },
+    {
+      "agent": "C",
+      "start": 67.72,
+      "end": 68.84,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Drops head toward centre then turns back to screen right"
+    },
+    {
+      "agent": "C",
+      "start": 72.28,
+      "end": 73.08,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns from a right-facing profile to screen left"
+    },
+    {
+      "agent": "D",
+      "start": 72.76,
+      "end": 73.84,
+      "form": "smile",
+      "kind": "smile",
+      "note": "Raises eyebrows and smiles with lips pressed"
+    },
+    {
+      "agent": "B",
+      "start": 78.44,
+      "end": 79.2,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns sharply to screen left with a smile"
+    },
+    {
+      "agent": "B",
+      "start": 83.28,
+      "end": 83.92,
+      "form": "turn",
+      "kind": "turn",
+      "note": "Turns from screen left toward screen right near the end"
+    }
+  ],
+  "profile": [
+    {
+      "agent": "A",
+      "start": 5.16,
+      "end": 6.52,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "A",
+      "start": 7.96,
+      "end": 9.24,
+      "note": "Turns further to screen right"
+    },
+    {
+      "agent": "A",
+      "start": 12.0,
+      "end": 12.68,
+      "note": "Strong rightward angle"
+    },
+    {
+      "agent": "A",
+      "start": 16.08,
+      "end": 18.28,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "A",
+      "start": 20.76,
+      "end": 21.92,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "A",
+      "start": 28.76,
+      "end": 29.88,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "A",
+      "start": 34.44,
+      "end": 34.88,
+      "note": "Strong rightward angle"
+    },
+    {
+      "agent": "A",
+      "start": 35.36,
+      "end": 35.88,
+      "note": "Near profile facing screen right"
+    },
+    {
+      "agent": "A",
+      "start": 36.36,
+      "end": 38.12,
+      "note": "Strong rightward angle and tilt"
+    },
+    {
+      "agent": "D",
+      "start": 44.0,
+      "end": 44.52,
+      "note": "Turns further left"
+    },
+    {
+      "agent": "D",
+      "start": 45.04,
+      "end": 46.24,
+      "note": "Near profile facing screen left"
+    },
+    {
+      "agent": "C",
+      "start": 47.36,
+      "end": 48.12,
+      "note": "Near profile facing screen right"
+    },
+    {
+      "agent": "C",
+      "start": 49.92,
+      "end": 51.12,
+      "note": "Strong rightward angle"
+    },
+    {
+      "agent": "C",
+      "start": 52.8,
+      "end": 53.96,
+      "note": "Strong rightward angle"
+    },
+    {
+      "agent": "B",
+      "start": 54.36,
+      "end": 55.44,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "C",
+      "start": 57.16,
+      "end": 58.36,
+      "note": "Angled toward screen left"
+    },
+    {
+      "agent": "C",
+      "start": 59.88,
+      "end": 61.52,
+      "note": "Angled toward screen left"
+    },
+    {
+      "agent": "C",
+      "start": 62.32,
+      "end": 62.64,
+      "note": "Angled toward screen left"
+    },
+    {
+      "agent": "D",
+      "start": 67.4,
+      "end": 68.24,
+      "note": "Head pitched down while speaking"
+    },
+    {
+      "agent": "D",
+      "start": 68.68,
+      "end": 69.48,
+      "note": "Angled toward screen left with sideways tilt"
+    },
+    {
+      "agent": "A",
+      "start": 80.16,
+      "end": 80.76,
+      "note": "Angled toward screen right"
+    },
+    {
+      "agent": "A",
+      "start": 81.64,
+      "end": 82.12,
+      "note": "Strong rightward tilt"
+    },
+    {
+      "agent": "B",
+      "start": 82.4,
+      "end": 82.8,
+      "note": "Near profile facing screen left"
+    }
+  ],
+  "profile_note": "Selected pronounced head angles during speech, including three-quarter views and one downward pitch. Directions refer to the image, not estimated gaze.",
+  "occluded": [],
+  "offscreen": [],
+  "visibility_note": "No clear mouth-covering gesture or disappearance found in the sampled frames.",
+  "laughs": [],
+  "nonverbal_candidates": [
+    {
+      "agent": "D",
+      "start": 64.69,
+      "end": 64.83,
+      "note": "Brief unvoiced chuckle or breath"
+    },
+    {
+      "agent": "D",
+      "start": 75.35,
+      "end": 75.45,
+      "note": "Brief nasal exhale in a gap in channel 2"
+    }
+  ],
+  "head_known": [],
+  "focus": [],
+  "focus_known": [],
+  "ui_focus": [],
+  "unknown": [],
+  "unscored_gaps": [],
+  "frozen_before_product_review": "2026-12-26T18:38:54+08:00"
+}

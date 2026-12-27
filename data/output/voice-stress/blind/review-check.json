@@ -1,0 +1,64 @@
+{
+  "video": {
+    "ok": true,
+    "decoded_frames": 1080,
+    "expected_frames": 1080,
+    "reported_frames": 1080,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 36.0
+  },
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 1728000,
+    "decoded_samples": 1728512,
+    "windows": 12,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9973,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  },
+  "sha256": "2743ee12cd1d66678841b7f99c198a8a11ff8ccf9b8ee3f0f6e1273a44a5ab36",
+  "checked_pairs": 72,
+  "left_max_mae": 0.8067129629629629,
+  "right_max_mae": 0.7031635802469136,
+  "source_intervals": [
+    [
+      5,
+      14,
+      "C",
+      "01    短接话漏拍",
+      "9.28 秒 C 席接话，系统判为 B，画面仍在 D 席。"
+    ],
+    [
+      54,
+      63,
+      "B",
+      "02    完整反应",
+      "58.48 秒 B 席点头，两版都保留了完整动作。"
+    ],
+    [
+      63,
+      72,
+      "B",
+      "03    反应漏拍",
+      "66.28 秒 B 席再次点头。成片留在 D 席。"
+    ],
+    [
+      87,
+      96,
+      "D",
+      "04    入镜偏晚",
+      "91.84 秒 D 席开始点头，镜头晚到 0.16 秒。"
+    ]
+  ]
+}

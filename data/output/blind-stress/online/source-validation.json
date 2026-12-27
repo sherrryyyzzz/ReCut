@@ -1,0 +1,42 @@
+{
+  "panel96-cfr.mp4": {
+    "width": 1280.0,
+    "height": 720.0,
+    "fps": 25.0,
+    "frames": 2400.0,
+    "sha256": "7883663a14f658f34233228496fd1cd4fa1a0a8488d1f73cd5ca468c217e1603",
+    "audio_sha256": "9502ee03ce9e9d54057e2707b8a9b8d56f629ddc1da81a1b12acb6ffd09014f2"
+  },
+  "raw/A.mp4": {
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 25.0,
+    "frames": 2400.0,
+    "sha256": "8ef6d32b4c0eeda7af1cb110ded3609a04c677506819295fc80e06ad11627a4a",
+    "audio_sha256": "9502ee03ce9e9d54057e2707b8a9b8d56f629ddc1da81a1b12acb6ffd09014f2"
+  },
+  "raw/B.mp4": {
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 25.0,
+    "frames": 2400.0,
+    "sha256": "43eece346cc42f58c0140d2fec65e01297433773ab1523fb4038312f5eac3f57",
+    "audio_sha256": "9502ee03ce9e9d54057e2707b8a9b8d56f629ddc1da81a1b12acb6ffd09014f2"
+  },
+  "raw/C.mp4": {
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 25.0,
+    "frames": 2400.0,
+    "sha256": "415db387bd5cc71d31f76778272dbc71dfd8314f00ce02247c6630647208b58b",
+    "audio_sha256": "9502ee03ce9e9d54057e2707b8a9b8d56f629ddc1da81a1b12acb6ffd09014f2"
+  },
+  "raw/D.mp4": {
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 25.0,
+    "frames": 2400.0,
+    "sha256": "f48ca8811a7db2ce454d03b2e83132ac0a10f58290276092572d629723327ffa",
+    "audio_sha256": "9502ee03ce9e9d54057e2707b8a9b8d56f629ddc1da81a1b12acb6ffd09014f2"
+  }
+}

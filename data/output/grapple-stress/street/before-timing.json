@@ -1,0 +1,35 @@
+{
+  "scene": "street",
+  "version": "before",
+  "job": "run1",
+  "sha256": "615ee15f4a4a162931f25073b7a3b05ba7c8f04056e5f435798c5802e74c5dd1",
+  "scan": 51.821121599990875,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 165,
+    "BodyModels.detect": 200,
+    "BodyModels.embed": 986,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1,
+    "scene_heads.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 2.463151799980551,
+    "FaceIndex.add": 12.3247611001716,
+    "BodyModels.detect": 6.4611425993498415,
+    "BodyModels.embed": 3.5197106008417904,
+    "BodyIndex.observe": 14.22974969947245,
+    "engine._scan": 29.056721700006165,
+    "motion_heads.prepare": 0.0006478999857790768,
+    "return_tracks.prepare": 1.5700003132224083e-05,
+    "scene_heads.prepare": 14.124675399973057
+  },
+  "people": 186,
+  "shots": 3,
+  "target": "p4",
+  "plan": 0.12409870000556111,
+  "export": 8.168274299998302,
+  "total": 60.11349459999474
+}

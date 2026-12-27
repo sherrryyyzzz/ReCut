@@ -1,0 +1,312 @@
+{
+  "duration": 96.0,
+  "actions": {
+    "keep": 13,
+    "replace": 7
+  },
+  "rows": [
+    {
+      "id": "v1_s1",
+      "use": "v1_s1",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 0.0,
+      "end": 4.0,
+      "video": "v1",
+      "source_start": 0.0,
+      "source_end": 4.0
+    },
+    {
+      "id": "v1_s2",
+      "use": "v1_s2",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 4.0,
+      "end": 10.2,
+      "video": "v1",
+      "source_start": 4.0,
+      "source_end": 10.2
+    },
+    {
+      "id": "v1_s3",
+      "use": "v1_s3",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 10.2,
+      "end": 14.8,
+      "video": "v1",
+      "source_start": 10.2,
+      "source_end": 14.8
+    },
+    {
+      "id": "v1_s4",
+      "use": "v1_s4",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 14.8,
+      "end": 19.2,
+      "video": "v1",
+      "source_start": 14.8,
+      "source_end": 19.2
+    },
+    {
+      "id": "v1_s5",
+      "use": "v4_s6",
+      "action": "replace",
+      "reason": "相同机位再次出现，人物身份待辨，避开该画面。比较 2 路同期画面及相邻切点，选用匹配分 97 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作，同期可见安静的反应镜头。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s6",
+          "score": 97
+        },
+        {
+          "id": "v5_s6",
+          "score": 95
+        }
+      ],
+      "start": 19.2,
+      "end": 24.0,
+      "video": "v4",
+      "source_start": 19.8,
+      "source_end": 24.6
+    },
+    {
+      "id": "v1_s6",
+      "use": "v4_s7",
+      "action": "replace",
+      "reason": "远景身份不确定，避开该画面。跨机位同步 · 同事件全局匹配 95 分，时长差 0.00 秒",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s7",
+          "score": 95
+        }
+      ],
+      "start": 24.0,
+      "end": 29.6,
+      "video": "v4",
+      "source_start": 24.6,
+      "source_end": 30.2
+    },
+    {
+      "id": "v1_s7",
+      "use": "v1_s7",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 29.6,
+      "end": 34.8,
+      "video": "v1",
+      "source_start": 29.6,
+      "source_end": 34.8
+    },
+    {
+      "id": "v1_s8",
+      "use": "v1_s8",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 34.8,
+      "end": 38.4,
+      "video": "v1",
+      "source_start": 34.8,
+      "source_end": 38.4
+    },
+    {
+      "id": "v1_s9",
+      "use": "v1_s9",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 38.4,
+      "end": 43.2,
+      "video": "v1",
+      "source_start": 38.4,
+      "source_end": 43.2
+    },
+    {
+      "id": "v1_s10",
+      "use": "v1_s10",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 43.2,
+      "end": 48.4,
+      "video": "v1",
+      "source_start": 43.2,
+      "source_end": 48.4
+    },
+    {
+      "id": "v1_s11",
+      "use": "v4_s12",
+      "action": "replace",
+      "reason": "跨机位同步 · 同事件全局匹配 96 分，时长差 0.00 秒",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s12",
+          "score": 96
+        }
+      ],
+      "start": 48.4,
+      "end": 53.6,
+      "video": "v4",
+      "source_start": 49.0,
+      "source_end": 54.2
+    },
+    {
+      "id": "v1_s12",
+      "use": "v1_s12",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 53.6,
+      "end": 58.2,
+      "video": "v1",
+      "source_start": 53.6,
+      "source_end": 58.2
+    },
+    {
+      "id": "v1_s13",
+      "use": "v1_s13",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 58.2,
+      "end": 62.6,
+      "video": "v1",
+      "source_start": 58.2,
+      "source_end": 62.6
+    },
+    {
+      "id": "v1_s14",
+      "use": "v4_s15",
+      "action": "replace",
+      "reason": "跨机位同步 · 同事件全局匹配 97 分，时长差 0.00 秒",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s15",
+          "score": 97
+        }
+      ],
+      "start": 62.6,
+      "end": 67.4,
+      "video": "v4",
+      "source_start": 63.2,
+      "source_end": 68.0
+    },
+    {
+      "id": "v1_s15",
+      "use": "v4_s16",
+      "action": "replace",
+      "reason": "远景身份不确定，避开该画面。跨机位同步 · 同事件全局匹配 98 分，时长差 0.00 秒",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s16",
+          "score": 98
+        }
+      ],
+      "start": 67.4,
+      "end": 73.0,
+      "video": "v4",
+      "source_start": 68.0,
+      "source_end": 73.6
+    },
+    {
+      "id": "v1_s16",
+      "use": "v4_s17",
+      "action": "replace",
+      "reason": "跨机位同步 · 同事件全局匹配 93 分，时长差 0.00 秒",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s17",
+          "score": 93
+        }
+      ],
+      "start": 73.0,
+      "end": 78.2,
+      "video": "v4",
+      "source_start": 73.6,
+      "source_end": 78.8
+    },
+    {
+      "id": "v1_s17",
+      "use": "v1_s17",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 78.2,
+      "end": 82.2,
+      "video": "v1",
+      "source_start": 78.2,
+      "source_end": 82.2
+    },
+    {
+      "id": "v1_s18",
+      "use": "v1_s18",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 82.2,
+      "end": 86.8,
+      "video": "v1",
+      "source_start": 82.2,
+      "source_end": 86.8
+    },
+    {
+      "id": "v1_s19",
+      "use": "v1_s19",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 86.8,
+      "end": 90.8,
+      "video": "v1",
+      "source_start": 86.8,
+      "source_end": 90.8
+    },
+    {
+      "id": "v1_s20",
+      "use": "v5_s21",
+      "action": "replace",
+      "reason": "比较 2 路同期画面及相邻切点，选用匹配分 95 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s21",
+          "score": 95
+        },
+        {
+          "id": "v5_s21",
+          "score": 95
+        }
+      ],
+      "start": 90.8,
+      "end": 96.0,
+      "video": "v5",
+      "source_start": 92.8,
+      "source_end": 98.0
+    }
+  ]
+}

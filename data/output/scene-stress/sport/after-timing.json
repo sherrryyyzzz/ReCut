@@ -1,0 +1,35 @@
+{
+  "scene": "sport",
+  "version": "after",
+  "job": "final",
+  "sha256": "78c5d2a3999f5b046b16f1553b08a8eefa7637355ec082ed7073791fd896f743",
+  "scan": 20.69287740002619,
+  "calls": {
+    "engine._proxy": 1,
+    "FaceIndex.add": 153,
+    "BodyModels.detect": 165,
+    "BodyModels.embed": 136,
+    "BodyIndex.observe": 600,
+    "engine._scan": 1,
+    "motion_heads.prepare": 1,
+    "return_tracks.prepare": 1,
+    "scene_heads.prepare": 1
+  },
+  "profile": {
+    "engine._proxy": 1.6163474000059068,
+    "FaceIndex.add": 9.763958600000478,
+    "BodyModels.detect": 3.488739799882751,
+    "BodyModels.embed": 0.45473969978047535,
+    "BodyIndex.observe": 5.152224200370256,
+    "engine._scan": 16.424905200023204,
+    "motion_heads.prepare": 2.099998528137803e-05,
+    "return_tracks.prepare": 7.800001185387373e-06,
+    "scene_heads.prepare": 0.0005515000084415078
+  },
+  "people": 34,
+  "shots": 4,
+  "target": "p2",
+  "plan": 0.08146509999642149,
+  "export": 5.68658499995945,
+  "total": 26.460927499982063
+}

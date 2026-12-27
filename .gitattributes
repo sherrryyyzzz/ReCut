@@ -1,0 +1,9 @@
+# Keep exact bytes on every platform. Experiment manifests hash the source.
+* -text
+*.onnx binary
+*.bin binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

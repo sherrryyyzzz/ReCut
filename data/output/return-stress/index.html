@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>同服装 · 离场与重返打码测试｜镜外 ReCut</title>
+<style>
+:root {
+  --bg:#101215; --panel:#1b1e23; --line:#343941; --text:#f1f3f5;
+  --sub:#aeb5bf; --accent:#8eebca; --mono:Consolas,"SFMono-Regular",monospace;
+  color-scheme:dark; font:15px/1.5 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--text); background:var(--bg)}
+main {width:min(1600px, max(960px, calc(355.56vh - 1130px)), 95%); margin:0 auto; padding:20px 0}
+button,a {font:inherit; color:inherit; background:none; border:0; cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:0;
+  text-decoration:none; border-radius:8px; transition:background .15s,color .15s;}
+button:hover,a:hover {background:#30363d}
+:focus-visible {outline:2px solid var(--accent); outline-offset:3px}
+svg {width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8;
+  stroke-linecap:round; stroke-linejoin:round; flex:none}
+.defs {position:absolute; width:0; height:0}
+header,.brand,.target,.links,.tools,.time,.controls,.chapters,footer {display:flex; align-items:center}
+header {justify-content:space-between; gap:10px; margin-bottom:15px}
+.brand {gap:11px}
+.brand strong {font-size:18px; letter-spacing:.015em}
+.brand svg {width:30px; height:30px; color:var(--accent)}
+.brand h1 {font-size:15px; font-weight:500; color:var(--sub); border-left:1px solid var(--line); margin:0 0 0 6px; padding-left:17px}
+.links {gap:8px}
+.links a {border:1px solid #3a4149; padding:7px 12px; color:#e1e7eb; font-size:13px}
+.links a:first-child {color:#bdf9e6; background:#1c332e; border-color:#396a57}
+.links a:first-child:hover {background:#29493e}
+.links svg {width:16px; height:16px}
+.target {gap:10px; margin:0 0 14px; font-size:14px}
+.target strong {display:inline-flex; align-items:center; color:var(--accent); gap:6px; font-weight:600; white-space:nowrap}
+.target strong svg {width:17px; height:17px}
+.target p {margin:0; color:var(--sub)}
+.target b {color:var(--text); font-weight:500}
+.spec {margin-left:auto; color:var(--sub); font-size:13px; white-space:nowrap}
+.player {background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+  box-shadow:0 12px 32px #0002}
+.stage {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px;
+  position:relative; background:#303741; cursor:pointer; user-select:none}
+figure {position:relative; margin:0; background:#080a0c; aspect-ratio:16/9}
+video {display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:contain}
+figcaption {display:flex; align-items:center; gap:8px; position:absolute; top:13px; left:13px;
+  background:#0c1014e8; color:white; border-radius:6px; padding:4px 10px;
+  font-size:14px; font-weight:600; pointer-events:none}
+figcaption::before {content:""; display:block; width:7px; height:7px; border-radius:50%; background:#b7bec8}
+figure+figure figcaption {color:var(--accent)}
+figure+figure figcaption::before {background:currentColor}
+#notice {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  color:var(--text); border-radius:9px; background:#11171cee; padding:9px 17px; text-align:center;
+  max-width:90%; width:max-content; pointer-events:none}
+#notice:empty {display:none}
+.controls {padding:11px 16px; gap:13px}
+.controls button {width:36px; height:36px; flex:none}
+#play {background:var(--accent); color:#11231e; border-radius:50%; width:39px; height:39px}
+#play:hover {background:#b8ffe4}
+#play svg {fill:currentColor; width:19px; height:19px}
+.tools {gap:4px}
+#speed {background:#252930; border:1px solid #3a4149; font:14px var(--mono);
+  border-radius:6px; padding:5px; margin-left:6px; cursor:pointer}
+#frame {font-size:13px; white-space:nowrap; color:var(--sub)}
+#frame b {font:14px var(--mono); color:#dce5e4; display:inline-block; min-width:4ch; text-align:right}
+.time {gap:8px; font:14px var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap}
+.time span {color:var(--sub)}
+.track {flex:1; min-width:80px; position:relative}
+input[type=range] {display:block; margin:0; width:100%; height:32px; cursor:pointer; appearance:none;
+  background:transparent; --pct:0%; --bar:linear-gradient(to right,var(--accent) 0 var(--pct),#4a515b var(--pct) 100%)}
+input[type=range]::-webkit-slider-runnable-track {height:5px; background:var(--bar); border-radius:8px}
+input[type=range]::-moz-range-track {height:5px; background:var(--bar); border-radius:8px}
+input[type=range]::-webkit-slider-thumb {appearance:none; height:14px; width:14px; margin-top:-4.5px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 2px #10231e66}
+input[type=range]::-moz-range-thumb {height:14px; width:14px; border:0; border-radius:50%; background:var(--accent)}
+#ticks {position:absolute; inset:0 7px; pointer-events:none}
+#ticks i {position:absolute; bottom:1px; height:5px; width:2px; background:#a0b7b1}
+.chapters {margin:18px 0; column-gap:16px}
+.chapterHead {flex:none}
+h2 {font-size:14px; font-weight:500; margin:0; color:var(--sub)}
+#markers {flex:1; display:grid; grid-template-columns:repeat(6,1fr); gap:8px}
+.chapters button {background:#1b1f24; border:1px solid var(--line); padding:8px 10px;
+  flex-direction:column; font-size:14px; gap:2px}
+.chapters button:hover {background:#28302f; border-color:#416258}
+.chapters button span {font:14px var(--mono); color:var(--accent)}
+.chapters button[aria-current=true] {border-color:#519479; background:#1c332e; color:#bcfae6}
+.review {border:1px solid var(--line); border-radius:12px; background:#171b20; overflow:hidden}
+.reviewBar {display:grid; grid-template-columns:1fr 1.15fr auto; gap:12px; align-items:center; padding:10px 14px}
+.review p {margin:0; color:var(--sub); font-size:13px}
+.review strong {display:block; color:var(--text); font-size:14px; font-weight:500; font-variant-numeric:tabular-nums}
+.review p.active {color:var(--text)}
+.review p.active strong {color:var(--accent)}
+#away.active strong {color:#f4d59b}
+#inspect {padding:9px 12px; font-size:13px; color:#bcfae6; border:1px solid #396a57; background:#1c332e}
+#inspect:hover {background:#29493e}
+#inspect svg {width:17px; height:17px}
+#zoom {border-top:1px solid var(--line); background:#101317; padding:10px 12px 8px}
+.insets {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; width:min(100%,960px); margin:auto}
+.insets figure {aspect-ratio:280/138; overflow:hidden; border-radius:6px}
+canvas {display:block; width:100%; height:100%}
+.insets figcaption {top:6px; left:6px; padding:3px 7px; font-size:12px}
+#zoomNote {margin-top:7px; text-align:center; font-size:12px}
+.notes {font-size:13px; color:#d9c4a0; margin:14px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:8px}
+.notes span:last-child {color:var(--sub); font-size:12px}
+footer {border-top:1px solid #292d34; padding-top:12px; gap:8px; color:var(--sub); font-size:12px; flex-wrap:wrap}
+footer a {display:inline; text-decoration:underline; text-decoration-color:#768981; text-underline-offset:3px}
+@media(max-width:1100px) {
+  .chapters {margin:13px 0}
+  #markers {grid-template-columns:repeat(4,1fr)}
+  .chapters button {flex-direction:row; gap:9px; padding:7px}
+  .notes span:last-child {display:none}
+}
+@media(max-width:900px) {
+  .spec {display:none}
+  .reviewBar {gap:9px; padding:10px}
+  .review p {font-size:12px}
+  .review strong {font-size:13px}
+  #inspect {padding:8px; font-size:12px}
+  .controls {padding:9px; gap:6px}
+  .chapters {gap:10px}
+  .chapters button {font-size:13px; gap:5px}
+  .chapters button span {font-size:12px}
+  .target {font-size:13px}
+}
+@media(max-width:760px) {
+  .links a {padding:7px; gap:3px; font-size:12px}
+  .brand {gap:6px}
+  .brand strong {font-size:14px}
+  .brand svg {width:22px; height:22px}
+  .brand h1 {font-size:13px; margin:0; padding-left:7px}
+  .brand h1 span,.links span {display:none}
+  .target {gap:7px; font-size:12px; margin-bottom:10px}
+  .target strong svg {display:none}
+  #markers {gap:6px}
+  .chapters button {flex-direction:column; gap:3px; padding:6px 3px}
+  figcaption {top:7px; left:7px; font-size:12px; padding:3px 7px}
+  .controls {flex-wrap:wrap; padding:3px 10px 8px}
+  .track {order:-1; flex:1 0 100%}
+  .time {margin-right:auto; font-size:12px; gap:4px}
+  .tools {gap:0}
+  .chapters {margin:10px 0; gap:6px}
+  .notes {margin:10px 0; font-size:12px}
+}
+@media(max-width:600px) {
+  main {padding:11px 0; max-width:490px}
+  header {margin-bottom:11px; gap:6px}
+  .brand h1 {font-size:12px; border:none; padding-left:0}
+  .brand strong,.links svg,.chapterHead {display:none}
+  .target {align-items:baseline}
+  .reviewBar {grid-template-columns:1fr; gap:7px}
+  .review strong {display:inline; margin-right:7px; white-space:nowrap}
+  #inspect {width:100%}
+  #zoom {padding:6px}
+  .insets {gap:5px}
+  .insets figcaption {font-size:10px; top:2px; left:2px; padding:1px 4px; gap:4px}
+  .insets figcaption::before {width:4px; height:4px}
+  .stage {grid-template-columns:1fr}
+  .controls {gap:5px}
+  #play {width:34px; height:34px}
+  #frame {font-size:11px}
+  #frame b {font-size:12px}
+  #speed {padding:4px; margin:0; font-size:12px}
+  .controls button {width:31px}
+  .chapters button {font-size:12px}
+}
+@media(max-width:405px) {
+  .time span {display:none}
+  .chapters button span {font-size:11px}
+  .controls {gap:3px}
+  .links {gap:3px}
+}
+@media(orientation:landscape) and (max-height:540px) {
+  main {width:min(95%, max(525px, calc(355.56vh - 370px))); max-width:none; padding:6px 0}
+  header {margin-bottom:5px}
+  .brand h1,.target strong svg,.time span {display:none}
+  .target {margin-bottom:5px}
+  .links a {padding:3px 8px}
+  .stage {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls {flex-wrap:nowrap; padding:5px 9px}
+  .track {order:0; flex:1}
+}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="go" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><path d="M6 5h3v14H6zM15 5h3v14h-3z"/></symbol>
+  <symbol id="step" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM19 5v14"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true" stroke-width="3"><path d="M12 4H4v9m0 6v9h8m8 0h8v-9m0-6V4h-8M11 23 21 9"/></svg>
+      <strong>镜外 ReCut</strong><h1><span>同服装 · </span>离场与重返对比</h1>
+    </div>
+    <div class="links">
+      <a target="_blank" rel="noopener" href="highlights.mp4"><svg aria-hidden="true"><use href="#go"/></svg>片段对比</a>
+      <a target="_blank" rel="noopener" href="after.mp4">优化版<span>MP4</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14M9 5H4v15h15v-5"/></svg></a>
+    </div>
+  </header>
+  <div class="target">
+    <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m0 8v5h5m8 0h5v-5m0-8V3h-5"/><circle cx="12" cy="12" r="4"/></svg>打码目标</strong>
+    <p><b>开场走在最前方、留短须的参赛者</b>。他从画面右侧走出。回看时留意马赛克是否跟错人。</p>
+    <span class="spec">1280 × 720　·　30 帧/秒　·　静音</span>
+  </div>
+  <section class="player" aria-label="双画面同步播放">
+    <div class="stage">
+      <figure><video src="before.mp4" aria-label="优化前" playsinline muted preload="auto"></video><figcaption>优化前</figcaption></figure>
+      <figure><video src="after.mp4" aria-label="优化后" playsinline muted preload="auto"></video><figcaption>优化后</figcaption></figure>
+      <div id="notice" role="status" aria-live="polite">正在同步画面…</div>
+    </div>
+    <div class="controls">
+      <button id="play" type="button" aria-label="播放"><svg aria-hidden="true"><use href="#go"/></svg></button>
+      <div class="time"><output id="time" aria-live="off">01:44.200</output><span>/</span><span>01:56.000</span></div>
+      <div class="track">
+        <input id="seek" type="range" min="0" max="3479" step="1" value="3126" aria-label="同步播放进度">
+        <div id="ticks" aria-hidden="true"></div>
+      </div>
+      <span id="frame">第 <b>3127</b> 帧</span>
+      <div class="tools">
+        <button id="back" aria-label="上一帧" title="上一帧（逗号键）"><svg style="transform:rotate(180deg)" aria-hidden="true"><use href="#step"/></svg></button>
+        <button id="next" aria-label="下一帧" title="下一帧（句号键）"><svg aria-hidden="true"><use href="#step"/></svg></button>
+        <select id="speed" aria-label="播放速度" title="播放速度">
+          <option value="0.25">0.25×</option>
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+        </select>
+      </div>
+    </div>
+  </section>
+  <section class="chapters" aria-label="关键时刻">
+    <div class="chapterHead"><h2>重点回看</h2></div>
+    <div id="markers"></div>
+  </section>
+  <section class="review" aria-label="离场与远景复核">
+    <div class="reviewBar">
+      <p id="away"><strong>43.43–83.83 秒</strong>目标不在画面中，同场另两人穿着相同。</p>
+      <p id="distant"><strong>83.83–95.03 秒</strong>目标从后排重现，脸很小，位置估计需人工复核。</p>
+      <button id="inspect" type="button" aria-expanded="false" aria-controls="zoom">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+        <span>查看远景放大</span>
+      </button>
+    </div>
+    <div id="zoom" hidden>
+      <div class="insets">
+        <figure><canvas id="previous" width="560" height="276" aria-label="优化前远景放大"></canvas><figcaption>优化前</figcaption></figure>
+        <figure><canvas id="revised" width="560" height="276" aria-label="优化后远景放大"></canvas><figcaption>优化后</figcaption></figure>
+      </div>
+      <p id="zoomNote">同步放大后排同一区域，仅辅助回看，视频文件保持不变。</p>
+    </div>
+  </section>
+  <p class="notes">
+    <span>优化后仍可能漏码、跟错人或误遮他人。其他人未做匿名处理。</span>
+    <span>空格 播放或暂停　·　← → 前后 5 秒　·　逗号 / 句号 逐帧</span>
+  </p>
+  <footer>
+    <span>原片来自 IAF - International Aikido Federation，见
+    <a href="https://commons.wikimedia.org/wiki/File:Indonesia_and_Malaysia_Aikido_Demonstration_(Block_3.3)_at_WCG_2013.webm" target="_blank" rel="noopener noreferrer">Indonesia and Malaysia Aikido Demonstration (Block 3.3) at WCG 2013</a>。</span>
+    <span>已节选、静音、缩放、打码并制作对比视频。原片许可为
+    <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>。</span>
+  </footer>
+</main>
+<script>
+'use strict';
+const FPS = 30, LAST = 3479;
+const chapters = [
+  [0.8,'入场'], [9.5,'叠化重现'], [22.4,'后排遮挡'], [31.6,'跪坐近景'],
+  [43.43,'换组离场'], [83.83,'远景重返'], [89.4,'前景遮挡'], [91.6,'误跟对照'],
+  [95.2,'近景交手'], [104.2,'交叉分开'], [112.5,'残留误遮'], [115.8,'整屏保护']
+];
+const $ = selector => document.querySelector(selector);
+const before = $('video'), after = $('figure+figure video'), pair = [before,after];
+const play = $('#play'), speed = $('#speed'), seek = $('#seek'), notice = $('#notice');
+const markers = $('#markers');
+let frame = 3126, playing = false, waiting = false, dragging = false, failed = false;
+let generation = 0, loop = 0, activeChapter = -1;
+const clamp = n => Math.max(0,Math.min(LAST,Math.round(n)));
+const at = video => clamp(Math.floor(video.currentTime*FPS+.00001));
+const pad = n => String(n).padStart(2,'0');
+function stamp(t) {
+  const ms = Math.round(t*1000);
+  return pad(Math.floor(ms/60000))+':'+pad(Math.floor(ms/1000)%60)+'.'+String(ms%1000).padStart(3,'0');
+}
+const awayStart = 1303, farStart = 2515, farEnd = 2851;
+const inspect = $('#inspect'), zoom = $('#zoom'), zoomNote = $('#zoomNote');
+const zoomCaption = zoomNote.textContent;
+const detail = [$('#previous'),$('#revised')].map(canvas=>canvas.getContext('2d'));
+let magnify = true;
+const isDistant = index => index >= farStart && index <= farEnd;
+function review() {
+  const distant = isDistant(frame);
+  $('#away').classList.toggle('active',frame>=awayStart && frame<farStart);
+  $('#distant').classList.toggle('active',distant);
+  zoom.hidden = !distant || !magnify;
+  inspect.setAttribute('aria-expanded',String(!zoom.hidden));
+  inspect.querySelector('span').textContent = !distant ? '查看远景放大' : zoom.hidden ? '展开局部对比' : '收起局部对比';
+}
+function paintZoom() {
+  if (zoom.hidden || waiting || failed || pair.some(v=>v.seeking || v.readyState<2)) return;
+  try {
+    // 画布只从当前的两路视频取景，不另建播放时钟。
+    pair.forEach((v,i) => detail[i].drawImage(v,366,194,280,138,0,0,560,276));
+    zoomNote.textContent = zoomCaption;
+  } catch {
+    zoomNote.textContent = '暂时无法显示局部放大，请使用上方两个画面复核。';
+  }
+}
+inspect.onclick = () => {
+  if (failed) return;
+  if (!isDistant(frame)) {
+    magnify = true;
+    jump(farStart);
+    return;
+  }
+  magnify = !magnify;
+  review();
+  paintZoom();
+};
+function display(index, ended = false) {
+  frame = clamp(index);
+  review();
+  const text = stamp((frame+Number(ended))/FPS);
+  $('#time').value = text;
+  $('#frame b').textContent = frame+1;
+  seek.value = frame;
+  seek.setAttribute('aria-valuetext',text+'，第 '+(frame+1)+' 帧');
+  seek.style.setProperty('--pct',100*frame/LAST+'%');
+  let selected = chapters.length-1;
+  while (selected>0 && Math.round(chapters[selected][0]*FPS)>frame) selected--;
+  if (selected !== activeChapter) {
+    if (activeChapter >= 0) markers.children[activeChapter].removeAttribute('aria-current');
+    markers.children[selected].setAttribute('aria-current','true');
+    activeChapter = selected;
+  }
+}
+function refresh() {
+  play.querySelector('use').setAttribute('href',playing?'#stop':'#go');
+  play.title = playing?'暂停':'播放';
+  play.setAttribute('aria-label',play.title);
+}
+function pausePair() {
+  ++generation;
+  cancelAnimationFrame(loop);
+  for (const v of pair) v.pause();
+}
+function sync() {
+  if (!playing || dragging || waiting || failed) return;
+  // 进度以右侧优化版为准。小偏差微调播放速度，大偏差直接对齐时间。
+  const t = after.currentTime;
+  if (at(after) !== frame) display(at(after));
+  const delta = t-before.currentTime, rate = Number(speed.value);
+  if (Math.abs(delta) > .065 && !before.seeking) {
+    before.currentTime = t;
+    before.playbackRate = rate;
+  } else {
+    const adjust = Math.abs(delta)<.012 ? 0 : .05*Math.sign(delta);
+    before.playbackRate = Math.max(.25,rate*(1+adjust));
+  }
+  paintZoom();
+  loop = requestAnimationFrame(sync);
+}
+function start() {
+  if (!playing || dragging || waiting || failed) return;
+  const token = ++generation;
+  for (const v of pair) v.playbackRate = Number(speed.value);
+  Promise.all(pair.map(v=>v.play())).then(() => {
+    if (token !== generation) return;
+    notice.textContent = '';
+    cancelAnimationFrame(loop);
+    sync();
+  }).catch(() => {
+    if (token !== generation || failed) return;
+    pausePair();
+    playing = false;
+    refresh();
+    notice.textContent = '播放已暂停，请再按一次播放键。';
+  });
+}
+function settle() {
+  if (!waiting || failed || pair.some(v=>v.readyState<1)) return;
+  // 定位到帧内，避免视频时间取整时命中上一帧。
+  const target = (frame+.25)/FPS;
+  for (const v of pair) {
+    if (!v.seeking && Math.abs(v.currentTime-target)>.006) v.currentTime = target;
+  }
+  if (pair.some(v=>v.seeking || v.readyState<2)) return;
+  waiting = false;
+  notice.textContent = '';
+  paintZoom();
+  start();
+}
+function jump(index) {
+  if (failed) return;
+  pausePair();
+  waiting = true;
+  display(index);
+  if (!zoom.hidden) for (const ctx of detail) ctx?.clearRect(0,0,560,276);
+  settle();
+}
+function toggle() {
+  if (failed) return;
+  playing = !playing;
+  refresh();
+  if (!playing) jump(waiting || dragging ? frame : at(after));
+  else if (frame === LAST || after.ended) jump(0);
+  else start();
+}
+function step(delta) {
+  if (failed) return;
+  const from = playing && !waiting && !dragging ? at(after) : frame;
+  playing = false;
+  refresh();
+  jump(from+delta);
+}
+for (const [seconds,label] of chapters) {
+  const b = document.createElement('button'), time = document.createElement('span');
+  const index = Math.round(seconds*FPS);
+  time.textContent = stamp(index/FPS).slice(0,-1);
+  b.append(time,label);
+  b.onclick = () => {
+    if (isDistant(index)) magnify = true;
+    jump(index);
+  };
+  markers.append(b);
+  const tick = document.createElement('i');
+  tick.style.left = 100*index/LAST+'%';
+  $('#ticks').append(tick);
+}
+function missing(v) {
+  failed = true;
+  playing = false;
+  pausePair();
+  refresh();
+  notice.textContent = '无法播放 '+v.getAttribute('src')+'。请保留页面和视频在同一文件夹，并使用 Edge 或 Chrome 打开。';
+}
+for (const v of pair) {
+  for (const name of ['loadedmetadata','loadeddata','canplay','seeked']) v.addEventListener(name,settle);
+  v.addEventListener('error',()=>missing(v));
+  if (v.error) missing(v);
+}
+after.onended = () => {
+  if (waiting || !after.ended) return;
+  playing = false;
+  jump(LAST);
+  display(LAST,true);
+  refresh();
+};
+play.onclick = $('.stage').onclick = toggle;
+$('#back').onclick = () => step(-1);
+$('#next').onclick = () => step(1);
+speed.onchange = () => {
+  for (const v of pair) v.playbackRate = Number(speed.value);
+};
+seek.onpointerdown = e => {
+  dragging = true;
+  pausePair();
+  seek.setPointerCapture(e.pointerId);
+};
+seek.oninput = () => jump(Number(seek.value));
+function finishDrag() {
+  if (!dragging) return;
+  dragging = false;
+  jump(frame);
+}
+seek.onlostpointercapture = finishDrag;
+window.addEventListener('pointerup',finishDrag);
+window.addEventListener('pointercancel',finishDrag);
+document.addEventListener('keydown',e => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.isComposing || e.target === speed) return;
+  if (e.code === 'Space' && e.target.closest('button,a') && e.target.matches(':focus-visible')) return;
+  switch(e.code) {
+    case 'Space': if (!e.repeat) toggle(); break;
+    case 'ArrowLeft': jump(frame-5*FPS); break;
+    case 'ArrowRight': jump(frame+5*FPS); break;
+    case 'Comma': step(-1); break;
+    case 'Period': step(1); break;
+    default: return;
+  }
+  e.preventDefault();
+});
+document.addEventListener('visibilitychange',()=>{if (document.hidden && playing) toggle()});
+refresh();
+jump(frame);
+</script>
+</body>
+</html>

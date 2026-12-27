@@ -1,0 +1,72 @@
+{
+  "old": {
+    "speaker": {
+      "solo_s": 67.12,
+      "correct_s": 21.12,
+      "wrong_s": 43.5,
+      "unknown_s": 2.5,
+      "pct": 31.47
+    },
+    "framing": 45.76,
+    "complete": 0,
+    "changes": 14,
+    "midturn": 6,
+    "A_to_D": 38.08
+  },
+  "guard_only": {
+    "speaker": {
+      "solo_s": 67.12,
+      "correct_s": 21.12,
+      "wrong_s": 39.41,
+      "unknown_s": 6.59,
+      "pct": 31.47
+    },
+    "framing": 41.51,
+    "complete": 0,
+    "changes": 18,
+    "midturn": 10,
+    "A_to_D": 26.61
+  },
+  "shadow_only": {
+    "speaker": {
+      "solo_s": 67.12,
+      "correct_s": 60.75,
+      "wrong_s": 3.87,
+      "unknown_s": 2.5,
+      "pct": 90.51
+    },
+    "framing": 91.42,
+    "complete": 0,
+    "changes": 14,
+    "midturn": 6,
+    "A_to_D": 0.01
+  },
+  "voice_and_shadow": {
+    "speaker": {
+      "solo_s": 67.12,
+      "correct_s": 63.11,
+      "wrong_s": 2.27,
+      "unknown_s": 1.74,
+      "pct": 94.03
+    },
+    "framing": 91.42,
+    "complete": 0,
+    "changes": 14,
+    "midturn": 6,
+    "A_to_D": 0.01
+  },
+  "all": {
+    "speaker": {
+      "solo_s": 67.12,
+      "correct_s": 63.11,
+      "wrong_s": 2.27,
+      "unknown_s": 1.74,
+      "pct": 94.03
+    },
+    "framing": 82.24,
+    "complete": 2,
+    "changes": 16,
+    "midturn": 8,
+    "A_to_D": 0.01
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "checked": 7200,
+  "enhanced": 1877,
+  "worst_mae": [
+    0.6327709555625916,
+    0.8528651595115662,
+    0.882504940032959
+  ],
+  "verified": {
+    "B": "ecb51e5a6b54f9442d611d618111ac8fa28043783daf3bd4563d352d67edbd62",
+    "C": "575766158824af329eec57f647101175a12f4a0f29a168e481a0fb8dc47612bf",
+    "D": "bd97027162127bfbc7a5cd26ec696f3e0d1233ab2a8231232e2de4349bbd64ba"
+  },
+  "mapping": {
+    "input": "panel96-cfr.mp4",
+    "fps": 25,
+    "total": 2400,
+    "seats": {
+      "B": {
+        "frames": 965,
+        "intervals": [
+          [
+            529,
+            1494
+          ]
+        ],
+        "seconds": [
+          [
+            21.16,
+            59.76
+          ]
+        ],
+        "min_correlation": 0.97348,
+        "max_runner_up": 0.04867,
+        "max_error": 3.67525
+      },
+      "C": {
+        "frames": 416,
+        "intervals": [
+          [
+            1984,
+            2400
+          ]
+        ],
+        "seconds": [
+          [
+            79.36,
+            96.0
+          ]
+        ],
+        "min_correlation": 0.98049,
+        "max_runner_up": 0.40155,
+        "max_error": 7.29921
+      },
+      "D": {
+        "frames": 496,
+        "intervals": [
+          [
+            469,
+            511
+          ],
+          [
+            1512,
+            1966
+          ]
+        ],
+        "seconds": [
+          [
+            18.76,
+            20.44
+          ],
+          [
+            60.48,
+            78.64
+          ]
+        ],
+        "min_correlation": 0.98383,
+        "max_runner_up": 0.45671,
+        "max_error": 7.98349
+      }
+    },
+    "unmatched": 56,
+    "disallowed": 453
+  }
+}

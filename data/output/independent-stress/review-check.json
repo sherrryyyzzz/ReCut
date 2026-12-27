@@ -1,0 +1,64 @@
+{
+  "video": {
+    "ok": true,
+    "decoded_frames": 1080,
+    "expected_frames": 1080,
+    "reported_frames": 1080,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 36.0
+  },
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 1728000,
+    "decoded_samples": 1728512,
+    "windows": 12,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9983,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  },
+  "sha256": "4bb48afb3548ca4e1b52e9e55c3531b811df47933f0268fca6d0709a322c76bb",
+  "checked_pairs": 72,
+  "left_max_mae": 0.8831018518518519,
+  "right_max_mae": 0.7932870370370371,
+  "source_intervals": [
+    [
+      7,
+      16,
+      "A",
+      "01    主讲误认",
+      "A 席在说话，系统却判断为 D。13.08 秒的摇头也没拍到。"
+    ],
+    [
+      43,
+      52,
+      "C",
+      "02    连续短接话",
+      "47.81 秒 C 接话，48.69 秒 A 接话。成片只跟到 A。"
+    ],
+    [
+      77,
+      86,
+      "D",
+      "03    只发言一轮",
+      "D 席独讲 1.61 秒，画面跟到 1.50 秒。"
+    ],
+    [
+      87,
+      96,
+      "A",
+      "04    漏掉点头",
+      "91.48 秒 A 开始点头。成片一直留在 C 席。"
+    ]
+  ]
+}

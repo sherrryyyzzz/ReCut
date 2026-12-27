@@ -1,0 +1,97 @@
+{
+  "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+  "original_bytes": 96892585,
+  "excerpt_origin_s": 180,
+  "excerpt_end_s": 276,
+  "stored_as": "hw.mp4 is incomplete outside the listed source ranges. panel96-cfr.mp4 is a continuous decoded excerpt with 25 fps and 48 kHz shared conference audio.",
+  "ranges": [
+    {
+      "file": "hw.0-320000.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 0,
+      "end": 320000,
+      "sha256": "e315626348e42c7316dbfb932b15e8c0bd0a086eb0192c180639a8719dd4e2f6",
+      "header": "hw.0-320000.hdr"
+    },
+    {
+      "file": "hw.29435896-31185895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 29435896,
+      "end": 31185895,
+      "sha256": "235fe63285b151e5678fbeda84e106ab27462bc32ba058c51e9c04e0d268020b",
+      "header": "hw.29435896-31185895.hdr"
+    },
+    {
+      "file": "hw.31185896-32935895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 31185896,
+      "end": 32935895,
+      "sha256": "f3f62384e45a7c71d0b725892ac0d56f18b12e8b207d01ef6cf441030e620696",
+      "header": "hw.31185896-32935895.hdr"
+    },
+    {
+      "file": "hw.32935896-34685895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 32935896,
+      "end": 34685895,
+      "sha256": "feaf48b252f2bf3a42dd34dd3fc72b727625a54e8db66c4b50bdcaf70b602b44",
+      "header": "hw.32935896-34685895.hdr"
+    },
+    {
+      "file": "hw.34685896-36435895.data",
+      "url": "https://mirrors.dotsrc.org/fosdem/2022/D.research/open_research_open_hardware.mp4",
+      "start": 34685896,
+      "end": 36435895,
+      "sha256": "8c8d28ce6601f0804eb7e928fcd0861ef825c9ecfe68a614fea75378921b374c",
+      "header": "hw.34685896-36435895.hdr"
+    },
+    {
+      "file": "hw.36435896-38185895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 36435896,
+      "end": 38185895,
+      "sha256": "8edec890df2d3316cb50cb54d07d4ea4b5a6c0f00e3c30699a6e2c4f7295efb8",
+      "header": "hw.36435896-38185895.hdr"
+    },
+    {
+      "file": "hw.38185896-39935895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 38185896,
+      "end": 39935895,
+      "sha256": "f7e3ace244ec1f74ddcfff399fcd316655bcda43c60d68f13663586c57a23d3d",
+      "header": "hw.38185896-39935895.hdr"
+    },
+    {
+      "file": "hw.39935896-41685895.data",
+      "url": "https://mirrors.dotsrc.org/fosdem/2022/D.research/open_research_open_hardware.mp4",
+      "start": 39935896,
+      "end": 41685895,
+      "sha256": "0961d6a781922ee1ebf9da9ee594dc44dbb703347dd2f533d70bcaf2a71cc74a",
+      "header": "hw.39935896-41685895.hdr"
+    },
+    {
+      "file": "hw.41685896-43435895.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 41685896,
+      "end": 43435895,
+      "sha256": "99083c620e321142c094551a60b6b15131f36e9b7f7c80c79419477795f2432a",
+      "header": "hw.41685896-43435895.hdr"
+    },
+    {
+      "file": "hw.43435896-43587961.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 43435896,
+      "end": 43587961,
+      "sha256": "cef4c29ec93dc4197b50cb0de4bbbbaf5dfe1a9f6cf9cbefd750418057dc8b96",
+      "header": "hw.43435896-43587961.hdr"
+    },
+    {
+      "file": "hw.-1550000.data",
+      "url": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+      "start": 95342585,
+      "end": 96892584,
+      "sha256": "b11b883769e606d41f3a1fcd4e4cfd37e338df5a833135fcfe8360e2b093a537",
+      "header": "hw.-1550000.hdr"
+    }
+  ]
+}

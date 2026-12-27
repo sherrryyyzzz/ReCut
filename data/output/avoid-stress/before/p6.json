@@ -1,0 +1,479 @@
+{
+  "duration": 96.0,
+  "actions": {
+    "keep": 10,
+    "replace": 10
+  },
+  "rows": [
+    {
+      "id": "v1_s1",
+      "use": "v1_s1",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 0.0,
+      "end": 4.0,
+      "video": "v1",
+      "source_start": 0.0,
+      "source_end": 4.0
+    },
+    {
+      "id": "v1_s2",
+      "use": "v4_s3",
+      "action": "replace",
+      "reason": "相同机位再次出现，人物身份待辨，避开该画面。比较 2 路同期画面及相邻切点，选用匹配分 92 的镜头，时长差 0.00 秒。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s3",
+          "score": 92
+        },
+        {
+          "id": "v2_s3",
+          "score": 91
+        }
+      ],
+      "start": 4.0,
+      "end": 10.2,
+      "video": "v4",
+      "source_start": 4.6,
+      "source_end": 10.8
+    },
+    {
+      "id": "v1_s3",
+      "use": "v4_s4",
+      "action": "replace",
+      "reason": "比较 2 路同期画面及相邻切点，选用匹配分 97 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s4",
+          "score": 97
+        },
+        {
+          "id": "v2_s4",
+          "score": 87
+        }
+      ],
+      "start": 10.2,
+      "end": 14.8,
+      "video": "v4",
+      "source_start": 10.8,
+      "source_end": 15.4
+    },
+    {
+      "id": "v1_s4",
+      "use": "v1_s4",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 14.8,
+      "end": 19.2,
+      "video": "v1",
+      "source_start": 14.8,
+      "source_end": 19.2
+    },
+    {
+      "id": "v1_s5",
+      "use": "v1_s5",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            4.800000000000001,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 19.2,
+      "end": 24.0,
+      "video": "v1",
+      "source_start": 19.2,
+      "source_end": 24.0
+    },
+    {
+      "id": "v1_s6",
+      "use": "v2_s7",
+      "action": "replace",
+      "reason": "远景身份不确定，避开该画面。比较 2 路同期画面及相邻切点，选用匹配分 98 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s7",
+          "score": 99
+        },
+        {
+          "id": "v2_s7",
+          "score": 98
+        }
+      ],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            5.599999999999998,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 24.0,
+      "end": 29.6,
+      "video": "v2",
+      "source_start": 25.6,
+      "source_end": 31.2
+    },
+    {
+      "id": "v1_s7",
+      "use": "v4_s8",
+      "action": "replace",
+      "reason": "同一机位的人脸复比命中，避开该画面。比较 2 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s8",
+          "score": 100
+        },
+        {
+          "id": "v2_s8",
+          "score": 97
+        }
+      ],
+      "start": 29.6,
+      "end": 34.8,
+      "video": "v4",
+      "source_start": 30.2,
+      "source_end": 35.4
+    },
+    {
+      "id": "v1_s8",
+      "use": "v1_s8",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 34.8,
+      "end": 38.4,
+      "video": "v1",
+      "source_start": 34.8,
+      "source_end": 38.4
+    },
+    {
+      "id": "v1_s9",
+      "use": "v4_s10",
+      "action": "replace",
+      "reason": "相同机位再次出现，人物身份待辨，避开该画面。比较 3 路同期画面及相邻切点，选用匹配分 100 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s10",
+          "score": 100
+        },
+        {
+          "id": "v2_s10",
+          "score": 97
+        },
+        {
+          "id": "v3_s8",
+          "score": 96
+        }
+      ],
+      "start": 38.4,
+      "end": 43.2,
+      "video": "v4",
+      "source_start": 39.0,
+      "source_end": 43.8
+    },
+    {
+      "id": "v1_s10",
+      "use": "v2_s11",
+      "action": "replace",
+      "reason": "同一机位的人脸复比命中，避开该画面。比较 3 路同期画面及相邻切点，选用匹配分 98 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s11",
+          "score": 98
+        },
+        {
+          "id": "v4_s11",
+          "score": 98
+        },
+        {
+          "id": "v3_s9",
+          "score": 95
+        }
+      ],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            5.200000000000003,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 43.2,
+      "end": 48.4,
+      "video": "v2",
+      "source_start": 44.8,
+      "source_end": 50.0
+    },
+    {
+      "id": "v1_s11",
+      "use": "v1_s11",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            5.200000000000003,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 48.4,
+      "end": 53.6,
+      "video": "v1",
+      "source_start": 48.4,
+      "source_end": 53.6
+    },
+    {
+      "id": "v1_s12",
+      "use": "v1_s12",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 53.6,
+      "end": 58.2,
+      "video": "v1",
+      "source_start": 53.6,
+      "source_end": 58.2
+    },
+    {
+      "id": "v1_s13",
+      "use": "v3_s12",
+      "action": "replace",
+      "reason": "同一机位的人脸复比命中，避开该画面。比较 3 路同期画面及相邻切点，选用匹配分 99 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v3_s12",
+          "score": 99
+        },
+        {
+          "id": "v4_s14",
+          "score": 97
+        },
+        {
+          "id": "v2_s14",
+          "score": 95
+        }
+      ],
+      "start": 58.2,
+      "end": 62.6,
+      "video": "v3",
+      "source_start": 61.4,
+      "source_end": 65.8
+    },
+    {
+      "id": "v1_s14",
+      "use": "v1_s14",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 62.6,
+      "end": 67.4,
+      "video": "v1",
+      "source_start": 62.6,
+      "source_end": 67.4
+    },
+    {
+      "id": "v1_s15",
+      "use": "v2_s16",
+      "action": "replace",
+      "reason": "远景身份不确定，避开该画面。比较 3 路同期画面及相邻切点，选用匹配分 98 的镜头，时长差 0.00 秒。人脸持续可见。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v2_s16",
+          "score": 98
+        },
+        {
+          "id": "v4_s16",
+          "score": 95
+        },
+        {
+          "id": "v3_s14",
+          "score": 93
+        }
+      ],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            5.599999999999994,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 67.4,
+      "end": 73.0,
+      "video": "v2",
+      "source_start": 69.0,
+      "source_end": 74.6
+    },
+    {
+      "id": "v1_s16",
+      "use": "v1_s16",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头。调整构图，避开底部反复出现的前景。",
+      "can_crop": false,
+      "candidates": [],
+      "crop": {
+        "size": 0.78,
+        "points": [
+          [
+            0,
+            0.11,
+            0
+          ],
+          [
+            5.200000000000003,
+            0.11,
+            0
+          ]
+        ],
+        "foreground": true
+      },
+      "start": 73.0,
+      "end": 78.2,
+      "video": "v1",
+      "source_start": 73.0,
+      "source_end": 78.2
+    },
+    {
+      "id": "v1_s17",
+      "use": "v1_s17",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 78.2,
+      "end": 82.2,
+      "video": "v1",
+      "source_start": 78.2,
+      "source_end": 82.2
+    },
+    {
+      "id": "v1_s18",
+      "use": "v4_s19",
+      "action": "replace",
+      "reason": "比较 3 路同期画面及相邻切点，选用匹配分 99 的镜头，时长差 0.00 秒。人脸持续可见，人物有轻微动作。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s19",
+          "score": 99
+        },
+        {
+          "id": "v2_s19",
+          "score": 98
+        },
+        {
+          "id": "v3_s17",
+          "score": 98
+        }
+      ],
+      "start": 82.2,
+      "end": 86.8,
+      "video": "v4",
+      "source_start": 82.8,
+      "source_end": 87.4
+    },
+    {
+      "id": "v1_s19",
+      "use": "v4_s20",
+      "action": "replace",
+      "reason": "相同机位再次出现，人物身份待辨，避开该画面。比较 3 路同期画面及相邻切点，选用匹配分 99 的镜头，时长差 0.00 秒。人脸持续可见。",
+      "can_crop": false,
+      "candidates": [
+        {
+          "id": "v4_s20",
+          "score": 99
+        },
+        {
+          "id": "v3_s18",
+          "score": 98
+        },
+        {
+          "id": "v2_s20",
+          "score": 95
+        }
+      ],
+      "start": 86.8,
+      "end": 90.8,
+      "video": "v4",
+      "source_start": 87.4,
+      "source_end": 91.4
+    },
+    {
+      "id": "v1_s20",
+      "use": "v1_s20",
+      "action": "keep",
+      "reason": "未命中排除条件，保留原镜头",
+      "can_crop": false,
+      "candidates": [],
+      "start": 90.8,
+      "end": 96.0,
+      "video": "v1",
+      "source_start": 90.8,
+      "source_end": 96.0
+    }
+  ]
+}

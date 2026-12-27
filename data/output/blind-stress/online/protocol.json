@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-26T19:29:49+08:00",
+  "algorithm_lock": "0df7156c2115089d35b4e29dea26a20d2f2510ac013cd8800d5911bbcd4c4b29",
+  "reason": "AMI video server returned HTTP 503 repeatedly. Independent low-resolution meeting.",
+  "source": "https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/",
+  "meeting": "Open Hardware Panel",
+  "interval": [
+    180,
+    276
+  ],
+  "duration": 96,
+  "blocked": "A",
+  "selection": "Four live tiles fixed throughout, transitions among different speakers visible in the original recording. No access to edits.",
+  "cameras": "Four webcam feeds in a composite recording. Name and activity marks excluded from inputs.",
+  "score": "Same percentages, short-reply timing and completeness thresholds as the locked AMI procedure. Independently estimated references."
+}

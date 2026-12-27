@@ -1,0 +1,61 @@
+{
+  "freeze": "0df7156c2115089d35b4e29dea26a20d2f2510ac013cd8800d5911bbcd4c4b29",
+  "source": {
+    "duration": 96,
+    "title": "Open Hardware Panel",
+    "year": 2022,
+    "url": "https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/",
+    "license": "CC BY 2.0 BE",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/be/deed.en",
+    "origin": 180,
+    "video": "https://video.fosdem.org/2022/D.research/open_research_open_hardware.mp4",
+    "speakers": {
+      "A": "Andre Maia Chagas",
+      "B": "Ihor Sobianin",
+      "C": "Julian Stirling",
+      "D": "Matthieu Totet"
+    },
+    "credit": "FOSDEM 2022 / Open Hardware Panel / Matthieu Totet, Andre Maia Chagas, Ihor Sobianin, Julian Stirling / https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/ / CC BY 2.0 BE https://creativecommons.org/licenses/by/2.0/be/deed.en / excerpt 03:00-04:36, reframed webcam views and new edit with shared conference audio",
+    "crops": {
+      "A": {
+        "x": 1156,
+        "y": 126,
+        "w": 102,
+        "h": 86
+      },
+      "B": {
+        "x": 1156,
+        "y": 250,
+        "w": 102,
+        "h": 86
+      },
+      "C": {
+        "x": 1156,
+        "y": 374,
+        "w": 102,
+        "h": 86
+      },
+      "D": {
+        "x": 1156,
+        "y": 498,
+        "w": 102,
+        "h": 86
+      }
+    },
+    "layout": "Right hand column from top to bottom. 102 x 86 enlarged to 570 x 480, pillarboxed to 640 x 480.",
+    "source_evidence": "directory.html, event.html, licence.html, ranges.json and original byte ranges with .hdr files. hw.mp4 contains only selected ranges."
+  },
+  "files": {
+    "before.mp4": "51e5d39de735eb62e931ee1fa6c62017f829727080149b1a2afbf88c3085df40",
+    "before.json": "e7cbda5290bd23f9d5b53e0ac8e34e066451c99290359e3b98249bc66d968b6f",
+    "after.mp4": "fce686644a38b0fcf2be89ee5e4847a2e8b8573a53289a945bcfba96ecb5770d",
+    "after.json": "de47be82ba5a115c9fdf6a07664ab170479c25cdc7600ebb3f77763d3219d9c4"
+  },
+  "exported": "2026-12-26T19:40:24+08:00",
+  "cameras": {
+    "A": "8ef6d32b4c0eeda7af1cb110ded3609a04c677506819295fc80e06ad11627a4a",
+    "B": "43eece346cc42f58c0140d2fec65e01297433773ab1523fb4038312f5eac3f57",
+    "C": "415db387bd5cc71d31f76778272dbc71dfd8314f00ce02247c6630647208b58b",
+    "D": "f48ca8811a7db2ce454d03b2e83132ac0a10f58290276092572d629723327ffa"
+  }
+}

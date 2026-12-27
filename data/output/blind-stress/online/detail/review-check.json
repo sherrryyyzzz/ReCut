@@ -1,0 +1,70 @@
+{
+  "source": "84630c8622b433de3123b265a7c62b49929149c3da8165f8ff28c685f86fa134",
+  "sha256": "2d5f2877b832ae0bed89620467b4e5379ce9e5763613a831f9977e2e563513e1",
+  "ranges": [
+    [
+      15,
+      25
+    ],
+    [
+      33,
+      39
+    ],
+    [
+      46,
+      52
+    ],
+    [
+      82,
+      90
+    ]
+  ],
+  "video": {
+    "ok": true,
+    "decoded_frames": 900,
+    "expected_frames": 900,
+    "reported_frames": 900,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 30.0
+  },
+  "source_frames_verified": 900,
+  "max_mae": 0.295,
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 1440000,
+    "decoded_samples": 1440768,
+    "windows": 10,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9984,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": [],
+    "source_intervals": [
+      [
+        15,
+        25
+      ],
+      [
+        33,
+        39
+      ],
+      [
+        46,
+        52
+      ],
+      [
+        82,
+        90
+      ]
+    ]
+  }
+}

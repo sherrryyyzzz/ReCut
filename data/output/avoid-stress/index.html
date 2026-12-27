@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>四人会议 · 自动避开试映｜镜外 ReCut</title>
+<style>
+:root {
+  --bg:#101316; --panel:#191d22; --line:#323941; --soft:#aab6c2;
+  --ink:#f0f5f6; --mint:#8ce8c8; --green:#214239; --amber:#f4b281;
+  --mono:Consolas,"SFMono-Regular",monospace;
+  color-scheme:dark; font:14px/1.5 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif
+}
+* {box-sizing:border-box}
+body,h1,h2,p,figure {margin:0}
+body {background:var(--bg); color:var(--ink)}
+[hidden] {display:none !important}
+button,a,select {font:inherit; cursor:pointer; color:inherit; border:0; background:none;
+  padding:0; text-decoration:none; border-radius:7px}
+button,a {display:inline-flex; align-items:center; justify-content:center; gap:7px}
+button:hover,a:hover,select:hover {background:#2c343b}
+:focus-visible {outline:2px solid var(--mint); outline-offset:3px}
+svg {width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:1.8; flex:none;
+  stroke-linecap:round; stroke-linejoin:round}
+.defs {position:absolute; width:0; height:0}
+main {width:min(96%,1450px,max(912px,calc(266.67vh - 840px))); margin:auto; padding:13px 0 18px}
+header,.brand,.links,.selection,.bar,.modes,.moments,.controls,.clock,.volume,.stage figcaption,
+.key,.legend,.legend span,.line,.bottom,footer {display:flex; align-items:center}
+header,.bar,.key,.bottom {justify-content:space-between; gap:10px}
+.brand {gap:11px}
+.brand svg {width:29px; height:29px; color:var(--mint); stroke-width:2.5}
+.brand strong {font-size:18px; letter-spacing:.01em}
+h1 {font-size:15px; color:#ced6df; font-weight:500; border-left:1px solid #3d434a; padding-left:15px; margin-left:4px}
+.links {gap:7px}
+.links a {padding:6px 11px; font-size:13px; border:1px solid #39424b; color:#dbe2e7}
+.links svg {width:15px; height:15px}
+.links a:last-child {background:#1c332e; color:#c6fae8; border-color:#386556}
+.links a:last-child:hover {background:#29493f}
+.selection {margin:13px 0 11px; gap:16px}
+h2 {font-size:14px; white-space:nowrap; font-weight:600}
+nav {flex:1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px}
+nav button {border:1px solid var(--line); background:#191d21; height:48px; gap:12px; color:#d8e0e7; padding:0 8px}
+nav img {width:33px; height:33px; border-radius:50%; object-fit:cover; filter:saturate(.85)}
+nav button[aria-pressed=true] {background:#1d3730; border-color:#5fab92; color:#d4ffef; font-weight:600}
+nav button[aria-pressed=true] img {outline:2px solid var(--mint)}
+nav small {font:13px var(--mono); color:var(--soft); white-space:nowrap}
+nav button[aria-pressed=true] small {color:var(--mint)}
+.bar {margin:9px 0; font-size:13px}
+.modes {gap:3px; border-radius:8px; background:#1a2026; padding:3px; color:#b1bdca}
+.modes button,.moments button {padding:4px 11px; white-space:nowrap}
+.modes button[aria-pressed=true] {color:var(--ink); background:#36404b}
+.moments {gap:7px; color:var(--soft); flex-wrap:wrap}
+.moments button {gap:7px; border:1px solid #35414c; color:#c8d5de}
+.moments b {font:13px var(--mono); color:var(--mint)}
+.moments button.active {border-color:#568677; color:#bcfae7; background:#1b312b}
+.player {border:1px solid var(--line); border-radius:12px; background:var(--panel); overflow:hidden}
+.stage {position:relative; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px;
+  background:#353b40; cursor:pointer; user-select:none}
+.stage.single {grid-template-columns:1fr; background:#0b0d0e}
+.stage.single figure {width:min(100%,max(480px,calc(133.33vh - 425px))); margin:auto}
+.stage figcaption {padding:5px 12px; font-size:13px; background:#242a30; gap:9px}
+.stage figcaption b {display:inline-flex; align-items:center; gap:7px}
+.stage figcaption b::before {content:""; height:7px; width:7px; background:currentColor; border-radius:50%}
+#outputView figcaption b {color:var(--mint)}
+.shot {color:#b7c1cc; flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.stage time {font:13px var(--mono); color:#c7d2da}
+.screen {position:relative; aspect-ratio:4/3; background:#080a0b}
+video {position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block}
+#gap {position:absolute; inset:0; display:grid; place-content:center; text-align:center; gap:8px;
+  color:#c7ced5; background:repeating-linear-gradient(135deg,#13171b 0 11px,#171b1f 11px 22px)}
+#gap b {font-size:17px; color:var(--amber)}
+#gap span {font:15px var(--mono)}
+#status {position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); background:#0d1216eb;
+  color:#f1f6fa; border:1px solid #46515d; border-radius:9px; max-width:90%; width:max-content; pointer-events:none;
+  font-size:14px; padding:9px 14px; text-align:center}
+#status:empty {display:none}
+.controls {min-height:55px; padding:7px 12px; gap:6px; border-bottom:1px solid var(--line)}
+.controls button {width:32px; height:32px; flex:none}
+#play {width:38px; height:38px; border-radius:50%; background:var(--mint); color:#122a21; margin-right:3px}
+#play:hover {background:#b5fce1}
+#play svg {fill:currentColor}
+.clock {font:14px var(--mono); gap:7px; margin-left:6px; white-space:nowrap}
+.clock span {color:var(--soft)}
+.controls select {padding:5px 6px; background:#232931; color:#dce2e8; border:1px solid #3d454e;
+  font:14px var(--mono); margin-left:6px}
+input[type=range] {cursor:pointer; accent-color:var(--mint); margin:0; min-width:0}
+#seek {flex:1; margin:0 10px; height:25px}
+.volume {gap:3px}
+#vol {width:72px}
+#sound {font-size:12px; color:#b9c4ce; margin-left:5px; white-space:nowrap}
+.timeline {padding:10px 15px 12px}
+.key {color:var(--soft); font-size:12px; flex-wrap:wrap}
+.key strong {font-size:13px; color:#e0e6eb; font-weight:500}
+.legend {gap:14px}
+.legend span {gap:5px; white-space:nowrap}
+.legend i {height:8px; width:12px; display:inline-block; border-radius:2px}
+.timeline .keep {background:#556270}
+.timeline .replace {background:#499e89}
+.timeline .crop {background:#86a9ec}
+.track .reframed {box-shadow:inset 0 -4px #86a9ec}
+.timeline .skip {background:repeating-linear-gradient(125deg,#bc7544 0 4px,#875337 4px 8px)}
+.timelineGrid {display:grid; grid-template-columns:62px minmax(0,1fr) 56px; align-items:center; margin-top:6px;
+  gap:6px 8px; font-size:12px; color:#c3ced8}
+.timelineGrid b {font-weight:500}
+.timelineGrid .now {color:var(--mint)}
+.track {display:flex; position:relative; height:18px}
+.track button {font:11px var(--mono); min-width:0; white-space:nowrap; overflow:hidden; border-radius:3px;
+  border:1px solid var(--panel); color:white; opacity:.85}
+.track button:hover,.track button:focus-visible,.track button.here {filter:brightness(1.26); opacity:1}
+.track button.here {border:1px solid #f1fffac9}
+.track::after {content:""; position:absolute; height:calc(100% + 4px); top:-2px; left:var(--pos,0%);
+  width:2px; background:#fff; box-shadow:0 0 4px #0d0d0d; pointer-events:none; transform:translateX(-1px)}
+.duration {font:14px var(--mono); white-space:nowrap; text-align:right}
+.bottom {color:var(--soft); font-size:13px; margin:11px 0 6px; align-items:baseline; flex-wrap:wrap; gap:6px}
+#note {color:#d9e6e6}
+#note:empty {display:none}
+#help {color:#9fabb8; font-size:12px}
+#warning {color:var(--amber); padding:5px 0}
+footer {margin-top:12px; padding-top:10px; border-top:1px solid #31373d; gap:3px 9px; font-size:12px;
+  color:var(--soft); flex-wrap:wrap}
+footer a {color:#c4d1df; text-decoration:underline; text-underline-offset:3px; text-decoration-color:#6f8295}
+footer span:last-child {color:#e1c496}
+@media(max-height:780px) {
+  main {padding-top:7px}
+  .selection {margin:8px 0}
+  nav button {height:42px}
+  nav img {width:30px; height:30px}
+  .bar {margin:7px 0}
+  .controls {min-height:48px; padding:5px 10px}
+  .timeline {padding:7px 12px 9px}
+}
+@media(max-width:1060px) {
+  .moments {gap:5px}
+  .moments button,.modes button {padding:4px 8px; font-size:12px}
+  .selection {gap:10px}
+  nav button {gap:7px}
+  #sound,.moments span:first-child {display:none}
+  .controls {gap:4px}
+}
+@media(max-width:900px) {
+  .selection {display:block}
+  h2,nav small {display:none}
+  .bar {flex-wrap:wrap; gap:6px}
+  .brand {gap:7px}
+  h1 {font-size:13px; padding-left:10px}
+  .brand strong {font-size:15px}
+  .links a {padding:5px 8px; font-size:12px}
+  .controls {gap:2px}
+  .clock {font-size:13px; margin-left:3px}
+  #vol {display:none}
+  .controls button {width:29px}
+  .stage figcaption {padding:5px 9px; font-size:12px}
+  .stage time {font-size:12px}
+  .key {gap:4px}
+}
+@media(max-width:680px) {
+  main {width:96%}
+  header {flex-wrap:wrap; gap:5px}
+  .brand strong,.links svg,.clock span,#help {display:none}
+  .brand svg {width:21px; height:21px}
+  h1 {border:0; padding:0; margin:0}
+  nav {gap:5px}
+  nav button {font-size:12px; flex-wrap:wrap; flex-direction:column; height:61px; gap:2px; padding:0 3px}
+  nav img {width:28px; height:28px}
+  .modes {width:100%}
+  .modes button {flex:1}
+  .moments {gap:4px; flex-wrap:nowrap; overflow:auto}
+  .moments button {padding:3px 6px; gap:4px}
+  .moments b {font-size:11px}
+  .stage {grid-template-columns:1fr}
+  .stage figure {margin:auto; width:min(100%,max(265px,45vh))}
+  .stage figcaption {gap:6px; padding:4px 7px}
+  .stage time {font-size:11px}
+  #gap {font-size:12px}
+  #gap b {font-size:14px}
+  #status {font-size:12px}
+  .controls {flex-wrap:wrap; padding:0 7px 6px; gap:3px; justify-content:space-between}
+  .clock {margin-right:auto}
+  #seek {order:-1; flex:1 0 100%; margin:0}
+  #play {width:31px; height:31px}
+  .controls select {margin:0; padding:4px; font-size:12px}
+  .timeline {padding:7px}
+  .timelineGrid {grid-template-columns:40px minmax(0,1fr) 42px; gap:5px}
+  .duration {font-size:12px}
+  .track {height:21px}
+  .legend {gap:9px}
+}
+@media(orientation:landscape) and (max-height:520px) {
+  .stage {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stage figure {width:min(100%,max(190px,calc(133vh - 240px)))}
+  nav img,.brand strong,.brand svg,nav small {display:none}
+  nav button {height:28px}
+  .bar {margin:3px 0}
+  .selection {margin:4px 0}
+  .controls {padding:3px 7px; flex-wrap:nowrap}
+  #seek {order:0; flex:1; margin:0 6px}
+}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="startIcon" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+ <symbol id="pauseIcon" viewBox="0 0 24 24"><path d="M6 5h3v14H6zM15 5h3v14h-3z"/></symbol>
+ <symbol id="stepIcon" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM19 5v14"/></symbol>
+ <symbol id="openIcon" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14M9 5H4v15h15v-5"/></symbol>
+ <symbol id="audioIcon" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></symbol>
+ <symbol id="muteIcon" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 10l5 5m0-5-5 5"/></symbol>
+</svg>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 4H4v9m0 6v9h8m8 0h8v-9m0-6V4h-8M11 23 21 9"/></svg>
+      <strong>镜外 ReCut</strong><h1>自动重剪 · 仅在画面中避开所选人物，保留主片原声</h1>
+    </div>
+    <div class="links">
+      <a id="oldFile" target="_blank" rel="noopener">优化前 MP4<svg aria-hidden="true"><use href="#openIcon"/></svg></a>
+      <a id="newFile" target="_blank" rel="noopener">成片 MP4<svg aria-hidden="true"><use href="#openIcon"/></svg></a>
+    </div>
+  </header>
+  <div class="selection">
+    <h2>避开谁</h2>
+    <nav id="people" aria-label="选择每份成片避开的人"></nav>
+  </div>
+  <div class="bar">
+    <div class="modes" role="group" aria-label="回看方式">
+      <button data-mode="source" aria-pressed="true">对照主片</button>
+      <button data-mode="before" aria-pressed="false">对照优化前</button>
+      <button data-mode="single" aria-pressed="false">只看成片</button>
+    </div>
+    <div id="moments" class="moments" role="group" aria-label="定位到主片时间并暂停"></div>
+  </div>
+  <section class="player" aria-label="自动重剪对照">
+    <div id="stage" class="stage">
+      <figure id="inputView">
+        <figcaption><b id="leftLabel">主片</b><span id="oldShot" class="shot"></span><time id="masterTime"></time></figcaption>
+        <div class="screen">
+          <video id="input" aria-label="对照画面，静音" playsinline muted preload="auto"></video>
+          <div id="gap" hidden><b>优化前跳过此段</b><span></span>重剪版已补回同期画面和原声</div>
+        </div>
+      </figure>
+      <figure id="outputView">
+        <figcaption><b>自动重剪</b><span id="newShot" class="shot"></span><time id="newTime"></time></figcaption>
+        <div class="screen"><video id="output" aria-label="自动重剪成片，沿用主片声音" playsinline preload="auto"></video></div>
+      </figure>
+      <p id="status" role="status">正在加载本地成片…</p>
+    </div>
+    <div class="controls">
+      <button id="play" aria-label="播放"><svg aria-hidden="true"><use href="#startIcon"/></svg></button>
+      <button id="home" aria-label="回到开头" title="回到开头（Home）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16m17-16L7 12l13 8Z"/></svg></button>
+      <div class="clock"><output id="current" aria-live="off">00:00.00</output><span>/</span><span id="total"></span></div>
+      <input id="seek" type="range" min="0" step="1" value="0" aria-label="成片播放进度">
+      <button id="prev" aria-label="上一帧" title="成片上一帧（逗号键）"><svg style="transform:rotate(180deg)" aria-hidden="true"><use href="#stepIcon"/></svg></button>
+      <button id="next" aria-label="下一帧" title="成片下一帧（句号键）"><svg aria-hidden="true"><use href="#stepIcon"/></svg></button>
+      <select id="speed" aria-label="播放速度" title="播放速度">
+        <option value=".25">0.25×</option><option value=".5">0.5×</option>
+        <option value="1" selected>1×</option><option value="1.5">1.5×</option>
+      </select>
+      <div class="volume">
+        <button id="mute" aria-label="静音" title="静音"><svg aria-hidden="true"><use href="#audioIcon"/></svg></button>
+        <input id="vol" type="range" min="0" max="1" step=".01" value="1" aria-label="成片音量">
+        <span id="sound">主片原声</span>
+      </div>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="key">
+        <strong>主片时间线 · 点选镜头</strong>
+        <div class="legend"><span><i class="keep"></i>保留</span><span><i class="replace"></i>换机位</span><span><i class="crop"></i>裁切</span><span><i class="skip"></i>跳过</span></div>
+      </div>
+      <div class="timelineGrid">
+        <b>优化前</b><div class="track" id="before"></div><span id="oldLen" class="duration"></span>
+        <b class="now">优化后</b><div class="track" id="after"></div><span id="newLen" class="duration now"></span>
+      </div>
+    </div>
+  </section>
+  <p id="warning" role="status" hidden></p>
+  <div class="bottom">
+    <p id="note"></p>
+    <p id="changes"></p>
+  </div>
+  <p id="help">空格播放或暂停　 ·　← → 前后 5 秒　 ·　逗号 / 句号逐帧　 ·　[ ] 切换人物　 ·　主片 25 帧/秒，成片 30 帧/秒。</p>
+  <footer>
+    <a href="highlights.mp4" target="_blank" rel="noopener noreferrer">观看 24 秒三栏对比</a>
+    <a href="https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IN1002/" target="_blank" rel="noopener noreferrer">AMI Meeting Corpus · IN1002</a>
+    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>
+    <span>第 4–100 秒，节选、调色、调整音量及多机位重剪。</span>
+    <span>模拟撤回出镜。成片不打码，仍能听见所选人物的发言。公开使用前请复核。</span>
+  </footer>
+</main>
+<script src="stats.js"></script>
+<script>
+'use strict';
+const FPS = 30, mainDuration = 96;
+const project = '../../projects/a5df1be33a90497c/';
+const people = [
+  { id:'p1', name:'深色上衣', focus:[[21.2,'第一处补回'],[34.2,'第二处补回'],[47,'发言衔接']],
+    note:'补回 19.2–29.6 秒和 34.8–38.4 秒，共 14 秒。蓝衬衫近景从 48.4 秒提前到 47.6 秒切入。' },
+  { id:'p22', name:'蓝衬衫', focus:[[4.6,'左下背影'],[18.4,'提前换镜'],[67.4,'起身动作']],
+    note:'对照优化前，留意 4–5 秒左下角的蓝色背影，再听 18.8 秒换镜时的发言。' },
+  { id:'p4', name:'绿背心', focus:[[18.5,'连续双人镜头'],[26.8,'前倾遮挡'],[67.4,'全景切换']],
+    note:'对照优化前，观察 19.2 秒前后如何保持双人构图。26.8 秒可检查画面右下角。' },
+  { id:'p6', name:'米色衬衫', focus:[[26,'戴耳麦'],[67.4,'起身动作'],[90,'发言衔接']],
+    note:'26 秒时所选人物在主片右下角。留意结尾 90.8 秒前后，蓝衬衫近景与发言是否连贯。' }
+];
+const names = {v1:'主片',v2:'靠墙双人',v3:'蓝衬衫近景',v4:'深色上衣近景',v5:'书架旁双人'};
+const $ = s => document.querySelector(s);
+const left = $('#input'), right = $('#output'), stateText = $('#status');
+const seek = $('#seek'), speed = $('#speed'), play = $('#play'), gap = $('#gap');
+const modes = Array.from(document.querySelectorAll('[data-mode]'));
+const videos = [left, right];
+const stamp = t => {
+  const centi = Math.round(t*100);
+  const pad = n => String(n).padStart(2,'0');
+  return pad(Math.floor(centi/6000))+':'+pad(Math.floor(centi/100)%60)+'.'+pad(centi%100);
+};
+const secs = t => Number(t.toFixed(2))+' 秒';
+const raw = window.AVOID || {};
+const sourceTime = t => Math.max(0,Math.min(mainDuration-.001,t));
+const viewOf = row => names[(row.use||'').split('_')[0]] || '备用机位';
+const cropped = row => row.action==='crop' || Boolean(row.crop);
+
+function label(row) {
+  if (!row) return '';
+  if (row.action === 'skip') return '跳过';
+  if (row.action === 'crop') return '主片裁切';
+  const view = row.action === 'replace' ? viewOf(row) : '保留主片';
+  return view+(row.crop ? ' · 收紧构图' : '');
+}
+
+// Each plan uses the main cut's clock. File time excludes the skipped spans.
+function indexPlan(list) {
+  if (!Array.isArray(list) || !list.length) return null;
+  let duration = 0, t = 0;
+  const rows = [];
+  for (const row of list) {
+    if (!row || !Number.isFinite(row.start) || !Number.isFinite(row.end) || row.end <= row.start ||
+        Math.abs(row.start-t) > .04 || !['keep','replace','crop','skip'].includes(row.action)) return null;
+    const offset = duration;
+    if (row.action !== 'skip') duration += row.end-row.start;
+    rows.push({...row,offset,stop:duration});
+    t = row.end;
+  }
+  if (Math.abs(t-mainDuration)>.04 || duration<=0) return null;
+  return {rows, duration, taken:rows.filter(row=>row.action!=='skip')};
+}
+for (const person of people) {
+  const record = raw[person.id] || {};
+  person.before = indexPlan(record.before?.rows || record.before);
+  person.after = indexPlan(record.after?.rows || record.after);
+  if (typeof record.note === 'string' && record.note) person.note = record.note;
+  if (Array.isArray(record.focus) && record.focus.length &&
+      record.focus.every(f=>Number.isFinite(f.at) && typeof f.label==='string'))
+    person.focus = record.focus.map(f=>[f.at,f.label]);
+}
+const byMain = (plan,t) => plan?.rows.find(r=>t<r.end-1e-6) || null;
+function toMain(plan,t) {
+  if (!plan) return sourceTime(t);
+  const row = plan.taken.find(r=>t<r.stop-1e-6) || plan.taken[plan.taken.length-1];
+  return sourceTime(row.start+Math.min(t,row.stop)-row.offset);
+}
+function toFile(plan,t) {
+  if (!plan) return t;
+  const row = byMain(plan,t);
+  if (!row) return plan.duration;
+  return row.action==='skip' ? null : row.offset+t-row.start;
+}
+function jumpMain(t) {
+  const row = byMain(current.after,t);
+  const pos = toFile(current.after,t);
+  park((pos ?? row.offset)*FPS);
+}
+function buildTrack(name,plan) {
+  const host = $('#'+name);
+  host.replaceChildren();
+  if (!plan) return;
+  for (const row of plan.rows) {
+    const b = document.createElement('button');
+    b.className = row.action+(row.crop ? ' reframed' : '');
+    b.style.flex = '0 0 '+(100*(row.end-row.start)/mainDuration)+'%';
+    b.title = (name==='before'?'优化前':'优化后')+' · 主片 '+stamp(row.start)+' – '+stamp(row.end)+' · '+label(row);
+    b.setAttribute('aria-label',b.title);
+    b.onclick = () => jumpMain(row.start);
+    row.button = b;
+    host.append(b);
+  }
+}
+function details() {
+  const {before,after} = current;
+  const ready = Boolean(before && after);
+  $('#timeline').hidden = !ready;
+  $('#warning').hidden = ready;
+  $('#warning').textContent = ready ? '' : '请检查同目录 stats.js。缺少剪辑时间线时可直接观看成片。';
+  for (const b of modes) b.disabled = b.dataset.mode==='before' && !ready;
+  if (!ready && mode==='before') mode = 'source';
+  $('#note').textContent = current.note;
+  $('#changes').textContent = '';
+  if (ready) {
+    buildTrack('before',before);
+    buildTrack('after',after);
+    $('#oldLen').textContent = secs(before.duration);
+    $('#newLen').textContent = secs(after.duration);
+    function count(plan) {
+      const sum = key => plan.rows.filter(r=>r.action===key).length;
+      return ['keep','replace','skip'].map(sum);
+    }
+    const a = count(before), b = count(after);
+    const change = i => a[i]===b[i] ? String(b[i]) : a[i]+' → '+b[i];
+    $('#changes').textContent = '处理段数　保留 '+change(0)+'　换机位 '+change(1)+'　跳过 '+change(2);
+    const crops = [before,after].map(plan=>plan.rows.filter(cropped).length);
+    if (crops.some(Boolean)) $('#changes').textContent += '　其中裁切 '+
+      (crops[0]===crops[1] ? crops[1] : crops.join(' → '));
+  }
+  const title = document.createElement('span');
+  title.textContent = '重点';
+  $('#moments').replaceChildren(title);
+  for (const [at, text] of current.focus) {
+    const b = document.createElement('button');
+    const t = document.createElement('b');
+    t.textContent = Number(at.toFixed(2))+'s';
+    b.append(t,text);
+    b.title = '定位主片 '+stamp(at)+' 并暂停';
+    b.dataset.at = at;
+    b.onclick = () => jumpMain(at);
+    $('#moments').append(b);
+  }
+}
+
+let current, mode='source', last, frame=0, playing=false, seeking=false, dragging=false, failed=false;
+let token=0, animation=0, oldRow, newRow, waitingLeft=false;
+const clamp = n => Math.max(0,Math.min(last, Math.round(n)));
+const now = () => playing && !seeking && !dragging && !failed ?
+  clamp(Math.floor(right.currentTime*FPS+1e-5)) : frame;
+const leftTime = t => mode==='before' ? toFile(current.before,t) : t;
+function display(n, atEnd=false) {
+  frame = clamp(n);
+  const time = frame/FPS;
+  const t = toMain(current.after,time);
+  const shown = stamp(time+(atEnd?1/FPS:0));
+  $('#current').textContent = shown;
+  seek.value = frame;
+  seek.setAttribute('aria-valuetext',shown);
+  $('#masterTime').textContent = '主片 '+stamp(t);
+  $('#newTime').textContent = '成片 '+shown;
+  const a = byMain(current.before,t), b = byMain(current.after,t);
+  if (oldRow!==a || newRow!==b) {
+    for (const r of [oldRow,newRow]) r?.button?.classList.remove('here');
+    for (const r of [a,b]) r?.button?.classList.add('here');
+    oldRow = a; newRow = b;
+    $('#newShot').textContent = label(b);
+    $('#oldShot').textContent = mode==='before' ? label(a) : '未经避开处理';
+    const missing = mode==='before' && a?.action==='skip';
+    gap.hidden = !missing;
+    if (missing) {
+      gap.querySelector('span').textContent = stamp(a.start)+' – '+stamp(a.end);
+      left.pause();
+    }
+  }
+  $('#timeline').style.setProperty('--pos',100*t/mainDuration+'%');
+  for (const b of $('#moments').querySelectorAll('button'))
+    b.classList.toggle('active',Math.abs(Number(b.dataset.at)-t)<.05);
+}
+function refresh() {
+  play.title = playing?'暂停':'播放';
+  play.setAttribute('aria-label',play.title);
+  play.querySelector('use').setAttribute('href',playing?'#pauseIcon':'#startIcon');
+}
+function pausePair() {
+  token++;
+  cancelAnimationFrame(animation);
+  waitingLeft=false;
+  for (const v of videos) v.pause();
+}
+function canCompare() {
+  return mode!=='single' && gap.hidden;
+}
+function renderMode() {
+  const single = mode==='single';
+  $('#inputView').hidden = single;
+  $('#stage').classList.toggle('single',single);
+  $('#leftLabel').textContent = mode==='before' ? '优化前' : '主片';
+  for (const b of modes) b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+  oldRow=newRow=undefined;
+}
+function setSource(v,src) {
+  if (v.getAttribute('src')!==src || v.error) {
+    v.src=src;
+    v.load();
+  }
+}
+function loadLeft() {
+  if (mode==='single') return;
+  left.muted = true;
+  setSource(left,mode==='before'?'before/'+current.id+'.mp4':project+'raw/master.mp4');
+}
+function useMode(next) {
+  if (next===mode || failed) return;
+  const n=now();
+  pausePair();
+  mode=next;
+  renderMode();
+  loadLeft();
+  jump(n);
+}
+function choose(person) {
+  playing=dragging=failed=false;
+  pausePair();
+  current=person;
+  const duration=person.after?.duration || mainDuration;
+  last=Math.round(duration*FPS)-1;
+  seek.max=last;
+  $('#total').textContent=stamp(duration);
+  $('#newFile').href='after/'+person.id+'.mp4';
+  $('#oldFile').href='before/'+person.id+'.mp4';
+  for (const p of people) p.button.setAttribute('aria-pressed',String(p===person));
+  details();
+  renderMode();
+  loadLeft();
+  setSource(right,'after/'+person.id+'.mp4');
+  jumpMain(person.focus[0][0]);
+}
+function preventFailure(errorToken) {
+  if (errorToken!==token || failed) return;
+  park(now());
+  stateText.textContent='播放已暂停。请再次按播放键。';
+}
+function sync() {
+  if (!playing || seeking || failed || dragging) return;
+  const n=now();
+  if (n!==frame) display(n);
+  if (canCompare() && left.readyState>=1 && !left.seeking) {
+    const expected = leftTime(toMain(current.after,right.currentTime));
+    const diff = expected-left.currentTime;
+    const rate=Number(speed.value);
+    // A gap entry pauses the reference at the last displayed frame. Seek
+    // explicitly on resume, even for a one-frame difference across the cut.
+    if (Math.abs(diff) > (left.paused ? .004 : .065)) {
+      left.currentTime = expected;
+      left.playbackRate = rate;
+    } else {
+      const k=Math.abs(diff)<.015?0:.05*Math.sign(diff);
+      left.playbackRate = Math.max(.25,rate*(1+k));
+    }
+    // After a skipped section the earlier export resumes from its own clock.
+    if (left.paused && !left.ended && !waitingLeft) {
+      const id=token;
+      waitingLeft=true;
+      left.play().catch(()=>{ if (canCompare()) preventFailure(id); })
+        .finally(()=>{ if (id===token) waitingLeft=false; });
+    }
+  }
+  animation=requestAnimationFrame(sync);
+}
+function run() {
+  if (seeking || dragging || failed || !playing) return;
+  const id=++token;
+  for (const v of videos) v.playbackRate=Number(speed.value);
+  const active = canCompare()?videos:[right];
+  Promise.all(active.map(v=>v.play())).then(()=>{
+    if (id===token) {
+      stateText.textContent='';
+      cancelAnimationFrame(animation);
+      sync();
+    }
+  }).catch(()=>preventFailure(id));
+}
+function settle() {
+  if (!seeking || failed || !current) return;
+  const active=canCompare()?videos:[right];
+  if (active.some(v=>v.readyState<1)) return;
+  // Seek inside the selected frame. Target positions share the main clock,
+  // but the 25 fps reference and 30 fps outputs have different frame grids.
+  const rt=frame/FPS;
+  const lt=leftTime(toMain(current.after,rt));
+  for (const v of active) {
+    const dest=Math.min((v===right?rt:lt)+.003,v.duration-.002);
+    if (!v.seeking && Math.abs(v.currentTime-dest)>.004) v.currentTime=dest;
+  }
+  if (active.some(v=>v.seeking || v.readyState<2)) return;
+  seeking=false;
+  stateText.textContent='';
+  run();
+}
+function jump(n) {
+  if (failed) return;
+  pausePair();
+  seeking=true;
+  display(n);
+  refresh();
+  stateText.textContent='正在对齐画面…';
+  settle();
+}
+function park(n) {
+  playing=false;
+  jump(n);
+}
+function toggle() {
+  if (failed) { choose(current); return; }
+  if (playing) { park(now()); return; }
+  playing=true;
+  refresh();
+  if (frame===last || right.ended) jump(0);
+  else run();
+}
+function step(delta) { park(now()+delta); }
+function unavailable(v) {
+  if (!v.error || failed) return;
+  if (v===left) {
+    if (mode==='single') return;
+    const file=left.getAttribute('src');
+    useMode('single');
+    $('#warning').hidden=false;
+    $('#warning').textContent='未能打开 '+file+'，已切换为只看成片。';
+    return;
+  }
+  pausePair();
+  playing=seeking=dragging=false;
+  failed=true;
+  refresh();
+  stateText.textContent='无法播放 '+v.getAttribute('src')+'。请保留成片目录，点击重试。';
+}
+
+for (const video of videos) {
+  for (const name of ['loadedmetadata','loadeddata','canplay','seeked'])
+    video.addEventListener(name,settle);
+  video.addEventListener('error',()=>unavailable(video));
+}
+right.onended=()=>{
+  if (!right.ended || seeking || failed) return;
+  playing=false;
+  pausePair();
+  display(last,true);
+  refresh();
+};
+right.onwaiting=()=>{if (playing && !seeking && !failed) stateText.textContent='正在读取成片…';};
+right.onplaying=()=>{if (!failed && !seeking) stateText.textContent='';};
+play.onclick=$('#stage').onclick=toggle;
+$('#home').onclick=()=>park(0);
+$('#prev').onclick=()=>step(-1);
+$('#next').onclick=()=>step(1);
+for (const b of modes) b.onclick=()=>useMode(b.dataset.mode);
+speed.onchange=()=>{ for (const v of videos) v.playbackRate=Number(speed.value); };
+$('#mute').onclick=()=>{
+  if (right.volume===0) {right.volume=1; right.muted=false;}
+  else right.muted=!right.muted;
+};
+$('#vol').oninput=()=>{
+  right.volume=Number($('#vol').value);
+  right.muted=right.volume===0;
+};
+right.onvolumechange=()=>{
+  const silent=right.muted || right.volume===0;
+  const b=$('#mute');
+  b.title=silent?'开启成片声音':'静音';
+  b.setAttribute('aria-label',b.title);
+  b.querySelector('use').setAttribute('href',silent?'#muteIcon':'#audioIcon');
+  $('#vol').value=silent?0:right.volume;
+  $('#sound').textContent=silent?'已静音':'主片原声';
+};
+seek.onpointerdown=e=>{
+  dragging=true;
+  pausePair();
+  seek.setPointerCapture(e.pointerId);
+};
+seek.oninput=()=>jump(Number(seek.value));
+function finishDrag() {
+  if (!dragging) return;
+  dragging=false;
+  jump(Number(seek.value));
+}
+seek.onlostpointercapture=finishDrag;
+window.addEventListener('pointerup',finishDrag);
+window.addEventListener('pointercancel',finishDrag);
+document.addEventListener('visibilitychange',()=>{if (document.hidden && playing) park(now());});
+document.addEventListener('keydown',e=>{
+  if (!current || e.altKey || e.ctrlKey || e.metaKey || e.isComposing || e.target===speed || e.target===$('#vol')) return;
+  if (e.code==='Space' && e.target.closest('button,a') && e.target.matches(':focus-visible')) return;
+  switch(e.code) {
+    case 'Space': if (!e.repeat) toggle(); break;
+    case 'Home': park(0); break;
+    case 'ArrowLeft': jump(now()-5*FPS); break;
+    case 'ArrowRight': jump(now()+5*FPS); break;
+    case 'BracketLeft': choose(people[(people.indexOf(current)+people.length-1)%people.length]); break;
+    case 'BracketRight': choose(people[(people.indexOf(current)+1)%people.length]); break;
+    case 'Comma': step(-1); break;
+    case 'Period': step(1); break;
+    default: return;
+  }
+  e.preventDefault();
+});
+for (const p of people) {
+  const b=document.createElement('button');
+  const photo=document.createElement('img');
+  photo.alt='';
+  photo.src=project+'faces/'+p.id+'.jpg';
+  photo.onerror=()=>{photo.hidden=true;};
+  const length=document.createElement('small');
+  length.textContent=p.after ? secs(p.after.duration) : '';
+  b.append(photo,p.name,length);
+  b.title='避开'+p.name+'成员，跳到重点画面';
+  b.onclick=()=>choose(p);
+  $('#people').append(b);
+  p.button=b;
+}
+choose(people.find(p=>location.hash==='#'+p.id) || people[0]);
+</script>
+</body>
+</html>

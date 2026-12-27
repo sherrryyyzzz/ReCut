@@ -1,0 +1,31 @@
+{
+  "scored": "2026-12-26T21:09:28+08:00",
+  "development": true,
+  "highlights": [
+    [
+      11,
+      21
+    ],
+    [
+      23,
+      33
+    ],
+    [
+      40,
+      50
+    ]
+  ],
+  "differences_s": 56.0,
+  "annotations": {
+    "corpusResources/meetings.xml": "8ab6cdcf03ed863e839418f31c7380392397a2eed892d73b9bc1b438c7ec520a",
+    "words/IS1008d.A.words.xml": "35ed1917ea4ef7aeaec879abd1f8c3e1c12b2b7235a0f913e16005fb805b9acf",
+    "headGesture/IS1008d.A.head.xml": "0458ccaf95d79595ed1e2f5024313024b9258ab65fce7a8aed7ba8e2c19befa3",
+    "words/IS1008d.B.words.xml": "15f5cfa14182e363c9b86906dc7b1e761db48cdd911f6ffb5f743881ade364ef",
+    "headGesture/IS1008d.B.head.xml": "0033c7368e63343e2eaec1efb5b0698be545ac2c1a1a36b19e16d4be09f148a8",
+    "words/IS1008d.C.words.xml": "cb3f1eadbcd24bb66f87d1be55ea36b9233f1a023d5d2a1ff624edae1d60b7e2",
+    "headGesture/IS1008d.C.head.xml": "17a192680f349ee1ea5d7fdabb0fcb1dc48ec44e05758f0734767b21df3e4396",
+    "words/IS1008d.D.words.xml": "99c99e3b1f64de718a60e082c457879a2a63014bda081e8ce75ff357c6dca17b",
+    "headGesture/IS1008d.D.head.xml": "4c32e31c9b8d7eefe8124894c3431d351dac9c261f35788d52b30b7907bcc89d"
+  },
+  "seal_sha256": "7662a6aaa465bd6f68034e7411e84de339a8c72e2868f15146bed33b7124ed08"
+}

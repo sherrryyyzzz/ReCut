@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镜外 ReCut · 四人会议放映室</title>
+<style>
+:root{color-scheme:dark;--fg:#f0f4fb;--sub:#adc0d3;--a:#78eed0;--line:#293a50}
+*{box-sizing:border-box}
+body{margin:0;background:#0d1521;color:var(--fg);font:15px/1.65 "Microsoft YaHei",sans-serif}
+main{max-width:1470px;margin:auto;padding:26px 4vw}
+header,nav,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding-bottom:19px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+header b{color:var(--a);font-size:20px}
+header span,.sub,footer{color:var(--sub)}
+header span{margin-left:auto;font-size:14px}
+h1{font-size:clamp(23px,2.45vw,31px);margin:0;letter-spacing:.02em}
+h2{font-size:16px;margin:0 0 16px}
+p{margin:7px 0 18px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#080d14;border-radius:10px;outline:1px solid var(--line)}
+aside{display:grid;gap:10px}
+button,a{font:inherit;background:transparent;color:inherit;border-radius:8px;border:1px solid var(--line);text-decoration:none;cursor:pointer}
+button,a{padding:8px 13px}
+button:hover,a:hover{border-color:#79b9b5;background:#173437}
+button[aria-pressed=true],a.em{background:#173a3d;border-color:#509f96;color:var(--a)}
+aside button{position:relative;text-align:left;padding:14px 16px}
+aside small{display:block;color:var(--sub);margin-bottom:3px}
+aside b{display:block;font-size:17px}
+aside span{display:block;color:var(--sub);font-size:13px;margin-top:6px}
+nav{gap:8px;margin-top:16px}
+#links{padding:15px 0;margin-top:13px;border-top:1px solid var(--line);font-size:14px}
+#hint{border-left:3px solid var(--a);padding:0 16px;margin-top:22px}
+#hint p{margin:0;color:#cad8e6}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:16px 0;font-size:13px}
+footer a{color:#b8ddea;border:none;padding:0}
+@media(max-width:930px){section{grid-template-columns:1fr;gap:22px}aside{grid-template-columns:repeat(auto-fit,minmax(205px,1fr))}aside h2{grid-column:1/-1;margin:0}main{padding:18px 4%}header span{margin:0}}
+</style></head>
+<body><main>
+<header><b>镜外 ReCut</b>四人会议放映室<span>左侧优化前　·　右侧优化后　·　保留会议原声</span></header>
+<h1 id="heading"></h1><p class="sub" id="intro"></p>
+<section><div><video id="player" controls playsinline preload="metadata" aria-label="会议成片"></video>
+<nav id="modes" aria-label="选择播放版本"></nav>
+<div id="hint"><strong>回看提示</strong><p id="tip"></p></div>
+<div class="row" id="links"></div></div>
+<aside><h2>选择片段</h2>
+<button data-i="0"><small>盲测　·　96 秒</small><b>四人线上圆桌</b><span>保留选镜时间，能核对同一画面时使用清晰大窗。</span></button>
+<button data-i="1"><small>盲测原始导出　·　96 秒</small><b>低清小窗</b><span>查看直接用 102 × 86 小窗分析、导出的效果。</span></button>
+<button data-i="2"><small>调优回放　·　96 秒</small><b>听众反应是否完整</b><span>观察开头的转头和微笑，以及 24 秒附近的点头。</span></button>
+<button data-i="3"><small>调优回放　·　80 秒</small><b>很少开口的 D 席</b><span>两版画面相同。重点看 34 至 41 秒发言判断的变化。</span></button>
+</aside></section>
+<footer>主片采用 <a href="https://archive.fosdem.org/2022/schedule/event/open_research_open_hardware/">FOSDEM 2022 · Open Hardware Panel</a>，节选、裁窗和重剪。逐段参考由原始会议信号和原片抽查估算。所有版本避开 A 席画面，保留 A 席声音。<br>调优片采用 FOSDEM 2022 Knowledge management communities panel 与 AMI Meeting Corpus ES2003a。完整署名见视频元数据和实测报告。</footer>
+</main><script>
+const rows=[
+['online/detail','四人线上圆桌 · 清晰回放','Open Hardware Panel　/　冻结参数后选片，摄像头画面取自同一份会议录像。','两版有 2.4 秒选镜不同。新版保住了 35.60 秒开始的抬头，但在 48.80 秒提前切走。78.46 秒后两版都没认出正在讲话的 C 席。下方标注来自原片独立估计。'],
+['online','四人线上圆桌 · 低清原始导出','取自原片 03:00–04:36，去除姓名、音量条和发言高亮后分析。','可打开逐段回看页，核对各席发言轮次、短接话和动作边界。'],
+['panel','听众反应 · 旧片复测','Knowledge management communities panel　/　这段用于优化，未计入新片盲测。','看 5.60–10.12 秒的转头、微笑和 24.08–25.24 秒的点头。完整动作从 3 个增至 7 个，讲话中途切换从 9 次降至 5 次。'],
+['rare','少发言者 · 旧片复测','AMI ES2003a　/　这段用于优化，未计入新片盲测。','看 34.34–36.30 与 39.84–40.86 秒。D 席合计独讲 2.98 秒，判断正确从 0 提升至 2.70 秒。第二次接话时 D 机位不可用，画面仍保留 C 席。']
+];
+const get=id=>document.getElementById(id),player=get('player'),modes=get('modes'),links=get('links');
+let scene=0,phase;
+function playVersion(k){
+ const full=['comparison','before','after'];
+ const t=full.includes(phase)&&full.includes(k)?player.currentTime:0;
+ const playing=!player.paused;phase=k;player.src=rows[scene][0]+'/'+k+'.mp4';
+ if(t)player.currentTime=t;
+ if(playing)player.play().catch(()=>{});
+ for(const b of modes.children)b.setAttribute('aria-pressed',b.dataset.version===k);
+ get('open').href=player.src;
+}
+function addLink(label,href,id=''){
+ const a=document.createElement('a');a.textContent=label;a.href=href;a.id=id;links.append(a);
+}
+function select(i){
+ const [root,title,intro,hint]=rows[i];
+ scene=i;phase='';player.pause();get('heading').textContent=title;
+ get('intro').textContent=intro;get('tip').textContent=hint;
+ for(const b of document.querySelectorAll('aside button'))b.setAttribute('aria-pressed',+b.dataset.i===i);
+ modes.replaceChildren();links.replaceChildren();
+ for(const [key,label] of [['comparison','完整同屏'],['review','30 秒得失对照'],['highlights','自动选段'],['before','优化前'],['after','优化后']]){
+   if(key==='review'&&i!==0)continue;
+   if(key==='highlights'&&i>1)continue;
+   const b=document.createElement('button');b.dataset.version=key;b.textContent=label;
+   b.onclick=()=>playVersion(key);modes.append(b);
+ }
+ addLink('单独打开 MP4','#','open');
+ if(i<2) for(const [t,label] of [[16,'短接话'],[34,'保住抬头'],[47,'提前切走'],[78,'漏认 C 席']]){
+   const b=document.createElement('button');b.textContent=t+' 秒 · '+label;
+   b.onclick=()=>{if(!['comparison','before','after'].includes(phase))playVersion('comparison');player.currentTime=t;};
+   links.append(b);
+ }
+ if(i<2)addLink('逐段回看和评分','online/index.html');
+ addLink('查看核验记录',root+(i<2?'/validation.json':'/after-check.json'));
+ playVersion('comparison');
+}
+for(const b of document.querySelectorAll('aside button'))b.onclick=()=>select(+b.dataset.i);
+select(0);
+</script></body></html>

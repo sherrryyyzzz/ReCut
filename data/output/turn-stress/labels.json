@@ -1,0 +1,1674 @@
+{
+  "origin": 0,
+  "duration": 80.0,
+  "camera": {
+    "A": "Closeup1",
+    "B": "Closeup4",
+    "C": "Closeup2",
+    "D": "Closeup3"
+  },
+  "total": {
+    "A": 3.21,
+    "B": 47.55,
+    "C": 7.33,
+    "D": 2.98
+  },
+  "solo": {
+    "A": 1.39,
+    "B": 45.12,
+    "C": 6.72,
+    "D": 2.98
+  },
+  "overlap": 2.43,
+  "quiet": 21.36,
+  "switches": 12,
+  "exclusive": [
+    {
+      "agent": "B",
+      "start": 2.13,
+      "end": 13.18
+    },
+    {
+      "agent": "C",
+      "start": 13.24,
+      "end": 16.81
+    },
+    {
+      "agent": "C",
+      "start": 18.09,
+      "end": 18.34
+    },
+    {
+      "agent": "B",
+      "start": 18.43,
+      "end": 20.56
+    },
+    {
+      "agent": "C",
+      "start": 20.58,
+      "end": 21.52
+    },
+    {
+      "agent": "B",
+      "start": 21.97,
+      "end": 23.09
+    },
+    {
+      "agent": "B",
+      "start": 23.7,
+      "end": 26.16
+    },
+    {
+      "agent": "C",
+      "start": 26.3,
+      "end": 28.26
+    },
+    {
+      "agent": "B",
+      "start": 28.5,
+      "end": 30.19
+    },
+    {
+      "agent": "B",
+      "start": 33.33,
+      "end": 34.18
+    },
+    {
+      "agent": "D",
+      "start": 34.34,
+      "end": 36.3
+    },
+    {
+      "agent": "B",
+      "start": 36.52,
+      "end": 39.75
+    },
+    {
+      "agent": "D",
+      "start": 39.84,
+      "end": 40.86
+    },
+    {
+      "agent": "B",
+      "start": 41.01,
+      "end": 41.95
+    },
+    {
+      "agent": "B",
+      "start": 47.69,
+      "end": 49.09
+    },
+    {
+      "agent": "A",
+      "start": 49.38,
+      "end": 50.77
+    },
+    {
+      "agent": "B",
+      "start": 53.02,
+      "end": 54.24
+    },
+    {
+      "agent": "B",
+      "start": 56.06,
+      "end": 57.21
+    },
+    {
+      "agent": "B",
+      "start": 62.12,
+      "end": 80.0
+    }
+  ],
+  "spoken": {
+    "A": [
+      [
+        49.38,
+        50.77
+      ],
+      [
+        54.24,
+        56.06
+      ]
+    ],
+    "B": [
+      [
+        2.13,
+        13.18
+      ],
+      [
+        18.43,
+        20.56
+      ],
+      [
+        21.97,
+        26.16
+      ],
+      [
+        28.5,
+        30.19
+      ],
+      [
+        33.33,
+        34.18
+      ],
+      [
+        36.52,
+        39.75
+      ],
+      [
+        41.01,
+        41.95
+      ],
+      [
+        47.69,
+        49.09
+      ],
+      [
+        53.02,
+        57.21
+      ],
+      [
+        62.12,
+        80.0
+      ]
+    ],
+    "C": [
+      [
+        13.24,
+        16.81
+      ],
+      [
+        18.09,
+        18.34
+      ],
+      [
+        20.58,
+        21.52
+      ],
+      [
+        23.09,
+        23.7
+      ],
+      [
+        26.3,
+        28.26
+      ]
+    ],
+    "D": [
+      [
+        34.34,
+        36.3
+      ],
+      [
+        39.84,
+        40.86
+      ]
+    ]
+  },
+  "words": {
+    "A": [
+      [
+        49.38,
+        49.98
+      ],
+      [
+        49.98,
+        50.21
+      ],
+      [
+        50.21,
+        50.77
+      ],
+      [
+        54.24,
+        54.59
+      ],
+      [
+        54.59,
+        54.94
+      ],
+      [
+        54.94,
+        55.31
+      ],
+      [
+        55.31,
+        55.69
+      ],
+      [
+        55.69,
+        56.06
+      ]
+    ],
+    "B": [
+      [
+        2.13,
+        2.49
+      ],
+      [
+        2.49,
+        2.67
+      ],
+      [
+        2.67,
+        2.72
+      ],
+      [
+        2.72,
+        2.88
+      ],
+      [
+        2.88,
+        3.0
+      ],
+      [
+        3.0,
+        3.22
+      ],
+      [
+        3.22,
+        3.35
+      ],
+      [
+        3.35,
+        5.63
+      ],
+      [
+        5.63,
+        6.65
+      ],
+      [
+        6.65,
+        6.78
+      ],
+      [
+        6.78,
+        6.99
+      ],
+      [
+        6.99,
+        7.21
+      ],
+      [
+        7.21,
+        7.55
+      ],
+      [
+        7.55,
+        7.68
+      ],
+      [
+        7.68,
+        7.92
+      ],
+      [
+        7.92,
+        8.16
+      ],
+      [
+        8.16,
+        8.29
+      ],
+      [
+        8.29,
+        8.47
+      ],
+      [
+        8.47,
+        9.2
+      ],
+      [
+        9.2,
+        10.47
+      ],
+      [
+        10.47,
+        10.65
+      ],
+      [
+        10.65,
+        12.02
+      ],
+      [
+        12.02,
+        12.13
+      ],
+      [
+        12.13,
+        12.21
+      ],
+      [
+        12.21,
+        13.18
+      ],
+      [
+        18.43,
+        19.05
+      ],
+      [
+        19.05,
+        19.33
+      ],
+      [
+        19.33,
+        19.45
+      ],
+      [
+        19.45,
+        19.6
+      ],
+      [
+        19.6,
+        19.67
+      ],
+      [
+        19.67,
+        20.56
+      ],
+      [
+        21.97,
+        22.1
+      ],
+      [
+        22.1,
+        22.17
+      ],
+      [
+        22.17,
+        24.41
+      ],
+      [
+        24.41,
+        24.9
+      ],
+      [
+        24.9,
+        25.14
+      ],
+      [
+        25.14,
+        25.33
+      ],
+      [
+        25.33,
+        25.65
+      ],
+      [
+        25.65,
+        26.16
+      ],
+      [
+        28.5,
+        28.65
+      ],
+      [
+        28.65,
+        28.72
+      ],
+      [
+        28.72,
+        29.16
+      ],
+      [
+        29.16,
+        29.61
+      ],
+      [
+        29.61,
+        30.19
+      ],
+      [
+        33.33,
+        33.66
+      ],
+      [
+        33.66,
+        33.77
+      ],
+      [
+        33.77,
+        34.18
+      ],
+      [
+        36.52,
+        36.66
+      ],
+      [
+        36.66,
+        37.03
+      ],
+      [
+        37.03,
+        37.29
+      ],
+      [
+        37.29,
+        38.29
+      ],
+      [
+        38.29,
+        38.63
+      ],
+      [
+        38.63,
+        38.84
+      ],
+      [
+        38.84,
+        39.09
+      ],
+      [
+        39.09,
+        39.16
+      ],
+      [
+        39.16,
+        39.41
+      ],
+      [
+        39.41,
+        39.75
+      ],
+      [
+        41.01,
+        41.43
+      ],
+      [
+        41.43,
+        41.95
+      ],
+      [
+        47.69,
+        48.22
+      ],
+      [
+        48.22,
+        48.56
+      ],
+      [
+        48.56,
+        48.68
+      ],
+      [
+        48.68,
+        49.09
+      ],
+      [
+        53.02,
+        53.21
+      ],
+      [
+        53.21,
+        53.39
+      ],
+      [
+        53.39,
+        53.55
+      ],
+      [
+        53.55,
+        53.61
+      ],
+      [
+        53.61,
+        53.72
+      ],
+      [
+        53.72,
+        53.81
+      ],
+      [
+        53.81,
+        54.12
+      ],
+      [
+        54.12,
+        54.55
+      ],
+      [
+        54.55,
+        54.65
+      ],
+      [
+        54.65,
+        55.07
+      ],
+      [
+        55.07,
+        55.62
+      ],
+      [
+        55.62,
+        57.21
+      ],
+      [
+        62.12,
+        63.0
+      ],
+      [
+        63.0,
+        63.15
+      ],
+      [
+        63.15,
+        63.27
+      ],
+      [
+        63.27,
+        63.37
+      ],
+      [
+        63.37,
+        63.71
+      ],
+      [
+        63.71,
+        63.82
+      ],
+      [
+        63.82,
+        64.16
+      ],
+      [
+        64.16,
+        64.62
+      ],
+      [
+        64.62,
+        64.75
+      ],
+      [
+        64.75,
+        64.84
+      ],
+      [
+        64.84,
+        64.95
+      ],
+      [
+        64.95,
+        65.2
+      ],
+      [
+        65.2,
+        65.35
+      ],
+      [
+        65.35,
+        65.75
+      ],
+      [
+        65.75,
+        66.39
+      ],
+      [
+        66.39,
+        66.62
+      ],
+      [
+        66.62,
+        67.13
+      ],
+      [
+        67.13,
+        67.52
+      ],
+      [
+        67.52,
+        67.76
+      ],
+      [
+        67.76,
+        68.45
+      ],
+      [
+        68.45,
+        68.75
+      ],
+      [
+        68.75,
+        70.17
+      ],
+      [
+        70.17,
+        71.52
+      ],
+      [
+        71.52,
+        71.63
+      ],
+      [
+        71.63,
+        71.97
+      ],
+      [
+        71.97,
+        72.14
+      ],
+      [
+        72.14,
+        72.19
+      ],
+      [
+        72.19,
+        72.4
+      ],
+      [
+        72.4,
+        72.82
+      ],
+      [
+        72.82,
+        73.27
+      ],
+      [
+        73.27,
+        73.72
+      ],
+      [
+        73.72,
+        73.92
+      ],
+      [
+        73.92,
+        75.83
+      ],
+      [
+        75.83,
+        76.26
+      ],
+      [
+        76.26,
+        76.48
+      ],
+      [
+        76.48,
+        76.81
+      ],
+      [
+        76.81,
+        76.96
+      ],
+      [
+        76.96,
+        77.51
+      ],
+      [
+        77.51,
+        77.61
+      ],
+      [
+        77.61,
+        77.77
+      ],
+      [
+        77.77,
+        78.07
+      ],
+      [
+        78.07,
+        78.11
+      ],
+      [
+        78.11,
+        78.2
+      ],
+      [
+        78.2,
+        78.48
+      ],
+      [
+        78.48,
+        78.87
+      ],
+      [
+        78.87,
+        78.94
+      ],
+      [
+        78.94,
+        79.02
+      ],
+      [
+        79.02,
+        79.32
+      ],
+      [
+        79.32,
+        79.52
+      ],
+      [
+        79.52,
+        80.0
+      ]
+    ],
+    "C": [
+      [
+        13.24,
+        13.6
+      ],
+      [
+        13.6,
+        14.64
+      ],
+      [
+        14.64,
+        15.21
+      ],
+      [
+        15.21,
+        15.9
+      ],
+      [
+        15.9,
+        16.02
+      ],
+      [
+        16.02,
+        16.11
+      ],
+      [
+        16.11,
+        16.17
+      ],
+      [
+        16.17,
+        16.29
+      ],
+      [
+        16.29,
+        16.53
+      ],
+      [
+        16.53,
+        16.81
+      ],
+      [
+        18.09,
+        18.34
+      ],
+      [
+        20.58,
+        20.8
+      ],
+      [
+        20.8,
+        21.52
+      ],
+      [
+        23.09,
+        23.7
+      ],
+      [
+        26.3,
+        26.66
+      ],
+      [
+        26.66,
+        27.24
+      ],
+      [
+        27.24,
+        27.76
+      ],
+      [
+        27.76,
+        28.26
+      ]
+    ],
+    "D": [
+      [
+        34.34,
+        34.65
+      ],
+      [
+        34.65,
+        35.15
+      ],
+      [
+        35.15,
+        36.3
+      ],
+      [
+        39.84,
+        40.3
+      ],
+      [
+        40.3,
+        40.86
+      ]
+    ]
+  },
+  "gestures": [
+    {
+      "agent": "D",
+      "start": 5.6,
+      "end": 6.56,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Quick glance and head rotation up to image right, then back."
+    },
+    {
+      "agent": "B",
+      "start": 8.68,
+      "end": 8.76,
+      "form": "nod",
+      "kind": "emphasis_signal"
+    },
+    {
+      "agent": "C",
+      "start": 9.92,
+      "end": 10.64,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "B",
+      "start": 13.72,
+      "end": 13.76,
+      "form": "nod",
+      "kind": "deixis_signal"
+    },
+    {
+      "agent": "A",
+      "start": 20.44,
+      "end": 21.56,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Briefly turns up toward the center, then back down."
+    },
+    {
+      "agent": "C",
+      "start": 21.04,
+      "end": 21.16,
+      "form": "nod",
+      "kind": "emphasis_signal"
+    },
+    {
+      "agent": "C",
+      "start": 29.88,
+      "end": 31.32,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "A",
+      "start": 34.2,
+      "end": 34.8,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns from up at image left to front during a floor handover."
+    },
+    {
+      "agent": "C",
+      "start": 37.16,
+      "end": 38.44,
+      "form": "look_up",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Raises head and eyes from behind the monitor, looks up briefly, then levels."
+    },
+    {
+      "agent": "C",
+      "start": 39.32,
+      "end": 40.6,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns slightly to image left and back during a change of speaker."
+    },
+    {
+      "agent": "A",
+      "start": 40.16,
+      "end": 40.96,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns from looking down at image left to face forward."
+    },
+    {
+      "agent": "D",
+      "start": 40.88,
+      "end": 42.24,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "After a response, shifts up toward image right, then back down."
+    },
+    {
+      "agent": "A",
+      "start": 54.52,
+      "end": 55.04,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "C",
+      "start": 61.56,
+      "end": 63.44,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns sharply up to image right, then settles down and forward."
+    },
+    {
+      "agent": "C",
+      "start": 66.4,
+      "end": 71.8,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Sustained orientation to upper right with one brief dip and return, counted once."
+    },
+    {
+      "agent": "A",
+      "start": 74.2,
+      "end": 74.76,
+      "form": "look_up",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Lifts chin and eyes to image left during B’s long turn."
+    },
+    {
+      "agent": "C",
+      "start": 74.48,
+      "end": 76.48,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns up to the right, then faces forward."
+    },
+    {
+      "agent": "D",
+      "start": 75.08,
+      "end": 76.08,
+      "form": "nod",
+      "kind": "concord_signal"
+    }
+  ],
+  "focus": [],
+  "laughs": [],
+  "offscreen": [],
+  "focus_known": [],
+  "head_known": [
+    {
+      "agent": "A",
+      "start": 0.0,
+      "end": 54.52
+    },
+    {
+      "agent": "B",
+      "start": 0.0,
+      "end": 8.68
+    },
+    {
+      "agent": "C",
+      "start": 0.0,
+      "end": 9.92
+    },
+    {
+      "agent": "D",
+      "start": 0.0,
+      "end": 75.08
+    },
+    {
+      "agent": "B",
+      "start": 8.68,
+      "end": 8.76
+    },
+    {
+      "agent": "B",
+      "start": 8.76,
+      "end": 13.72
+    },
+    {
+      "agent": "C",
+      "start": 9.92,
+      "end": 10.64
+    },
+    {
+      "agent": "C",
+      "start": 10.64,
+      "end": 21.04
+    },
+    {
+      "agent": "B",
+      "start": 13.72,
+      "end": 13.76
+    },
+    {
+      "agent": "B",
+      "start": 13.76,
+      "end": 80
+    },
+    {
+      "agent": "C",
+      "start": 21.04,
+      "end": 21.16
+    },
+    {
+      "agent": "C",
+      "start": 21.16,
+      "end": 29.88
+    },
+    {
+      "agent": "C",
+      "start": 29.88,
+      "end": 31.32
+    },
+    {
+      "agent": "C",
+      "start": 31.32,
+      "end": 80
+    },
+    {
+      "agent": "A",
+      "start": 54.52,
+      "end": 55.04
+    },
+    {
+      "agent": "A",
+      "start": 55.04,
+      "end": 80
+    },
+    {
+      "agent": "D",
+      "start": 75.08,
+      "end": 76.08
+    },
+    {
+      "agent": "D",
+      "start": 76.08,
+      "end": 80
+    }
+  ],
+  "meeting": "ES2003a",
+  "annotation": "AMI public manual 1.6.2",
+  "archive": "ami_public_manual_1.6.2.zip",
+  "source_end": 80,
+  "clock": "half-open seconds from start of excerpt; 0.00 means 0.00 in meeting files",
+  "frozen_at": "2026-12-26T18:31:25+08:00",
+  "fps": 25,
+  "word_note": "Timed non-punctuation words only. No transcript, identity metadata or audio. Unlabeled intervals may include non-lexical speech or laughter.",
+  "head": [
+    {
+      "start": 0,
+      "end": 54.52,
+      "agent": "A",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 0,
+      "end": 8.68,
+      "agent": "B",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 0,
+      "end": 9.92,
+      "agent": "C",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 0,
+      "end": 75.08,
+      "agent": "D",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 8.68,
+      "end": 8.76,
+      "agent": "B",
+      "kind": "emphasis_signal",
+      "form": "nod"
+    },
+    {
+      "start": 8.76,
+      "end": 13.72,
+      "agent": "B",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 9.92,
+      "end": 10.64,
+      "agent": "C",
+      "kind": "concord_signal",
+      "form": "nod"
+    },
+    {
+      "start": 10.64,
+      "end": 21.04,
+      "agent": "C",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 13.72,
+      "end": 13.76,
+      "agent": "B",
+      "kind": "deixis_signal",
+      "form": "nod"
+    },
+    {
+      "start": 13.76,
+      "end": 80,
+      "agent": "B",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 21.04,
+      "end": 21.16,
+      "agent": "C",
+      "kind": "emphasis_signal",
+      "form": "nod"
+    },
+    {
+      "start": 21.16,
+      "end": 29.88,
+      "agent": "C",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 29.88,
+      "end": 31.32,
+      "agent": "C",
+      "kind": "concord_signal",
+      "form": "nod"
+    },
+    {
+      "start": 31.32,
+      "end": 80,
+      "agent": "C",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 54.52,
+      "end": 55.04,
+      "agent": "A",
+      "kind": "concord_signal",
+      "form": "nod"
+    },
+    {
+      "start": 55.04,
+      "end": 80,
+      "agent": "A",
+      "kind": "no_comm_head"
+    },
+    {
+      "start": 75.08,
+      "end": 76.08,
+      "agent": "D",
+      "kind": "concord_signal",
+      "form": "nod"
+    },
+    {
+      "start": 76.08,
+      "end": 80,
+      "agent": "D",
+      "kind": "no_comm_head"
+    }
+  ],
+  "foa": [],
+  "overlaps": [
+    {
+      "start": 23.09,
+      "end": 23.7,
+      "agents": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 54.24,
+      "end": 56.06,
+      "agents": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "unlabeled": [
+    [
+      0,
+      2.13
+    ],
+    [
+      13.18,
+      13.24
+    ],
+    [
+      16.81,
+      18.09
+    ],
+    [
+      18.34,
+      18.43
+    ],
+    [
+      20.56,
+      20.58
+    ],
+    [
+      21.52,
+      21.97
+    ],
+    [
+      26.16,
+      26.3
+    ],
+    [
+      28.26,
+      28.5
+    ],
+    [
+      30.19,
+      33.33
+    ],
+    [
+      34.18,
+      34.34
+    ],
+    [
+      36.3,
+      36.52
+    ],
+    [
+      39.75,
+      39.84
+    ],
+    [
+      40.86,
+      41.01
+    ],
+    [
+      41.95,
+      47.69
+    ],
+    [
+      49.09,
+      49.38
+    ],
+    [
+      50.77,
+      53.02
+    ],
+    [
+      57.21,
+      62.12
+    ]
+  ],
+  "occluded": [
+    {
+      "agent": "C",
+      "start": 0,
+      "end": 18.36,
+      "reason": "monitor",
+      "spoken_s": 3.82,
+      "solo_s": 3.82,
+      "detail": "Foreground monitor blocks the mouth until C straightens up."
+    },
+    {
+      "agent": "D",
+      "start": 24.96,
+      "end": 25.16,
+      "reason": "hand",
+      "spoken_s": 0.0,
+      "solo_s": 0.0,
+      "detail": "Fingers briefly cross the lips while D moves a hand to the headset."
+    },
+    {
+      "agent": "C",
+      "start": 26.6,
+      "end": 43.48,
+      "reason": "monitor",
+      "spoken_s": 1.66,
+      "solo_s": 1.66,
+      "detail": "Monitor blocks the mouth again after C settles lower in the chair."
+    },
+    {
+      "agent": "D",
+      "start": 29.24,
+      "end": 31.88,
+      "reason": "monitor",
+      "spoken_s": 0.0,
+      "solo_s": 0.0,
+      "detail": "Monitor edge crosses the lips as D dips below the prior position."
+    },
+    {
+      "agent": "A",
+      "start": 44.56,
+      "end": 44.68,
+      "reason": "hand",
+      "spoken_s": 0.0,
+      "solo_s": 0.0,
+      "detail": "Hand passes directly over lips while reaching up to brush back hair."
+    }
+  ],
+  "profile": [
+    {
+      "agent": "B",
+      "start": 13.84,
+      "end": 14.28,
+      "reason": "Face against left frame edge. A portion of the lips falls outside the frame.",
+      "spoken_s": 0.0,
+      "solo_s": 0.0
+    },
+    {
+      "agent": "B",
+      "start": 17.2,
+      "end": 20.04,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 1.61,
+      "solo_s": 1.61
+    },
+    {
+      "agent": "B",
+      "start": 21.12,
+      "end": 24.76,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 2.79,
+      "solo_s": 2.18
+    },
+    {
+      "agent": "B",
+      "start": 27.44,
+      "end": 32.84,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 1.69,
+      "solo_s": 1.69
+    },
+    {
+      "agent": "B",
+      "start": 35.08,
+      "end": 38.16,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 1.64,
+      "solo_s": 1.64
+    },
+    {
+      "agent": "B",
+      "start": 40.68,
+      "end": 47.6,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 0.94,
+      "solo_s": 0.94
+    },
+    {
+      "agent": "B",
+      "start": 50.72,
+      "end": 53.76,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 0.74,
+      "solo_s": 0.74
+    },
+    {
+      "agent": "B",
+      "start": 54.92,
+      "end": 58.64,
+      "reason": "Chin down and nose over upper lip. Lip opening not reliably visible in the dark beard at source resolution.",
+      "spoken_s": 2.29,
+      "solo_s": 1.15
+    }
+  ],
+  "official_gestures": [
+    {
+      "agent": "B",
+      "start": 8.68,
+      "end": 8.76,
+      "form": "nod",
+      "kind": "emphasis_signal"
+    },
+    {
+      "agent": "C",
+      "start": 9.92,
+      "end": 10.64,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "B",
+      "start": 13.72,
+      "end": 13.76,
+      "form": "nod",
+      "kind": "deixis_signal"
+    },
+    {
+      "agent": "C",
+      "start": 21.04,
+      "end": 21.16,
+      "form": "nod",
+      "kind": "emphasis_signal"
+    },
+    {
+      "agent": "C",
+      "start": 29.88,
+      "end": 31.32,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "A",
+      "start": 54.52,
+      "end": 55.04,
+      "form": "nod",
+      "kind": "concord_signal"
+    },
+    {
+      "agent": "D",
+      "start": 75.08,
+      "end": 76.08,
+      "form": "nod",
+      "kind": "concord_signal"
+    }
+  ],
+  "visual_gestures": [
+    {
+      "agent": "D",
+      "start": 5.6,
+      "end": 6.56,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Quick glance and head rotation up to image right, then back."
+    },
+    {
+      "agent": "A",
+      "start": 20.44,
+      "end": 21.56,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Briefly turns up toward the center, then back down."
+    },
+    {
+      "agent": "A",
+      "start": 34.2,
+      "end": 34.8,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns from up at image left to front during a floor handover."
+    },
+    {
+      "agent": "C",
+      "start": 37.16,
+      "end": 38.44,
+      "form": "look_up",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Raises head and eyes from behind the monitor, looks up briefly, then levels."
+    },
+    {
+      "agent": "C",
+      "start": 39.32,
+      "end": 40.6,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns slightly to image left and back during a change of speaker."
+    },
+    {
+      "agent": "A",
+      "start": 40.16,
+      "end": 40.96,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns from looking down at image left to face forward."
+    },
+    {
+      "agent": "D",
+      "start": 40.88,
+      "end": 42.24,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "After a response, shifts up toward image right, then back down."
+    },
+    {
+      "agent": "C",
+      "start": 61.56,
+      "end": 63.44,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns sharply up to image right, then settles down and forward."
+    },
+    {
+      "agent": "C",
+      "start": 66.4,
+      "end": 71.8,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Sustained orientation to upper right with one brief dip and return, counted once."
+    },
+    {
+      "agent": "A",
+      "start": 74.2,
+      "end": 74.76,
+      "form": "look_up",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Lifts chin and eyes to image left during B’s long turn."
+    },
+    {
+      "agent": "C",
+      "start": 74.48,
+      "end": 76.48,
+      "form": "turn",
+      "kind": "visual_listener_action",
+      "source": "independent_visual_review",
+      "reason": "Turns up to the right, then faces forward."
+    }
+  ],
+  "presence": {
+    "A": [
+      [
+        0,
+        80
+      ]
+    ],
+    "B": [
+      [
+        0,
+        80
+      ]
+    ],
+    "C": [
+      [
+        0,
+        80
+      ]
+    ],
+    "D": [
+      [
+        0,
+        80
+      ]
+    ]
+  },
+  "a_appearance": {
+    "Closeup1": [
+      [
+        0,
+        80
+      ]
+    ],
+    "Closeup2": [],
+    "Closeup3": [],
+    "Closeup4": []
+  },
+  "source_inspection": {
+    "official_base": "es.json",
+    "official_sha256": "7dbc58fb4b19211aefe6a5c6ec18c8d083eb418792ea0132916848e6d4963252",
+    "when": "2026-12-26T18:45:34+08:00",
+    "method": "Visual review of source close-ups before looking at edits. Sampled full-frame contact sheets and denser checks at event boundaries. These estimates are not frame-perfect or a privacy guarantee.",
+    "gestures": "AMI head and official_gestures are unchanged. gestures adds non-overlapping, clearly visible changes in listener orientation or expression. No attribution of gaze targets or intentions. Not all movement is a reaction.",
+    "occluded": "A hand or an object clearly covering the lip area. Excludes chin-resting, holding a microphone alongside lips, and ordinary profile views.",
+    "profile": "Conservative manual intervals when lip opening is difficult to discern due to framing, angle, looking down or dipping below the frame. Excludes visible lateral lips. Disjoint from occluded for the same seat.",
+    "presence": "a_appearance maps cameras to times A was identifiable. Partial cropping of a visible subject with torso still present is not an offscreen event.",
+    "notes": [
+      "A rests a hand under the chin from the beginning to about 9.3 s, lips visible. A second person in white passes in the background around 5.1–7.9 s.",
+      "B handles a microphone near the mouth around 4.5–5.4 s, without covering lips. His far profile around 62.4–69.6 s still shows lip motion in silhouette.",
+      "C remains visible above the monitor in both occlusion intervals. The lifted head at 18.36 s reveals the lips. The monitor moves away to the right around 45 s.",
+      "D touches the side of the nose around 20.4–21.6 s and holds the headset near the mouth after 25.16 s. Lips remain sufficiently visible to exclude both. At 34.34–36.30 s the monitor cuts the chin or lower lip, but opening is discernible. At 40 s the monitor is moved away.",
+      "Closeup3 includes another person in white at the door around 0–3.7, 9.1–13.8 and 37.0–43.7 s. This is not participant A. An arm at the door around 18–20 s has no identifiable face.",
+      "Head movements occurring entirely in unlabelled gaps, including D tilting around 58–60 s, are excluded from supplemental listener actions. No unambiguous supplementary smiles were found.",
+      "Official timed head gestures are retained, including a 0.04 s B nod. Some are very subtle or cropped. Treat event hit counts separately from visible duration.",
+      "Appearance screening also used source-frame differences at edges on all 2000 frames of each camera. It is not automated facial identification or a frame-by-frame human review."
+    ],
+    "source": {
+      "Closeup1": {
+        "sha256": "5f94190ab73a35b5fd283d966982620041328d811479f6ddcba7596d4587bae7",
+        "name": "Closeup1.avi",
+        "metadata": {
+          "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/video/ES2003a.Closeup1.avi",
+          "frame_start": 0,
+          "frame_count": 2000,
+          "fps": 25,
+          "source_bytes": 2695250,
+          "verified_original_frames": 2000
+        }
+      },
+      "Closeup4": {
+        "sha256": "7bc6f0a49b713a00655b694127020d8c45d1f9b0e6c0d066aca2a2363e176453",
+        "name": "Closeup4.avi",
+        "metadata": {
+          "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/video/ES2003a.Closeup4.avi",
+          "frame_start": 0,
+          "frame_count": 2000,
+          "fps": 25,
+          "source_bytes": 2411986,
+          "verified_original_frames": 2000
+        }
+      },
+      "Closeup2": {
+        "sha256": "38e4b028747e4b47c6bfef0a8f997168e3aa93cc590cb185b0118c72afc88f56",
+        "name": "Closeup2.avi",
+        "metadata": {
+          "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/video/ES2003a.Closeup2.avi",
+          "frame_start": 0,
+          "frame_count": 2000,
+          "fps": 25,
+          "source_bytes": 1704232,
+          "verified_original_frames": 2000
+        }
+      },
+      "Closeup3": {
+        "sha256": "4f590f8b368061914f881b5ba712e3cfdec1a2888981195e465f5e010740931c",
+        "name": "Closeup3.avi",
+        "metadata": {
+          "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/video/ES2003a.Closeup3.avi",
+          "frame_start": 0,
+          "frame_count": 2000,
+          "fps": 25,
+          "source_bytes": 2031258,
+          "verified_original_frames": 2000
+        }
+      }
+    }
+  }
+}

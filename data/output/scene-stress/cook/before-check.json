@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "project": "cook",
+  "revision": 0,
+  "file": "output.mp4",
+  "mode": "mute",
+  "align": false,
+  "shots": 3,
+  "container_seconds": 20.0,
+  "duration_ok": true,
+  "picture": {
+    "ok": true,
+    "expected_frames": 600,
+    "decoded_frames": 600,
+    "checked_frames": 600,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "expected_seconds": 20.0,
+    "seconds": 20.0,
+    "frames_by_action": {
+      "mosaic": 600
+    },
+    "max_allowed_mae": 12.0,
+    "mean_mae": 1.174,
+    "worst_mae": 2.753,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "mosaic_checked_frames": 600,
+    "mosaic_mismatches": 0,
+    "worst_mosaic_mae": 2.753
+  },
+  "audio": {
+    "ok": true,
+    "status": "silent_export"
+  }
+}

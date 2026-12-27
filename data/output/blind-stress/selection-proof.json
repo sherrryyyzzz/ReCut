@@ -1,0 +1,24 @@
+{
+  "sha256": "a4767361bb273c3bf7c2d2b9464836c48793a6b2179d4a000d5917f198d647df",
+  "labels_created": "2026-12-26T19:18:14+08:00",
+  "recorded": "2026-12-26T19:21:26+08:00",
+  "selection_sha": "7395519f510d59453d28f37f6c3c81ef6a9ef72129b3ad592ea26e806fa54861",
+  "selector": "c18ccfe3b4ef7f890af386e26a1ff2d225f31d74830176466a42d72033b24db1",
+  "site": {
+    "time": "2026-12-26T19:15:23.189099+08:00",
+    "reason": "No eligible annotated ES prefix; extend to IS then TS",
+    "original_lock": "0df7156c2115089d35b4e29dea26a20d2f2510ac013cd8800d5911bbcd4c4b29"
+  },
+  "selection": {
+    "meeting": "IS1009c",
+    "seconds": 96,
+    "camera": {
+      "A": "Closeup1",
+      "B": "Closeup2",
+      "C": "Closeup3",
+      "D": "Closeup4"
+    },
+    "selected": "2026-12-26T19:18:14+08:00",
+    "freeze": "0df7156c2115089d35b4e29dea26a20d2f2510ac013cd8800d5911bbcd4c4b29"
+  }
+}

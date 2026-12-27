@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>两场会议对照放映 · 镜外 ReCut</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#eef4f7;--dim:#a6b5c0;--mint:#76e4c1;--gold:#f6c17d;--rule:#2a3844;--card:#151f29;background:#0c131b;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+body,h1,h2,p{margin:0}
+main,header,footer{width:min(1392px,94vw);margin:auto}
+header,.line,.choices,.brand,footer,#files,.sub{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--rule)}
+.brand{font-weight:700;font-size:18px}
+.brand svg{width:28px;stroke:var(--mint);stroke-width:2;fill:none}
+.brand small{font-size:14px;font-weight:400;border-left:1px solid var(--rule);padding-left:14px}
+main{padding:22px 0 30px}
+h1{font-size:clamp(19px,2.1vw,27px);font-weight:600;line-height:1.4}
+h2{font-size:16px;font-weight:600}
+small,p,.sub,footer,th,td:first-child{font-size:13px;color:var(--dim)}
+button,a{color:inherit;font:inherit;cursor:pointer;transition:background .15s,color .15s;text-decoration:none}
+button{border:0;background:none;padding:0}
+button:hover,a:hover{color:var(--mint)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.choices{gap:3px;background:#101a24;border:1px solid var(--rule);border-radius:10px;padding:4px}
+.choices button{padding:6px 15px;border-radius:6px;font-size:14px;color:#c1cdd8}
+.choices button[aria-pressed=true]{color:var(--mint);background:#253f42;font-weight:600}
+header .choices button[aria-pressed=true]{background:var(--mint);color:#112524}
+.sub{gap:9px;margin-top:3px}
+#meta{color:var(--mint)}
+#room{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(320px,1fr);align-items:start;gap:20px;margin-top:18px}
+.box{overflow:hidden;border-radius:13px;background:var(--card);border:1px solid var(--rule)}
+.stage{background:#05080c;display:grid;place-items:center}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:66vh;object-fit:contain}
+#missing,#error{padding:24px;color:var(--gold)}
+#missing a,#error a{color:var(--mint);text-decoration:underline}
+#readout{padding:14px 18px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#192531}
+#readout span{font-size:13px;color:var(--dim)}
+#readout b{margin-left:7px;color:var(--ink);font-size:14px}
+#clock{color:var(--mint);font:600 15px Consolas,monospace}
+#tracks{padding:12px 18px}
+.track{display:grid;grid-template-columns:55px 1fr;gap:12px;align-items:center;margin:6px 0;font-size:13px;color:var(--dim)}
+.track button{position:relative;width:100%;height:18px;background:#263747;border-radius:3px}
+.track i,.track em{position:absolute;inset-block:0;border-right:1px solid #0c131b;pointer-events:none}
+.track em{width:2px;background:white;left:var(--now,0%);box-shadow:0 0 5px #101820;inset-block:-3px;border:0}
+#legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:13px;margin:8px 0 3px}
+#legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--swatch);margin-right:6px}
+#files{margin-top:12px;font-size:13px;gap:8px}
+#files a{border:1px solid var(--rule);padding:6px 12px;border-radius:7px}
+#files a:first-child{color:var(--mint);background:#14342f;border-color:#245048}
+#files a:hover{background:#21303f}
+aside{display:grid;gap:14px}
+.pad{padding:15px 18px}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+td,th{text-align:right;border-bottom:1px solid var(--rule);padding:8px 0}
+th{font-weight:400}
+tr:last-child td{border-bottom:0}
+td:first-child,th:first-child{text-align:left}
+td:last-child{font-weight:600}
+.up{color:var(--mint)}.down{color:var(--gold)}
+#changes{font-size:12px;color:var(--dim)}
+#changes button{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+#events{max-height:365px;overflow:auto;margin:7px -6px 0}
+#events button{display:flex;align-items:center;gap:10px;text-align:left;padding:9px 6px;width:100%;font-size:14px;border-top:1px solid var(--rule)}
+#events button:hover,#events button.current{background:#243440}
+#events time{color:var(--mint);font:13px Consolas,monospace}
+#events small{margin-left:auto;font-size:12px}
+#events p{margin:8px 6px}
+#people{margin-top:14px}
+#people td{font-size:14px}
+#people button{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:9px}
+details{margin-top:16px;font-size:14px;color:var(--dim)}
+summary{cursor:pointer;color:var(--ink)}
+details p{margin-top:6px;max-width:92ch}
+footer{padding:16px 0 24px;border-top:1px solid var(--rule)}
+footer a{color:var(--mint)}
+@media(max-width:1000px){#room{grid-template-columns:1fr;gap:15px}aside{grid-template-columns:1fr 1fr}#events{max-height:318px}}
+@media(max-width:700px){aside{grid-template-columns:1fr}body{padding:0 4px}.choices button{padding:6px 10px}.pad{padding:13px}#readout{gap:6px 14px;padding:10px 12px}#readout b{margin-left:4px}#tracks{padding:8px 12px}#clock{width:100%}header{padding:12px 0}main{padding-top:15px}#people table{font-size:12px}#people td,#people th{font-size:12px}td:first-child{white-space:normal}#room{margin-top:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 28 28"><path d="M2 10V3h8m8 0h8v7m0 8v7h-8m-8 0H2v-7M11 9l8 5-8 5Z"/></svg>镜外 ReCut <small>会议重剪放映室</small></div>
+  <nav class="choices" aria-label="切换会议">
+    <button data-case="development">01　调优回看</button>
+    <button data-case="blind">02　独立盲测</button>
+  </nav>
+</header>
+<main>
+  <noscript>请启用本地 JavaScript，或直接从各场文件夹打开 comparison.mp4。</noscript>
+  <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:14px">
+    <a style="color:var(--mint)" href="review.mp4">两场前后对照 · 60 秒</a>
+    <a style="color:var(--gold)" href="blind/review.mp4">盲测原机位与成片复盘 · 36 秒</a>
+    <small>调优片有 56 秒选镜不同。盲测两版相同，5 次短接话均漏拍。</small>
+  </div>
+  <div class="line">
+    <div><h1 id="title">会议前后对照</h1><div class="sub"><span id="meta"></span><span>独立机位 · 全程原声 · 不打码</span></div></div>
+    <div id="modes" class="choices" role="group" aria-label="播放版本">
+      <button data-mode="comparison">前后同屏</button>
+      <button data-mode="before">优化前</button>
+      <button data-mode="after">优化后</button>
+    </div>
+  </div>
+  <p id="missing" hidden>这场会议尚未发布评分，或本地文件不完整。请确认 stats.js 与成片在同一场次目录中。<a href="index.html">重新载入</a></p>
+  <div id="content" hidden>
+    <div id="room">
+      <section aria-label="成片">
+        <div class="box">
+          <div class="stage"><video id="film" controls playsinline preload="metadata" aria-label="成片播放"></video></div>
+          <p id="error" hidden>本地视频暂时无法播放。请尝试使用下方的 MP4 链接直接打开。</p>
+          <div id="readout"><time id="clock">00:00.00</time><span>参考发言<b id="truth"></b></span><span>判断　前 → 后<b id="voices"></b></span><span>画面　前 → 后<b id="shown"></b></span></div>
+          <div id="tracks"></div>
+        </div>
+        <nav id="files" aria-label="视频文件"></nav>
+        <p class="note">同屏左侧为优化前，右侧为优化后。切换版本保留时间位置。点按色带定位，选中播放器后可用原生控制条调节声音、速度和全屏。</p>
+        <section class="box pad" id="people"><div class="line"><h2>各席位发言识别率</h2><small>点席位回看首次独讲</small></div>
+          <table><thead><tr><th>席位</th><th>轮次</th><th>独讲时长</th><th>优化前</th><th>优化后</th></tr></thead><tbody id="seats"></tbody></table>
+        </section>
+      </section>
+      <aside>
+        <section class="box pad">
+          <div class="line"><h2>全片对比</h2><span id="changes"></span></div>
+          <table><thead><tr><th>指标</th><th>优化前</th><th>优化后</th></tr></thead><tbody id="scores"></tbody></table>
+          <p class="note">绿色表示改善，橙色表示下降。横线表示无样本或缺少数据。</p>
+        </section>
+        <section class="box pad">
+          <div class="line"><h2>重点回放</h2><small>提前 1 秒播放</small></div>
+          <p class="note">动作对比完整性，接话对比拍到的时长占比。</p>
+          <div id="events"></div>
+        </section>
+      </aside>
+    </div>
+    <details><summary>评分方法与素材说明</summary>
+      <p>第一场用于调优，第二场在冻结参数之后选取。席位以字母标识。两版均避开指定机位，保留该席位的声音。页面时码从节选开头起算。</p>
+      <p>发言识别按所有席位的独讲时长计，错判和未判均不计正确。跟拍只看获准出镜且可见的独讲者。系统判断和实际画面可能不同。参考发言取自人工标注，空白时段可能仍有笑声。</p>
+      <p>口型中断是另做的模拟实验。每段连续 3.2 秒轮流关闭所有口型分数，仅计对应区间的判断。成片画面与声音未做这种处理。</p>
+      <p>短接话为首尾两轮之间、独讲累计 0.2 至 2 秒的可出镜轮次，拍到一半计为跟到。连续接话的相邻间隔不超过 2 秒。完整反应要求同一镜头覆盖标注动作，留足余量还要求前后各多保留 0.2 秒。</p>
+      <p id="source"></p>
+    </details>
+  </div>
+</main>
+<footer><span>镜外 ReCut　/　不打码自动重剪</span><span><a target="_blank" rel="noopener" href="https://groups.inf.ed.ac.uk/ami/corpus/">AMI Meeting Corpus</a> · 节选、缩放与重剪 · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></footer>
+<script>const cases={};window.DIALOGUE=null;</script>
+<script src="development/stats.js"></script>
+<script>cases.development=window.DIALOGUE;window.DIALOGUE=null;</script>
+<script src="blind/stats.js"></script>
+<script>
+cases.blind=window.DIALOGUE;
+const $=id=>document.getElementById(id), film=$('film');
+const finite=Number.isFinite, pct=x=>finite(x)?x.toFixed(2)+'%':'—';
+const value=x=>finite(x)?String(x):'—', seconds=x=>finite(x)?x.toFixed(2)+' 秒':'—';
+const clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(Math.floor(t*100+.0001)%6000/100).toFixed(2).padStart(5,'0');
+const trend=(a,b,sign=1)=>finite(a)&&finite(b)&&sign*(b-a)!==0?(sign*(b-a)>0?'up':'down'):'';
+const make=(parent,tag,s,cls='')=>{
+  const node=document.createElement(tag);
+  node.textContent=s; node.className=cls;
+  parent.append(node);
+  return node;
+};
+let folder,data,before,after,labels,duration,markers=[],pending=null,mode='comparison';
+const locate=(list,t)=>list?.find(r=>r.start<=t&&t<r.end)?.agent||'—';
+function display(t){
+  if(!data||!labels)return;
+  t=Math.max(0,Math.min(duration-.001,t));
+  $('tracks').style.setProperty('--now',100*t/duration+'%');
+  $('clock').textContent=clock(t);
+  $('truth').textContent=Object.entries(labels.spoken||{}).filter(([,v])=>v.some(([a,b])=>a<=t&&t<b)).map(([k])=>k).join(' + ')||locate(labels.exclusive,t);
+  for(const [id,k] of [['shown','timeline'],['voices','speakers']]){
+    $(id).textContent=locate(data.before[k],t)+' → '+locate(data.after[k],t);
+  }
+  for(const [node,event] of markers)node.classList.toggle('current',event.start<=t&&t<event.end);
+}
+function seek(t,play=true){
+  t=Math.max(0,Math.min(duration-.04,t));
+  if(film.readyState>=1){
+    film.currentTime=t;
+    if(play)film.play().catch(()=>{});
+  }else pending={time:t,play};
+  display(t);
+}
+function switchMode(next,reset=false){
+  if(!data||(!reset&&next===mode))return;
+  const time=reset?0:pending?.time??film.currentTime, play=!reset&&(pending?.play??!film.paused);
+  film.pause();
+  pending={time,play};
+  mode=next;
+  $('error').hidden=true;
+  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===mode);
+  film.src=folder+'/'+mode+'.mp4';
+  film.load();
+  display(time);
+}
+film.onloadedmetadata=()=>{
+  if(!pending)return;
+  const {time,play}=pending;
+  pending=null;
+  seek(time,play);
+};
+film.ontimeupdate=()=>{if(!pending)display(film.currentTime)};
+film.onerror=()=>{if(data)$('error').hidden=false};
+function metrics(){
+  const target=$('scores');
+  target.replaceChildren();
+  const changes=$('changes');
+  changes.replaceChildren();
+  // Compare time intervals rather than matching array offsets. One edit
+  // can span several reference shots even if the camera never changes.
+  const timeline=[...(data.before.timeline||[]),...(data.after.timeline||[])];
+  const edges=[...new Set([0,duration,...timeline.flatMap(x=>[x.start,x.end])])].sort((a,b)=>a-b);
+  const runs=[];
+  let total=0,known=0;
+  for(let i=1;i<edges.length;i++){
+    const start=edges[i-1],end=edges[i],t=(start+end)/2;
+    if(t<0||t>=duration)continue;
+    const left=locate(data.before.timeline,t),right=locate(data.after.timeline,t);
+    if(left==='—'||right==='—')continue;
+    known+=end-start;
+    if(left===right)continue;
+    total+=end-start;
+    const last=runs[runs.length-1];
+    if(last?.end===start)last.end=end;
+    else runs.push({start,end});
+  }
+  if(Math.abs(known-duration)<.01){
+    if(total>.001){
+      const longest=runs.sort((a,b)=>(b.end-b.start)-(a.end-a.start))[0];
+      const jump=make(changes,'button','选镜不同 '+seconds(total)+' ↗');
+      jump.title='从最长一处选镜差异前 1 秒开始播放';
+      jump.onclick=()=>seek(longest.start-1);
+    }else changes.textContent='两版全程选镜相同';
+  }
+  const add=(label,get,fmt=value,sign=1)=>{
+    const a=get(before),b=get(after),row=make(target,'tr','');
+    make(row,'td',label);make(row,'td',fmt(a,before));
+    make(row,'td',fmt(b,after),trend(a,b,sign));
+  };
+  const count=key=>(x,s)=>finite(x)&&s[key]>0?x+' / '+s[key]:'—';
+  add('发言识别率',s=>s.speaker?.pct,pct);
+  add('模拟口型中断',s=>s.interrupted?.pct,pct);
+  add('错认时长',s=>s.speaker?.wrong_s,seconds,-1);
+  add('未判时长',s=>s.speaker?.unknown_s,seconds,-1);
+  add('发言者跟拍率',s=>s.matched_pct,pct);
+  add('短接话跟拍',s=>s.brief_hits,count('brief_total'));
+  add('完整听众反应',s=>s.full_reactions,count('reaction_total'));
+  add('留足余量',s=>s.padded_reactions,count('reaction_total'));
+  add('换镜次数',s=>s.cuts,value,0);
+  add('讲话中换镜',s=>s.inside_turn,value,0);
+  add('避开席位出镜',s=>s.blocked_closeup_s,seconds,-1);
+}
+function rows(){
+  const table=$('seats'),tracks=$('tracks');
+  table.replaceChildren();tracks.replaceChildren();
+  const seats=Object.keys(labels.camera||labels.solo||after.each_speaker||{}).sort();
+  const legend=make(tracks,'div','');legend.id='legend';
+  const colors=['#8ba9ff','#d6a4ec','#6edbb8','#f2bc79','#f6999d','#b0d88d'];
+  for(const [i,key] of seats.entries()){
+    const color=colors[i%colors.length];
+    make(legend,'span',key+(key===data.after.blocked?' · 避开':'')).style.setProperty('--swatch',color);
+    const row=make(table,'tr',''),cell=make(row,'td','');
+    const event=labels.exclusive?.find(x=>x.agent===key);
+    const name=key+' 席'+(key===data.after.blocked?' · 避开':'');
+    if(event)make(cell,'button',name).onclick=()=>seek(event.start-1);
+    else cell.textContent=name;
+    make(row,'td',value(after.turns?.[key]));
+    make(row,'td',seconds(labels.solo?.[key]??after.each_speaker?.[key]?.solo_s));
+    const a=before.each_speaker?.[key]?.pct,b=after.each_speaker?.[key]?.pct;
+    make(row,'td',pct(a));make(row,'td',pct(b),trend(a,b));
+  }
+  for(const [name,side] of [['优化前',data.before],['优化后',data.after]]){
+    const line=make(tracks,'div','','track');make(line,'span',name);
+    const lane=make(line,'button','');
+    lane.setAttribute('aria-label',name+'选镜时间轴，点击定位，键盘左右键移动一秒');
+    for(const r of side.timeline||[]){
+      const block=make(lane,'i','');
+      block.style.left=100*r.start/duration+'%';
+      block.style.width=100*(r.end-r.start)/duration+'%';
+      block.style.background=colors[seats.indexOf(r.agent)%colors.length]||'#627382';
+    }
+    make(lane,'em','');
+    lane.onclick=e=>{
+      const box=lane.getBoundingClientRect();
+      if(e.detail)seek((e.clientX-box.left)/box.width*duration);
+      else seek(film.currentTime);
+    };
+    lane.onkeydown=e=>{
+      if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+      e.preventDefault();seek(film.currentTime+(e.key==='ArrowLeft'?-1:1),!film.paused);
+    };
+  }
+}
+function events(){
+  const host=$('events');host.replaceChildren();markers=[];
+  const forms={nod:'点头',shake:'摇头',turn:'转头',lift:'抬头',smile:'微笑'};
+  const rows=[];
+  for(const key of ['reaction_events','brief']){
+    const gesture=key==='reaction_events';
+    for(const entry of after[key]||[]){
+      const twin=r=>r.agent===entry.agent&&r.start===entry.start;
+      const old=before[key]?.find(twin);
+      const label=gesture?forms[entry.form]||'反应':after.chain?.turns?.some(twin)?'连续接话':'短接话';
+      const status=x=>!x?'—':!gesture?(finite(x.shown?.pct)?Math.round(x.shown.pct)+'%':'—'):
+        x.with_context?'留足':x.complete?'完整':x.shown_s>0?'部分':'漏拍';
+      rows.push([entry,label,status(old)+' → '+status(entry)]);
+    }
+  }
+  for(const [event,title,detail] of rows.sort((a,b)=>a[0].start-b[0].start)){
+    const node=make(host,'button','');
+    make(node,'time',clock(event.start));
+    make(node,'span',event.agent+' 席'+title);
+    make(node,'small',detail);
+    node.onclick=()=>seek(event.start-1);
+    markers.push([node,event]);
+  }
+  if(!rows.length)make(host,'p','此场没有符合计分条件的听众动作或短接话。可从各席位首次独讲开始回看。');
+}
+function choose(key){
+  film.pause();pending=null;
+  folder=key;data=cases[key];labels=data?.labels;
+  before=data?.before?.scores;after=data?.after?.scores;
+  duration=labels?.duration||after?.duration_s;
+  const ready=!!(labels&&before&&after&&duration>0);
+  for(const button of document.querySelectorAll('[data-case]'))button.setAttribute('aria-pressed',button.dataset.case===key);
+  $('content').hidden=$('modes').hidden=!ready;
+  $('missing').hidden=ready;
+  $('title').textContent=(key==='development'?'调优样片':'冻结后盲测')+(ready?'　/　'+(labels.meeting||'多人会议'):'');
+  $('meta').textContent=ready?duration+' 秒 · 避开 '+data.after.blocked+' 席':'等待发布';
+  if(!ready){data=null;film.removeAttribute('src');film.load();return}
+  $('source').textContent='会议 '+(labels.meeting||'')+(finite(labels.origin)?'，原片 '+clock(labels.origin)+' 至 '+clock(labels.origin+duration):'')+'。';
+  const files=$('files');files.replaceChildren();
+  for(const [file,label] of [['highlights','重点同屏 ↗'],['comparison','同屏 MP4 ↓'],['before','优化前 ↓'],['after','优化后 ↓']]){
+    const link=make(files,'a',label);link.href=folder+'/'+file+'.mp4';
+    if(file==='highlights'){link.target='_blank';link.rel='noopener';link.onclick=()=>film.pause()}
+    else link.download=(labels.meeting||folder)+'-'+file+'.mp4';
+  }
+  metrics();rows();events();switchMode('comparison',true);
+}
+for(const button of document.querySelectorAll('[data-case]'))button.onclick=()=>choose(button.dataset.case);
+for(const button of document.querySelectorAll('[data-mode]'))button.onclick=()=>switchMode(button.dataset.mode);
+choose(location.hash==='#blind'?'blind':'development');
+</script>
+</body>
+</html>
