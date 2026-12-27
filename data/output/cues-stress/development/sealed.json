@@ -1,0 +1,31 @@
+{
+  "selection": {
+    "meeting": "IS1001d",
+    "start": 24,
+    "end": 120,
+    "seconds": 96,
+    "blocked": "A",
+    "camera": {
+      "A": "Closeup1",
+      "B": "Closeup2",
+      "C": "Closeup3",
+      "D": "Closeup4"
+    },
+    "freeze": "8bfd09f645d4cb0b30c4fde63471fc8e5a54fb7761179caa2cf52cb9149f41c4",
+    "reference": "refs/IS1001d-24.json",
+    "sha256": "0af358023cf941c03ff570df4607b2e20492e454254357e17e6920dd226bdabf",
+    "minimum_listener_actions": 2,
+    "selected": "2026-12-26T21:07:24+08:00",
+    "rank": 1
+  },
+  "freeze": "3eef40932273f93599e972076b1d95eab2028fb8797208ccf50be608d308535f",
+  "exported": "2026-12-27T19:31:34+08:00",
+  "files": {
+    "before.mp4": "b60ad1ab5bd9767444272656dc5bcd638e6ba67bb064545780c4c88b4275a1b8",
+    "before.json": "bc4d085adab2199d2033d36f37456a3c3cb54a50dec7cb86a47da118827af9f3",
+    "after.mp4": "7b527b9b7afa138d966fac5f9106fefdcbef230b1d7b407e69df7ac5557e06ed",
+    "after.json": "a00f5cca3efbb483506d7621618b2d0fa7ff75caa83f068fea44ac4a8f0ac80f"
+  },
+  "scan": "b837c0c5becbc72100073466e53dd0822f676f6d58e10db26bdd990ff5cf69a0",
+  "runner": "3413a9086d8c5d109271a0b4675300ea77b1b3b30bf925fcdefed5885c0d26c8"
+}

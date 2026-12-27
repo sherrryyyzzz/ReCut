@@ -1,0 +1,233 @@
+{
+  "video": {
+    "ok": true,
+    "decoded_frames": 900,
+    "expected_frames": 900,
+    "reported_frames": 900,
+    "width": 1664,
+    "height": 936,
+    "fps": 30.0,
+    "duration": 30.0
+  },
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 1440000,
+    "decoded_samples": 1440768,
+    "windows": 10,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9962,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  },
+  "sha256": "ef85eb85cc7024a1125bb0cee29f3ba623e1d4479520bb7ead0f9d3b7361681e",
+  "worst_panel_mae": [
+    0.8973765432098766,
+    0.8717592592592592,
+    0.9454475308641975
+  ],
+  "checked_frames": 900,
+  "sections": [
+    [
+      {
+        "camera": "C",
+        "start": 0,
+        "end": 5,
+        "title": "短接话",
+        "before": {
+          "start": 1.08,
+          "end": 1.77,
+          "agent": "C",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": false
+        },
+        "after": {
+          "start": 1.08,
+          "end": 1.77,
+          "agent": "C",
+          "status": "on_time",
+          "delay_ms": -1080,
+          "remaining_ms": 8630,
+          "conflicts": [],
+          "hit": true,
+          "shown_pct": 100.0,
+          "rare": true,
+          "linked": false
+        }
+      },
+      {
+        "camera": "C",
+        "start": 7,
+        "end": 12,
+        "title": "短接话",
+        "before": {
+          "start": 9.28,
+          "end": 10.36,
+          "agent": "C",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": false
+        },
+        "after": {
+          "start": 9.28,
+          "end": 10.36,
+          "agent": "C",
+          "status": "on_time",
+          "delay_ms": -9280,
+          "remaining_ms": 40,
+          "conflicts": [],
+          "hit": true,
+          "shown_pct": 100.0,
+          "rare": true,
+          "linked": false
+        }
+      },
+      {
+        "camera": "C",
+        "start": 20,
+        "end": 25,
+        "title": "短接话",
+        "before": {
+          "start": 22.69,
+          "end": 23.09,
+          "agent": "C",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": false
+        },
+        "after": {
+          "start": 22.69,
+          "end": 23.09,
+          "agent": "C",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": false
+        }
+      },
+      {
+        "camera": "C",
+        "start": 34,
+        "end": 39,
+        "title": "短接话",
+        "before": {
+          "start": 35.77,
+          "end": 36.25,
+          "agent": "C",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": false
+        },
+        "after": {
+          "start": 35.77,
+          "end": 36.25,
+          "agent": "C",
+          "status": "on_time",
+          "delay_ms": -8570,
+          "remaining_ms": 550,
+          "conflicts": [],
+          "hit": true,
+          "shown_pct": 100.0,
+          "rare": true,
+          "linked": false
+        }
+      },
+      {
+        "camera": "B",
+        "start": 64,
+        "end": 69,
+        "title": "点头",
+        "before": {
+          "agent": "B",
+          "form": "nod",
+          "start": 66.28,
+          "end": 66.52,
+          "shown_s": 0,
+          "hit": false,
+          "complete": false,
+          "with_context": false,
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null
+        },
+        "after": {
+          "agent": "B",
+          "form": "nod",
+          "start": 66.28,
+          "end": 66.52,
+          "shown_s": 0.24,
+          "hit": true,
+          "complete": true,
+          "with_context": true,
+          "status": "on_time",
+          "delay_ms": -680,
+          "remaining_ms": 4680
+        }
+      },
+      {
+        "camera": "D",
+        "start": 90,
+        "end": 95,
+        "title": "点头",
+        "before": {
+          "agent": "D",
+          "form": "nod",
+          "start": 91.84,
+          "end": 92.64,
+          "shown_s": 0.64,
+          "hit": true,
+          "complete": false,
+          "with_context": false,
+          "status": "late",
+          "delay_ms": 160,
+          "remaining_ms": 3360
+        },
+        "after": {
+          "agent": "D",
+          "form": "nod",
+          "start": 91.84,
+          "end": 92.64,
+          "shown_s": 0.8,
+          "hit": true,
+          "complete": true,
+          "with_context": true,
+          "status": "on_time",
+          "delay_ms": -240,
+          "remaining_ms": 3360
+        }
+      }
+    ]
+  ]
+}

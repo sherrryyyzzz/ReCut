@@ -1,0 +1,318 @@
+{
+  "before": {
+    "reactions": {
+      "on_time": 2,
+      "late": 1,
+      "missed": 1
+    },
+    "reaction_detail": [
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 58.48,
+        "end": 58.8,
+        "shown_s": 0.32,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -4080,
+        "remaining_ms": 2000
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 64.24,
+        "end": 64.84,
+        "shown_s": 0.6,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -3440,
+        "remaining_ms": 3160
+      },
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 66.28,
+        "end": 66.52,
+        "shown_s": 0,
+        "hit": false,
+        "complete": false,
+        "with_context": false,
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 91.84,
+        "end": 92.64,
+        "shown_s": 0.64,
+        "hit": true,
+        "complete": false,
+        "with_context": false,
+        "status": "late",
+        "delay_ms": 160,
+        "remaining_ms": 3360
+      }
+    ],
+    "brief": {
+      "on_time": 0,
+      "late": 0,
+      "missed": 5
+    },
+    "brief_detail": [
+      {
+        "start": 1.08,
+        "end": 1.77,
+        "agent": "C",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 9.28,
+        "end": 10.36,
+        "agent": "C",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 22.69,
+        "end": 23.09,
+        "agent": "C",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 35.77,
+        "end": 36.25,
+        "agent": "C",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 91.99,
+        "end": 92.38,
+        "agent": "B",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [
+          {
+            "agent": "D",
+            "start": 91.84,
+            "overlap_s": 0.39
+          }
+        ],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      }
+    ],
+    "rare_seats": [
+      "B",
+      "C",
+      "D"
+    ],
+    "rare_on_camera": {
+      "solo_s": 3.18,
+      "correct_s": 0.0,
+      "wrong_s": 3.18,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    },
+    "rare_recognized": {
+      "solo_s": 3.18,
+      "correct_s": 0.17,
+      "wrong_s": 2.76,
+      "unknown_s": 0.25,
+      "pct": 5.35
+    }
+  },
+  "after": {
+    "reactions": {
+      "on_time": 4,
+      "late": 0,
+      "missed": 0
+    },
+    "reaction_detail": [
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 58.48,
+        "end": 58.8,
+        "shown_s": 0.32,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -4080,
+        "remaining_ms": 2000
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 64.24,
+        "end": 64.84,
+        "shown_s": 0.6,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -3440,
+        "remaining_ms": 760
+      },
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 66.28,
+        "end": 66.52,
+        "shown_s": 0.24,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -680,
+        "remaining_ms": 4680
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 91.84,
+        "end": 92.64,
+        "shown_s": 0.8,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -240,
+        "remaining_ms": 3360
+      }
+    ],
+    "brief": {
+      "on_time": 3,
+      "late": 0,
+      "missed": 2
+    },
+    "brief_detail": [
+      {
+        "start": 1.08,
+        "end": 1.77,
+        "agent": "C",
+        "status": "on_time",
+        "delay_ms": -1080,
+        "remaining_ms": 8630,
+        "conflicts": [],
+        "hit": true,
+        "shown_pct": 100.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 9.28,
+        "end": 10.36,
+        "agent": "C",
+        "status": "on_time",
+        "delay_ms": -9280,
+        "remaining_ms": 40,
+        "conflicts": [],
+        "hit": true,
+        "shown_pct": 100.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 22.69,
+        "end": 23.09,
+        "agent": "C",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 35.77,
+        "end": 36.25,
+        "agent": "C",
+        "status": "on_time",
+        "delay_ms": -8570,
+        "remaining_ms": 550,
+        "conflicts": [],
+        "hit": true,
+        "shown_pct": 100.0,
+        "rare": true,
+        "linked": false
+      },
+      {
+        "start": 91.99,
+        "end": 92.38,
+        "agent": "B",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [
+          {
+            "agent": "D",
+            "start": 91.84,
+            "overlap_s": 0.39
+          }
+        ],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": false
+      }
+    ],
+    "rare_seats": [
+      "B",
+      "C",
+      "D"
+    ],
+    "rare_on_camera": {
+      "solo_s": 3.18,
+      "correct_s": 2.25,
+      "wrong_s": 0.93,
+      "unknown_s": 0.0,
+      "pct": 70.75
+    },
+    "rare_recognized": {
+      "solo_s": 3.18,
+      "correct_s": 2.25,
+      "wrong_s": 0.93,
+      "unknown_s": 0.0,
+      "pct": 70.75
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "reference": "cache/temp/voice/source/mix.wav",
+  "missing": [],
+  "before": {
+    "ok": true,
+    "decoded_frames": 2880,
+    "expected_frames": 2880,
+    "reported_frames": 2880,
+    "width": 528,
+    "height": 432,
+    "fps": 30.0,
+    "duration": 96.0,
+    "original_audio": {
+      "ok": true,
+      "status": "aligned",
+      "sample_rate": 48000,
+      "expected_samples": 4608000,
+      "decoded_samples": 4608000,
+      "windows": 32,
+      "quiet_windows": 0,
+      "weak_windows": 0,
+      "ambiguous_windows": 0,
+      "minimum_correlation": 0.998,
+      "max_abs_offset_samples": 0,
+      "max_abs_offset_ms": 0.0,
+      "start_to_end_drift_ms": 0.0,
+      "lag_range_ms": 0.0,
+      "limit_ms": 20.0,
+      "late_or_early_windows": []
+    },
+    "sha256": "b60ad1ab5bd9767444272656dc5bcd638e6ba67bb064545780c4c88b4275a1b8"
+  },
+  "after": {
+    "ok": true,
+    "decoded_frames": 2880,
+    "expected_frames": 2880,
+    "reported_frames": 2880,
+    "width": 528,
+    "height": 432,
+    "fps": 30.0,
+    "duration": 96.0,
+    "original_audio": {
+      "ok": true,
+      "status": "aligned",
+      "sample_rate": 48000,
+      "expected_samples": 4608000,
+      "decoded_samples": 4608000,
+      "windows": 32,
+      "quiet_windows": 0,
+      "weak_windows": 0,
+      "ambiguous_windows": 0,
+      "minimum_correlation": 0.998,
+      "max_abs_offset_samples": 0,
+      "max_abs_offset_ms": 0.0,
+      "start_to_end_drift_ms": 0.0,
+      "lag_range_ms": 0.0,
+      "limit_ms": 20.0,
+      "late_or_early_windows": []
+    },
+    "sha256": "7b527b9b7afa138d966fac5f9106fefdcbef230b1d7b407e69df7ac5557e06ed"
+  },
+  "comparison": {
+    "ok": true,
+    "decoded_frames": 2880,
+    "expected_frames": 2880,
+    "reported_frames": 2880,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 96.0,
+    "original_audio": {
+      "ok": true,
+      "status": "aligned",
+      "sample_rate": 48000,
+      "expected_samples": 4608000,
+      "decoded_samples": 4608000,
+      "windows": 32,
+      "quiet_windows": 0,
+      "weak_windows": 0,
+      "ambiguous_windows": 0,
+      "minimum_correlation": 0.998,
+      "max_abs_offset_samples": 0,
+      "max_abs_offset_ms": 0.0,
+      "start_to_end_drift_ms": 0.0,
+      "lag_range_ms": 0.0,
+      "limit_ms": 20.0,
+      "late_or_early_windows": []
+    },
+    "panels": {
+      "ok": true,
+      "left": "before",
+      "right": "after",
+      "checked_pairs": 2880,
+      "distinct_pairs": 828,
+      "sample_step_frames": 1,
+      "worst_mae": {
+        "before": 0.86,
+        "after": 0.835
+      },
+      "max_allowed_mae": 8.0,
+      "mismatches": 0,
+      "first_mismatches": []
+    },
+    "sha256": "e1580cb1aa17f302f2dce7858f9f62df82f725ae1c75dab9450b95ccc464b15d"
+  },
+  "highlights": {
+    "ok": true,
+    "decoded_frames": 900,
+    "expected_frames": 900,
+    "reported_frames": 900,
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 30.0,
+    "original_audio": {
+      "ok": true,
+      "status": "aligned",
+      "sample_rate": 48000,
+      "expected_samples": 1440000,
+      "decoded_samples": 1440768,
+      "windows": 10,
+      "quiet_windows": 0,
+      "weak_windows": 0,
+      "ambiguous_windows": 0,
+      "minimum_correlation": 0.9956,
+      "max_abs_offset_samples": 0,
+      "max_abs_offset_ms": 0.0,
+      "start_to_end_drift_ms": 0.0,
+      "lag_range_ms": 0.0,
+      "limit_ms": 20.0,
+      "late_or_early_windows": [],
+      "source_intervals": [
+        [
+          1,
+          11
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          58,
+          68
+        ]
+      ]
+    },
+    "sha256": "2c58983aca2a33cfd452e814a84fbca28d95a78746631864a2ca9c6338db1884"
+  },
+  "ok": true
+}

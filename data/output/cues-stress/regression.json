@@ -1,0 +1,242 @@
+{
+  "freeze": "3eef40932273f93599e972076b1d95eab2028fb8797208ccf50be608d308535f",
+  "started": "2026-12-27T19:40:05+08:00",
+  "meetings": {
+    "turn-stress": {
+      "scan": "35c526866eb39bbec9a0d89cc614c8696093469380c6d416b1bf14047fbfcedf",
+      "labels": "4b552fec564cb7fc35b6200ee6e898e616c07c186395623254fabbfc117d3cf4",
+      "before": {
+        "speaker": 86.44,
+        "framing": 74.88,
+        "short": [
+          3,
+          4
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          3,
+          11
+        ],
+        "context": 3,
+        "interrupted": 70.29,
+        "cuts": 12,
+        "mid": 4,
+        "under2": 0
+      },
+      "after": {
+        "speaker": 86.44,
+        "framing": 80.72,
+        "short": [
+          3,
+          4
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          2,
+          11
+        ],
+        "context": 2,
+        "interrupted": 70.29,
+        "cuts": 12,
+        "mid": 4,
+        "under2": 0
+      },
+      "different_seconds": 3.2
+    },
+    "turn-stress/studio": {
+      "scan": "2c1362774cb0f2647991e7d780150053fd6e9bb67d5f79a0c2747fb3912ad20f",
+      "labels": "b0e70621a51761a18be244f6f788d6cc2e79c688c791ea3f474900eca6c38744",
+      "before": {
+        "speaker": 98.8,
+        "framing": 87.76,
+        "short": [
+          2,
+          2
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          7,
+          25
+        ],
+        "context": 6,
+        "interrupted": 97.93,
+        "cuts": 11,
+        "mid": 2,
+        "under2": 0
+      },
+      "after": {
+        "speaker": 98.8,
+        "framing": 87.76,
+        "short": [
+          2,
+          2
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          7,
+          25
+        ],
+        "context": 6,
+        "interrupted": 97.93,
+        "cuts": 11,
+        "mid": 2,
+        "under2": 0
+      },
+      "different_seconds": 0
+    },
+    "dialogue-stress": {
+      "scan": "aa23eacb66140885ba559785034105880bd07da90e106cb4e00bddd2a8e648e4",
+      "labels": "1871a08284f4fa03193177eae3b2d213553b5108065194366c9889f75b11399b",
+      "before": {
+        "speaker": 99.92,
+        "framing": 83.76,
+        "short": [
+          1,
+          1
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          6,
+          17
+        ],
+        "context": 4,
+        "interrupted": 98.38,
+        "cuts": 14,
+        "mid": 5,
+        "under2": 0
+      },
+      "after": {
+        "speaker": 99.92,
+        "framing": 83.76,
+        "short": [
+          1,
+          1
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          6,
+          17
+        ],
+        "context": 4,
+        "interrupted": 98.38,
+        "cuts": 14,
+        "mid": 5,
+        "under2": 0
+      },
+      "different_seconds": 0
+    },
+    "independent-stress": {
+      "scan": "9b37775f3a18c4c42c79dd6642beeae4233455d2b2bfbadc77a009c6e5b9f795",
+      "labels": "8ed9ebb01fcb30373fe41eda0340117e2e752e820b4eaced8bab0c04830f8b50",
+      "before": {
+        "speaker": 94.03,
+        "framing": 82.24,
+        "short": [
+          3,
+          4
+        ],
+        "chain": [
+          1,
+          2
+        ],
+        "full": [
+          2,
+          2
+        ],
+        "context": 2,
+        "interrupted": 88.3,
+        "cuts": 16,
+        "mid": 8,
+        "under2": 0
+      },
+      "after": {
+        "speaker": 94.03,
+        "framing": 82.24,
+        "short": [
+          3,
+          4
+        ],
+        "chain": [
+          1,
+          2
+        ],
+        "full": [
+          2,
+          2
+        ],
+        "context": 2,
+        "interrupted": 88.3,
+        "cuts": 16,
+        "mid": 8,
+        "under2": 0
+      },
+      "different_seconds": 0.4
+    },
+    "blind-stress/online": {
+      "scan": "fa74ab36e174b9fe1529f78df31f344902a081878370c1d814a83c8a9171838d",
+      "labels": "370892fea29341b4bb5ebb6fecc7b0d50a3f8c0f6be6b36e74bb2d0f2bfa78e7",
+      "before": {
+        "speaker": 99.37,
+        "framing": 69.79,
+        "short": [
+          1,
+          1
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          10,
+          19
+        ],
+        "context": 8,
+        "interrupted": 98.98,
+        "cuts": 16,
+        "mid": 5,
+        "under2": 0
+      },
+      "after": {
+        "speaker": 99.37,
+        "framing": 69.79,
+        "short": [
+          1,
+          1
+        ],
+        "chain": [
+          0,
+          0
+        ],
+        "full": [
+          10,
+          19
+        ],
+        "context": 8,
+        "interrupted": 98.98,
+        "cuts": 16,
+        "mid": 5,
+        "under2": 0
+      },
+      "different_seconds": 0
+    }
+  },
+  "finished": "2026-12-27T19:41:54+08:00"
+}

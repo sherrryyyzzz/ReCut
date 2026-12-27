@@ -1,0 +1,208 @@
+{
+  "wall_including_transfer_s": 1025.95,
+  "scan_s": {
+    "A": 68.66,
+    "B": 49.5,
+    "C": 61.95,
+    "D": 52.8
+  },
+  "sync": [
+    {
+      "main": "v1",
+      "alt": "v2",
+      "method": "audio",
+      "offset": 0.0,
+      "audio_offset": 0.0,
+      "visual_offset": null,
+      "overlap": 96.0,
+      "score": 100,
+      "audio": 100,
+      "visual": null,
+      "evidence": 60,
+      "reason": "只关联有共同声音支持的时段，请核对同期原声",
+      "matched": 12
+    },
+    {
+      "main": "v1",
+      "alt": "v3",
+      "method": "audio",
+      "offset": 0.0,
+      "audio_offset": 0.0,
+      "visual_offset": null,
+      "overlap": 96.0,
+      "score": 100,
+      "audio": 100,
+      "visual": null,
+      "evidence": 60,
+      "reason": "只关联有共同声音支持的时段，请核对同期原声",
+      "matched": 12
+    },
+    {
+      "main": "v1",
+      "alt": "v4",
+      "method": "audio",
+      "offset": 0.0,
+      "audio_offset": 0.0,
+      "visual_offset": null,
+      "overlap": 96.0,
+      "score": 100,
+      "audio": 100,
+      "visual": null,
+      "evidence": 60,
+      "reason": "只关联有共同声音支持的时段，请核对同期原声",
+      "matched": 12
+    }
+  ],
+  "finished": "2026-12-26T21:24:55+08:00",
+  "source": {
+    "meeting": "IS1001d",
+    "interval_seconds": [
+      24,
+      120
+    ],
+    "interval_type": "half-open",
+    "freeze": "8bfd09f645d4cb0b30c4fde63471fc8e5a54fb7761179caa2cf52cb9149f41c4",
+    "video": [
+      {
+        "name": "Closeup1",
+        "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/video/IS1001d.Closeup1.avi",
+        "seconds": 96,
+        "frame_start": 600,
+        "frame_count": 2400,
+        "fps": 25,
+        "source_bytes": 7544300,
+        "source_stream": {
+          "fourcc": "DIVX",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 19201,
+          "width": 352,
+          "height": 288
+        },
+        "clip_stream": {
+          "fourcc": "FFV1",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 2400,
+          "width": 352,
+          "height": 288
+        },
+        "verified_original_frames": 2400,
+        "verified_decoded_frames": 2400,
+        "verified_packet_bytes": 5792624,
+        "sha256_original_video_packets": "b48d85af4550461f53d59c7e1cd3f21a289598c8d4268cdbc3251348dfb161fe",
+        "sha256_output": "f71c8507735d742c2edaa2a1b51bc600cd2974322a26f000a065bf677d47ad27"
+      },
+      {
+        "name": "Closeup2",
+        "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/video/IS1001d.Closeup2.avi",
+        "seconds": 96,
+        "frame_start": 600,
+        "frame_count": 2400,
+        "fps": 25,
+        "source_bytes": 5042750,
+        "source_stream": {
+          "fourcc": "DIVX",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 19219,
+          "width": 352,
+          "height": 288
+        },
+        "clip_stream": {
+          "fourcc": "FFV1",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 2400,
+          "width": 352,
+          "height": 288
+        },
+        "verified_original_frames": 2400,
+        "verified_decoded_frames": 2400,
+        "verified_packet_bytes": 3704758,
+        "sha256_original_video_packets": "056bb6da64dcac2318c7f508a5abf34e818a5ffe77672acf201dfa9dbe3b863c",
+        "sha256_output": "38acd856a11b359b0b33c0bc34efbea56be3005115c1c647db8ba11533170dc3"
+      },
+      {
+        "name": "Closeup3",
+        "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/video/IS1001d.Closeup3.avi",
+        "seconds": 96,
+        "frame_start": 600,
+        "frame_count": 2400,
+        "fps": 25,
+        "source_bytes": 5998506,
+        "source_stream": {
+          "fourcc": "DIVX",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 19311,
+          "width": 352,
+          "height": 288
+        },
+        "clip_stream": {
+          "fourcc": "FFV1",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 2400,
+          "width": 352,
+          "height": 288
+        },
+        "verified_original_frames": 2400,
+        "verified_decoded_frames": 2400,
+        "verified_packet_bytes": 4143612,
+        "sha256_original_video_packets": "6b3d58296181281dcc46325df5b5137ea92aae127c6fd73e1b86327ec62cd063",
+        "sha256_output": "00f54c4747e4c5043418906222f01a779d2fe7ee190327f5fa566e286c6289ad"
+      },
+      {
+        "name": "Closeup4",
+        "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/video/IS1001d.Closeup4.avi",
+        "seconds": 96,
+        "frame_start": 600,
+        "frame_count": 2400,
+        "fps": 25,
+        "source_bytes": 5158410,
+        "source_stream": {
+          "fourcc": "DIVX",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 19264,
+          "width": 352,
+          "height": 288
+        },
+        "clip_stream": {
+          "fourcc": "FFV1",
+          "fps": 25.0,
+          "frame_start": 0,
+          "frames": 2400,
+          "width": 352,
+          "height": 288
+        },
+        "verified_original_frames": 2400,
+        "verified_decoded_frames": 2400,
+        "verified_packet_bytes": 3489460,
+        "sha256_original_video_packets": "1767a4af0b756b0e81f3bc16d26747dffc0005d7cf4366c1c683feb378efbfc8",
+        "sha256_output": "5a9e1c0c2d5bf77b0a2d6cb5d92015b2cc4c493113260a489c3718970644fa16"
+      }
+    ],
+    "audio": {
+      "name": "mix",
+      "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/audio/IS1001d.Mix-Headset.wav",
+      "seconds": 96,
+      "sample_rate": 16000,
+      "channels": 1,
+      "pcm_width_bits": 16,
+      "first_sample": 384000,
+      "identical_samples": 1536000,
+      "sha256_pcm": "27ab28d12f334a6c31e63b51952414188d46f3e9fb55af47a7290a4c647620f6",
+      "sha256_output": "b5db4fb4fef52d5c085f349376ace694fdb24abd9c101607bfd764831a5c624c"
+    },
+    "ok": true
+  },
+  "scan_sha256": "83fc16438f3f28179a9c33d176c648140af4f58101631868db03200b05202558",
+  "raw": {
+    "A.mp4": "f796ae6c0c161ddc97e30232467635ee238bf088a4de4f70a72624e7f1d238a0",
+    "B.mp4": "adbf5b50a0754336971f7b1a1d3cb6b25613339ed75d4d86b701ae520bc7c4c6",
+    "C.mp4": "4d63c54e3026c6867b910444f22b553dacb7f311476f8f8c7918d04470185aa1",
+    "D.mp4": "d92b070564f24d09d138beb588beb9ee2a9b5771f7f5986a46ce7ad29ada9f99"
+  }
+}
