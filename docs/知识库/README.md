@@ -6,15 +6,16 @@
 
 ## 上次做到哪里
 
-**2026-12-27 · 镜外 ReCut 首次公开发布。** [GitHub 主分支](https://github.com/sherrryyyzzz/ReCut/tree/main) · [放映清单和素材许可](../../MEDIA.md) · [克隆与更新](开发地图.md#github-公开版) · [60 秒双场对照](../../data/output/voice-stress/review.mp4)。
+**2026-12-27 · 少发言者短接话与反应双片复测。** [60 秒三栏复盘](../../data/output/cues-stress/review.mp4) · [放映页](../../data/output/cues-stress/index.html) · [逐条报告](../少发言者短接话与反应双片复测.md) · [复核](开发地图.md#短接话和反应双片复测)。
 
-- **本次完成**　源码、模型、脚本、测试、文档、11 组实验记录、77 份导出视频和 6 份内置样例已推送到公开仓库。隔离检出验证通过 562 项 Python 和 3 项前端测试。个人工程、数据库、原始素材、运行环境和仅限本机复核的片段保留在本地。
-- **尚未完成**　公开版不含原始工程，部分历史链接依赖本机素材。上轮算法问题仍保留。盲测前后成片相同，五次短接话全漏，66.28 秒漏点头，91.84 秒入镜晚。调优片 C 跟拍下降，中途换镜增加，D 口型中断后仍漏认。保留旧会议回退、设备漂移、手遮嘴、自然度盲评、页面实播、蓝衬衫 62.6–82.2 秒长近景、白衣柔术 8.00–9.10 秒漏人、打码复杂动作提速和待复核画面，工牌暂缓。
-- **下一步**　待用户新要求。后续发布可按放映清单核对素材范围。若继续重剪，建议先复盘 IS1001d 的短接话和点头，已有两片只作回归。未排期。
+- **本次完成**　上轮 IS1001d 转为调优片，短接话 0 → 3 / 5，完整点头 2 → 4 / 4，末次点头由晚 160 毫秒改为早 240 毫秒入镜。冻结 112 个文件后锁定新会议 IS1003b 四路独立近景，避开 A 席。两场各导出两份 96 秒不打码完整原声成片，另有同屏、三栏复盘、评分和放映页。576 项 Python、3 项前端测试通过。发布到 [GitHub](https://github.com/sherrryyyzzz/ReCut)。
+- **尚未完成**　新盲测两版成片相同，连续接话 1 / 2，完整点头 1 / 2，B、D 可出镜少发言者独讲 0.91 秒全漏。开发片 C 在 22.69 秒仍漏，B 末句和 D 点头冲突。旧 ES2003a 完整动作 3 → 2 / 11。保留历史会议回退、手遮嘴和设备漂移、自然度盲评、蓝衬衫长近景、白衣柔术漏人和复杂打码提速问题，工牌暂缓。
+- **下一步**　待用户新要求。建议先复查 IS1003b 的 91.05 秒短句、91.36 秒点头和 94.75 秒末句，核对候选反应和发言边界。两片后续只作回归。未排期。
 
 | 想查看 | 入口和上次核验结果 |
 | --- | --- |
 | GitHub 公开版 | [仓库](https://github.com/sherrryyyzzz/ReCut) · [公开放映清单](../../MEDIA.md) · [安装说明](../../README.md#先试一次) |
+| 短接话与听众反应 | [调优同屏](../../data/output/cues-stress/development/comparison.mp4) · [新片同屏](../../data/output/cues-stress/blind/comparison.mp4) · [新片诊断](../../data/output/cues-stress/blind/diagnostic.json) · [五场回归](../../data/output/cues-stress/regression.json) |
 | 暗部口型双片复测 | [调优同屏](../../data/output/voice-stress/development/comparison.mp4) · [盲测同屏](../../data/output/voice-stress/blind/comparison.mp4) · [分开重测](../../data/output/voice-stress/development/attribution.json) · [盲测核验](../../data/output/voice-stress/blind/validation.json) |
 | 独立四机位接话盲测 | [复盘](../../data/output/independent-stress/review.mp4) · [逐段核对](../../data/output/independent-stress/index.html) · [优化前](../../data/output/independent-stress/before.mp4) · [优化后](../../data/output/independent-stress/after.mp4) · [旧片调优](../../data/output/independent-stress/development/comparison.mp4) · [核验](../../data/output/independent-stress/validation.json) |
 | 冻结参数盲测 | [放映室](../../data/output/blind-stress/watch.html) · [逐段核对](../../data/output/blind-stress/online/index.html) · [旧版](../../data/output/blind-stress/online/detail/before.mp4) · [新版](../../data/output/blind-stress/online/detail/after.mp4) · [核验](../../data/output/blind-stress/online/detail/validation.json) |

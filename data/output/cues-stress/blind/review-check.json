@@ -1,0 +1,209 @@
+{
+  "video": {
+    "ok": true,
+    "decoded_frames": 900,
+    "expected_frames": 900,
+    "reported_frames": 900,
+    "width": 1664,
+    "height": 936,
+    "fps": 30.0,
+    "duration": 30.0
+  },
+  "audio": {
+    "ok": true,
+    "status": "aligned",
+    "sample_rate": 48000,
+    "expected_samples": 1440000,
+    "decoded_samples": 1440768,
+    "windows": 10,
+    "quiet_windows": 0,
+    "weak_windows": 0,
+    "ambiguous_windows": 0,
+    "minimum_correlation": 0.9989,
+    "max_abs_offset_samples": 0,
+    "max_abs_offset_ms": 0.0,
+    "start_to_end_drift_ms": 0.0,
+    "lag_range_ms": 0.0,
+    "limit_ms": 20.0,
+    "late_or_early_windows": []
+  },
+  "sha256": "5f1906306f7e4477baa32e38a913ce8be073515771ace4bdef0f1c307a046327",
+  "worst_panel_mae": [
+    0.9648148148148148,
+    1.161033950617284,
+    1.1935185185185184
+  ],
+  "checked_frames": 900,
+  "sections": [
+    [
+      {
+        "camera": "C",
+        "start": 41,
+        "end": 46,
+        "title": "独讲",
+        "before": {
+          "agent": "C",
+          "start": 41.42,
+          "end": 45.17,
+          "status": "on_time",
+          "delay_ms": -9420,
+          "remaining_ms": -3570,
+          "shown_pct": 4.8
+        },
+        "after": {
+          "agent": "C",
+          "start": 41.42,
+          "end": 45.17,
+          "status": "on_time",
+          "delay_ms": -9420,
+          "remaining_ms": -3570,
+          "shown_pct": 4.8
+        }
+      },
+      {
+        "camera": "B",
+        "start": 56,
+        "end": 61,
+        "title": "点头",
+        "before": {
+          "agent": "B",
+          "form": "nod",
+          "start": 58.56,
+          "end": 59.08,
+          "shown_s": 0.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true,
+          "status": "on_time",
+          "delay_ms": -1760,
+          "remaining_ms": 5720
+        },
+        "after": {
+          "agent": "B",
+          "form": "nod",
+          "start": 58.56,
+          "end": 59.08,
+          "shown_s": 0.52,
+          "hit": true,
+          "complete": true,
+          "with_context": true,
+          "status": "on_time",
+          "delay_ms": -1760,
+          "remaining_ms": 5720
+        }
+      },
+      {
+        "camera": "C",
+        "start": 63,
+        "end": 68,
+        "title": "独讲",
+        "before": {
+          "agent": "C",
+          "start": 64.24,
+          "end": 66.1,
+          "status": "late",
+          "delay_ms": 560,
+          "remaining_ms": 9100,
+          "shown_pct": 69.89
+        },
+        "after": {
+          "agent": "C",
+          "start": 64.24,
+          "end": 66.1,
+          "status": "late",
+          "delay_ms": 560,
+          "remaining_ms": 9100,
+          "shown_pct": 69.89
+        }
+      },
+      {
+        "camera": "D",
+        "start": 89,
+        "end": 94,
+        "title": "连续短接话",
+        "before": {
+          "start": 91.05,
+          "end": 91.34,
+          "agent": "D",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": true
+        },
+        "after": {
+          "start": 91.05,
+          "end": 91.34,
+          "agent": "D",
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "conflicts": [],
+          "hit": false,
+          "shown_pct": 0.0,
+          "rare": true,
+          "linked": true
+        }
+      },
+      {
+        "camera": "C",
+        "start": 91,
+        "end": 96,
+        "title": "连续短接话",
+        "before": {
+          "start": 92.84,
+          "end": 94.57,
+          "agent": "C",
+          "status": "on_time",
+          "delay_ms": -5240,
+          "remaining_ms": 1430,
+          "conflicts": [],
+          "hit": true,
+          "shown_pct": 100.0,
+          "rare": false,
+          "linked": true
+        },
+        "after": {
+          "start": 92.84,
+          "end": 94.57,
+          "agent": "C",
+          "status": "on_time",
+          "delay_ms": -5240,
+          "remaining_ms": 1430,
+          "conflicts": [],
+          "hit": true,
+          "shown_pct": 100.0,
+          "rare": false,
+          "linked": true
+        }
+      },
+      {
+        "camera": "B",
+        "start": 91,
+        "end": 96,
+        "title": "末轮发言",
+        "before": {
+          "agent": "B",
+          "start": 94.75,
+          "end": 95.37,
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "shown_pct": 0.0
+        },
+        "after": {
+          "agent": "B",
+          "start": 94.75,
+          "end": 95.37,
+          "status": "missed",
+          "delay_ms": null,
+          "remaining_ms": null,
+          "shown_pct": 0.0
+        }
+      }
+    ]
+  ]
+}

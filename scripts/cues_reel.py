@@ -28,10 +28,28 @@ def select(root, keys):
     assert seal["freeze"] == verify() and read(root / "evaluation.json")["seal_sha256"] == digest(root/"sealed.json")
     assert all(digest(root / n) == sha for n, sha in seal["files"].items())
     assert read(root/"validation.json")["ok"]
+    from scripts.cues_metrics import timing as locate
+    from scripts.judge_dialogue import _runs
+    from scripts.score_turns import recognition
+    labels = read(root / "labels.json")
     items = []
     for at in keys:
         matches = [(kind, i, e) for kind in ("brief_detail", "reaction_detail")
                    for i, e in enumerate(timing["after"][kind]) if abs(e["start"]-at) < .0001]
+        if not matches:
+            # A long turn or the last utterance is useful context but is
+            # excluded from the brief-reply denominator. Label it separately.
+            event, = [e for e in labels["exclusive"] if abs(e["start"]-at) < .0001]
+            assert event["agent"] != seal["selection"]["blocked"]
+            def watch(phase):
+                plan = read(root / (phase+".json"))
+                views = _runs(plan["timeline"], labels["camera"], 96)
+                return dict(**event, **locate(event, views), shown_pct=recognition([event],views)["pct"])
+            start = max(0, min(96-DURATION, round((at + event["end"]-DURATION)/2)))
+            title = "末轮发言" if event == labels["exclusive"][-1] else "独讲"
+            items.append(dict(camera=event["agent"], start=start, end=start+DURATION, title=title,
+                              before=watch("before"), after=watch("after")))
+            continue
         if len(matches) != 1:
             raise ValueError(f"Select a unique event at {at}")
         kind, i, e = matches[0]
@@ -119,6 +137,15 @@ def render(folder, root, base, items, dev):
             max(4, round(1624*(when[1]-when[0])/DURATION)), 18, BLUE, span)
         text("标注时段", 257, 128, 23, BLUE, True, when)
         bar(LEFT[0], 616, 528, 5, BLUE, when)
+        if item["title"] == "连续短接话":
+            for e in read(root / "timing.json")["after"]["reaction_detail"]:
+                if (e["agent"] == seat and 0 <= e["start"]-cue["end"] < .30
+                        and e["end"] <= b and e["form"] == "nod"):
+                    nod = (lo+e["start"]-a, lo+e["end"]-a)
+                    text("接着点头", 257, 128, 23, GOLD, True, nod)
+                    bar(20+round(1624*(nod[0]-lo)/DURATION), 794,
+                        max(4, round(1624*(nod[1]-nod[0])/DURATION)), 18, GOLD, span)
+                    text(f"随后点头    {e['start']:.2f} – {e['end']:.2f} 秒", 22, 748, 22, GOLD, span=span)
         for x, tint, plan in zip(LEFT[1:], (GOLD, MINT), cuts):
             for shot in plan["timeline"]:
                 begin = max(when[0], lo+shot["start"]-a)
@@ -235,7 +262,7 @@ def run(blind, check):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--blind", type=float, nargs=6, help="Six post-score event onsets")
+    parser.add_argument("--blind", type=float, nargs=6, help="Six post-score event or solo onsets")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     run(args.blind, args.check)

@@ -1,0 +1,174 @@
+{
+  "before": {
+    "reactions": {
+      "on_time": 1,
+      "late": 0,
+      "missed": 1
+    },
+    "reaction_detail": [
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 58.56,
+        "end": 59.08,
+        "shown_s": 0.52,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -1760,
+        "remaining_ms": 5720
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 91.36,
+        "end": 91.84,
+        "shown_s": 0,
+        "hit": false,
+        "complete": false,
+        "with_context": false,
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null
+      }
+    ],
+    "brief": {
+      "on_time": 1,
+      "late": 0,
+      "missed": 1
+    },
+    "brief_detail": [
+      {
+        "start": 91.05,
+        "end": 91.34,
+        "agent": "D",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": true
+      },
+      {
+        "start": 92.84,
+        "end": 94.57,
+        "agent": "C",
+        "status": "on_time",
+        "delay_ms": -5240,
+        "remaining_ms": 1430,
+        "conflicts": [],
+        "hit": true,
+        "shown_pct": 100.0,
+        "rare": false,
+        "linked": true
+      }
+    ],
+    "rare_seats": [
+      "B",
+      "D"
+    ],
+    "rare_on_camera": {
+      "solo_s": 0.91,
+      "correct_s": 0.0,
+      "wrong_s": 0.91,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    },
+    "rare_recognized": {
+      "solo_s": 0.91,
+      "correct_s": 0.0,
+      "wrong_s": 0.77,
+      "unknown_s": 0.14,
+      "pct": 0.0
+    }
+  },
+  "after": {
+    "reactions": {
+      "on_time": 1,
+      "late": 0,
+      "missed": 1
+    },
+    "reaction_detail": [
+      {
+        "agent": "B",
+        "form": "nod",
+        "start": 58.56,
+        "end": 59.08,
+        "shown_s": 0.52,
+        "hit": true,
+        "complete": true,
+        "with_context": true,
+        "status": "on_time",
+        "delay_ms": -1760,
+        "remaining_ms": 5720
+      },
+      {
+        "agent": "D",
+        "form": "nod",
+        "start": 91.36,
+        "end": 91.84,
+        "shown_s": 0,
+        "hit": false,
+        "complete": false,
+        "with_context": false,
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null
+      }
+    ],
+    "brief": {
+      "on_time": 1,
+      "late": 0,
+      "missed": 1
+    },
+    "brief_detail": [
+      {
+        "start": 91.05,
+        "end": 91.34,
+        "agent": "D",
+        "status": "missed",
+        "delay_ms": null,
+        "remaining_ms": null,
+        "conflicts": [],
+        "hit": false,
+        "shown_pct": 0.0,
+        "rare": true,
+        "linked": true
+      },
+      {
+        "start": 92.84,
+        "end": 94.57,
+        "agent": "C",
+        "status": "on_time",
+        "delay_ms": -5240,
+        "remaining_ms": 1430,
+        "conflicts": [],
+        "hit": true,
+        "shown_pct": 100.0,
+        "rare": false,
+        "linked": true
+      }
+    ],
+    "rare_seats": [
+      "B",
+      "D"
+    ],
+    "rare_on_camera": {
+      "solo_s": 0.91,
+      "correct_s": 0.0,
+      "wrong_s": 0.91,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    },
+    "rare_recognized": {
+      "solo_s": 0.91,
+      "correct_s": 0.0,
+      "wrong_s": 0.77,
+      "unknown_s": 0.14,
+      "pct": 0.0
+    }
+  }
+}

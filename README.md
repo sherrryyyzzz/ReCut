@@ -8,7 +8,14 @@
 
 从 GitHub 首次克隆到 Windows 后，先双击 **setup.bat**，等项目内的 Python 环境安装完成，再运行 **start.bat**。本地数据库、个人工程、运行环境和原始分析缓存不随仓库分发。已有实拍工程的工作台链接仅在原工程所在电脑上有效。
 
-**查看实际效果**　[两场会议前后对照](data/output/voice-stress/review.mp4) · [新会议漏拍复盘](data/output/voice-stress/blind/review.mp4) · [测试报告](docs/暗部口型与声音误判双片复测.md) · [素材来源与许可](MEDIA.md)。下载后可用浏览器打开 [离线放映室](data/output/voice-stress/index.html)。调优片有明显改善，新会议盲测的两版画面相同。页面、评分文件和视频需保留原有目录结构。
+**最新实测 · 少发言者的短接话和点头**　[60 秒看参考机位和两版成片](data/output/cues-stress/review.mp4) · [离线放映页](data/output/cues-stress/index.html) · [逐条结果、失败片段与复现方法](docs/少发言者短接话与反应双片复测.md)。单片全程 96 秒，保留原声，固定避开 A 席，不打码。三栏复盘左边是参考机位，中间是旧版，右边是新版。
+
+| 会议 | 优化前 | 优化后 | 完整同屏 |
+| --- | --- | --- | --- |
+| IS1001d · 上次盲测，本轮调优 | [旧版](data/output/cues-stress/development/before.mp4) | [新版](data/output/cues-stress/development/after.mp4) | [逐秒对照](data/output/cues-stress/development/comparison.mp4) |
+| IS1003b · 本轮冻结后盲测 | [旧版](data/output/cues-stress/blind/before.mp4) | [新版](data/output/cues-stress/blind/after.mp4) | [逐秒对照](data/output/cues-stress/blind/comparison.mp4) |
+
+**上一轮 · 暗部口型与声音归属**　[两场会议前后对照](data/output/voice-stress/review.mp4) · [新会议漏拍复盘](data/output/voice-stress/blind/review.mp4) · [测试报告](docs/暗部口型与声音误判双片复测.md) · [素材来源与许可](MEDIA.md)。下载后可用浏览器打开 [离线放映室](data/output/voice-stress/index.html)。调优片有明显改善，新会议盲测的两版画面相同。页面、评分文件和视频需保留原有目录结构。
 
 双击项目根目录的 **start.bat**。保留命令行窗口，使用 Edge 或 Chrome 打开 [本地工作台](http://127.0.0.1:8765/)。如服务已经在运行，重复启动会打开同一个地址。处理结束后，在启动服务的窗口按 Ctrl+C 可停止运行。
 

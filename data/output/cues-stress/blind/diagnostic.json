@@ -1,0 +1,528 @@
+{
+  "freeze": "3eef40932273f93599e972076b1d95eab2028fb8797208ccf50be608d308535f",
+  "after": "25571ba08c84acbee3a0b06374246f5dbfc179e63c40f504ec72675ddb8c79d7",
+  "confirmed_bins": [],
+  "description": "Post-seal replay identical to the exported timeline, speaker estimates and plan. 0.4 s display units. Each entry gives the inferred speaker (dash = unknown), voiced fraction, voice availability, and per-camera mouth, response, confidence and head reversal counts. No names, vectors or recordings.",
+  "windows": [
+    {
+      "t": 58.4,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.035,
+          "motion": 0.472,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.21,
+          "motion": 0.338,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 58.8,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.035,
+          "motion": 0.472,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.21,
+          "motion": 0.338,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 59.2,
+      "seat": "C",
+      "active": 0.38,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.112,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.694,
+          "motion": 0.666,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 89.2,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 1.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 89.6,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.899,
+          "motion": 0.074,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 90.0,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.899,
+          "motion": 0.074,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 90.4,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.524,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.084,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 90.8,
+      "seat": "C",
+      "active": 0.29,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.524,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.084,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 91.2,
+      "seat": "-",
+      "active": 0.5,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.04,
+          "motion": 0.031,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.287,
+          "motion": 0.464,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.312,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 91.6,
+      "seat": "-",
+      "active": 0.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.04,
+          "motion": 0.031,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.287,
+          "motion": 0.464,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.312,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 92.0,
+      "seat": "-",
+      "active": 0.0,
+      "voice_available": false,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.065,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.047,
+          "motion": 0.411,
+          "confidence": 1.0,
+          "head": 1
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 92.4,
+      "seat": "-",
+      "active": 0.0,
+      "voice_available": false,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.065,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.047,
+          "motion": 0.411,
+          "confidence": 1.0,
+          "head": 1
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 92.8,
+      "seat": "C",
+      "active": 0.43,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.35,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 1.0,
+          "motion": 0.469,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.104,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 93.2,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.0,
+          "motion": 0.35,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 1.0,
+          "motion": 0.469,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.104,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 93.6,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.056,
+          "motion": 0.329,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.854,
+          "motion": 0.209,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 94.0,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.056,
+          "motion": 0.329,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.854,
+          "motion": 0.209,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 94.4,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.842,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.812,
+          "motion": 0.032,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 94.8,
+      "seat": "C",
+      "active": 1.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.842,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.812,
+          "motion": 0.032,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.0,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 95.2,
+      "seat": "C",
+      "active": 0.93,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.386,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.471,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.031,
+          "motion": 0.154,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    },
+    {
+      "t": 95.6,
+      "seat": "C",
+      "active": 0.0,
+      "voice_available": true,
+      "evidence": {
+        "B": {
+          "lip": 0.386,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "C": {
+          "lip": 0.471,
+          "motion": 0.0,
+          "confidence": 1.0,
+          "head": 0
+        },
+        "D": {
+          "lip": 0.031,
+          "motion": 0.154,
+          "confidence": 1.0,
+          "head": 0
+        }
+      }
+    }
+  ]
+}

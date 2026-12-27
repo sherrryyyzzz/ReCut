@@ -1,0 +1,317 @@
+{
+  "duration_s": 96.0,
+  "eligible_s": 36.09,
+  "matched_s": 22.72,
+  "matched_pct": 62.95,
+  "all_solo_s": 36.09,
+  "all_solo_pct": 62.95,
+  "solo_off_camera_s": 0.0,
+  "blocked_solo_s": 0.21,
+  "each": {
+    "B": {
+      "eligible_s": 0.62,
+      "matched_s": 0,
+      "matched_pct": 0.0
+    },
+    "C": {
+      "eligible_s": 35.18,
+      "matched_s": 22.72,
+      "matched_pct": 64.58
+    },
+    "D": {
+      "eligible_s": 0.29,
+      "matched_s": 0,
+      "matched_pct": 0.0
+    }
+  },
+  "closeup_s": 96.0,
+  "longest_s": 10.4,
+  "runs": 15,
+  "runs_over_12s": 0,
+  "runs_under_2s": 0,
+  "no_word_s": 58.06,
+  "overlap_s": 1.64,
+  "cut_gap_s": 0,
+  "non_closeup_s": 0,
+  "shown_off_camera_s": 40.76,
+  "blocked_closeup_s": 0,
+  "listener_s": 13.14,
+  "gaze_known_s": 0,
+  "gazing_at_speaker_s": null,
+  "gazing_pct": null,
+  "gaze_missing_s": 13.14,
+  "head_missing_s": 0.0,
+  "when_blocked_speaks": {
+    "listener_s": 0.21,
+    "gaze_known_s": 0,
+    "gazing_at_speaker_s": null,
+    "gazing_pct": null,
+    "gaze_missing_s": 0.21,
+    "head_missing_s": 0.0
+  },
+  "reaction_total": 2,
+  "reaction_hits": 1,
+  "reaction_events": [
+    {
+      "agent": "B",
+      "form": "nod",
+      "start": 58.56,
+      "end": 59.08,
+      "shown_s": 0.52,
+      "hit": true,
+      "complete": true,
+      "with_context": true
+    },
+    {
+      "agent": "D",
+      "form": "nod",
+      "start": 91.36,
+      "end": 91.84,
+      "shown_s": 0,
+      "hit": false,
+      "complete": false,
+      "with_context": false
+    }
+  ],
+  "nod_total": 1,
+  "nod_hits": 1,
+  "nod_events": [
+    {
+      "agent": "B",
+      "start": 58.56,
+      "end": 59.08,
+      "shown_s": 0.52,
+      "hit": true
+    }
+  ],
+  "speaker": {
+    "solo_s": 36.3,
+    "correct_s": 34.21,
+    "wrong_s": 1.95,
+    "unknown_s": 0.14,
+    "pct": 94.24
+  },
+  "each_speaker": {
+    "A": {
+      "solo_s": 0.21,
+      "correct_s": 0.09,
+      "wrong_s": 0.12,
+      "unknown_s": 0.0,
+      "pct": 42.86
+    },
+    "B": {
+      "solo_s": 0.62,
+      "correct_s": 0.0,
+      "wrong_s": 0.62,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    },
+    "C": {
+      "solo_s": 35.18,
+      "correct_s": 34.12,
+      "wrong_s": 1.06,
+      "unknown_s": 0.0,
+      "pct": 96.99
+    },
+    "D": {
+      "solo_s": 0.29,
+      "correct_s": 0.0,
+      "wrong_s": 0.15,
+      "unknown_s": 0.14,
+      "pct": 0.0
+    }
+  },
+  "occluded": {
+    "solo_s": 0,
+    "correct_s": 0.0,
+    "wrong_s": 0.0,
+    "unknown_s": 0.0,
+    "pct": null
+  },
+  "profile": {
+    "solo_s": 0,
+    "correct_s": 0.0,
+    "wrong_s": 0.0,
+    "unknown_s": 0.0,
+    "pct": null
+  },
+  "full_reactions": 1,
+  "padded_reactions": 1,
+  "cuts": 14,
+  "inside_turn": 2,
+  "brief": [
+    {
+      "agent": "D",
+      "start": 91.05,
+      "end": 91.34,
+      "recognized": {
+        "solo_s": 0.29,
+        "correct_s": 0.0,
+        "wrong_s": 0.15,
+        "unknown_s": 0.14,
+        "pct": 0.0
+      },
+      "shown": {
+        "solo_s": 0.29,
+        "correct_s": 0.0,
+        "wrong_s": 0.29,
+        "unknown_s": 0.0,
+        "pct": 0.0
+      }
+    },
+    {
+      "agent": "C",
+      "start": 92.84,
+      "end": 94.57,
+      "recognized": {
+        "solo_s": 1.73,
+        "correct_s": 1.73,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": 100.0
+      },
+      "shown": {
+        "solo_s": 1.73,
+        "correct_s": 1.73,
+        "wrong_s": 0.0,
+        "unknown_s": 0.0,
+        "pct": 100.0
+      }
+    }
+  ],
+  "brief_hits": 1,
+  "brief_total": 2,
+  "interrupted": {
+    "solo_s": 36.3,
+    "correct_s": 34.21,
+    "wrong_s": 1.39,
+    "unknown_s": 0.7,
+    "pct": 94.24
+  },
+  "turns": {
+    "A": 2,
+    "B": 1,
+    "C": 4,
+    "D": 1
+  },
+  "fewest_turns": [
+    "D",
+    "B"
+  ],
+  "rare_seats": [
+    "A",
+    "B",
+    "D"
+  ],
+  "rare": {
+    "solo_s": 1.12,
+    "correct_s": 0.09,
+    "wrong_s": 0.89,
+    "unknown_s": 0.14,
+    "pct": 8.04
+  },
+  "fewest": {
+    "solo_s": 0.91,
+    "correct_s": 0.0,
+    "wrong_s": 0.77,
+    "unknown_s": 0.14,
+    "pct": 0.0
+  },
+  "chain": {
+    "total": 2,
+    "hits": 1,
+    "correct": 1,
+    "turns": [
+      {
+        "agent": "D",
+        "start": 91.05,
+        "end": 91.34,
+        "recognized": {
+          "solo_s": 0.29,
+          "correct_s": 0.0,
+          "wrong_s": 0.15,
+          "unknown_s": 0.14,
+          "pct": 0.0
+        },
+        "shown": {
+          "solo_s": 0.29,
+          "correct_s": 0.0,
+          "wrong_s": 0.29,
+          "unknown_s": 0.0,
+          "pct": 0.0
+        }
+      },
+      {
+        "agent": "C",
+        "start": 92.84,
+        "end": 94.57,
+        "recognized": {
+          "solo_s": 1.73,
+          "correct_s": 1.73,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        },
+        "shown": {
+          "solo_s": 1.73,
+          "correct_s": 1.73,
+          "wrong_s": 0.0,
+          "unknown_s": 0.0,
+          "pct": 100.0
+        }
+      }
+    ]
+  },
+  "seat_interrupted": {
+    "A": {
+      "solo_s": 0.21,
+      "correct_s": 0.09,
+      "wrong_s": 0.12,
+      "unknown_s": 0.0,
+      "pct": 42.86
+    },
+    "B": {
+      "solo_s": 0.62,
+      "correct_s": 0.0,
+      "wrong_s": 0.62,
+      "unknown_s": 0.0,
+      "pct": 0.0
+    },
+    "C": {
+      "solo_s": 35.18,
+      "correct_s": 34.12,
+      "wrong_s": 0.5,
+      "unknown_s": 0.56,
+      "pct": 96.99
+    },
+    "D": {
+      "solo_s": 0.29,
+      "correct_s": 0.0,
+      "wrong_s": 0.15,
+      "unknown_s": 0.14,
+      "pct": 0.0
+    }
+  },
+  "misassigned": {
+    "A": {
+      "B": 0.0,
+      "C": 0.12,
+      "D": 0.0
+    },
+    "B": {
+      "A": 0.0,
+      "C": 0.62,
+      "D": 0.0
+    },
+    "C": {
+      "A": 0.5,
+      "B": 0.56,
+      "D": 0.0
+    },
+    "D": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.15
+    }
+  }
+}

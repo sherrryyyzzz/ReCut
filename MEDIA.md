@@ -10,6 +10,7 @@
 
 | 实验 | 建议先看 | 随仓库提供的内容 |
 | --- | --- | --- |
+| 少发言者短接话和听众反应 | [一分钟三栏复盘](data/output/cues-stress/review.mp4) · [放映页](data/output/cues-stress/index.html) | 两场共四份 96 秒单片、两份同屏、重点片段、参考机位复盘、时机与评分。[试验说明](docs/少发言者短接话与反应双片复测.md) |
 | 暗部口型与声音归属 | [60 秒双场对照](data/output/voice-stress/review.mp4) · [新会议原机位复盘](data/output/voice-stress/blind/review.mp4) | [两场放映页](data/output/voice-stress/index.html)、四份 96 秒成片、同屏、重点片段及评分。新会议两版选镜相同 |
 | 其他会议重剪 | [独立四机位](data/output/independent-stress/review.mp4) · [连续接话](data/output/turn-stress/highlights.mp4) · [线上圆桌](data/output/dialogue-stress/highlights.mp4) · [冻结参数盲测](data/output/blind-stress/online/detail/review.mp4) | 四组前后版本、对照及评分。德语圆桌仅提供实验记录和页面 |
 | 96 秒会议逐人避开 | [对比片段](data/output/avoid-stress/highlights.mp4) · [离线切换四人](data/output/avoid-stress/index.html) | 四人各一份旧版和新版，另附对比片段 |
@@ -38,7 +39,10 @@
 | [IN1002](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IN1002/)，4–100 秒及其中的短片 | `Recut-a5df1be33a90497c-*.mp4`、`Recut-2973817be04144b3-*.mp4`、`four-stress/`、`avoid-stress/` | 节选、裁切、亮度与声音调整、多机位重剪，以及部分样片的打码、贴图、静音、并排对照。部分失败样例只用于本机复核。[会议说明](docs/四人实拍压力测试.md)、[打码](docs/自动打码.md)、[四人打码](docs/四人自动打码复测.md)和[四人重剪](docs/四人会议自动重剪复测.md) |
 | [ES2003a](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/)，0–80 秒 | `turn-stress/` 的主片、`blind-stress/rare/` | 四路近景节选、缩放、原混音重剪及对照。讲话和头动依据人工标注计分。[独立机位测试](docs/独立机位会议自动重剪复测.md) |
 | [IS1008d](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1008d/)，48–144 秒 | `independent-stress/` 的主片、`voice-stress/development/` | 四路近景节选、缩放、原混音重剪及带标注的同步对照。[独立四机位测试](docs/独立四机位接话盲测.md) |
-| [IS1001d](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/)，24–120 秒 | `voice-stress/blind/` | 四路近景节选、缩放、原混音重剪和带标注的同步对照。`voice-stress/review.mp4` 合并了 IS1008d 与 IS1001d 两场的片段。[双片复测](docs/暗部口型与声音误判双片复测.md) |
+| [IS1001d](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1001d/)，24–120 秒 | `voice-stress/blind/`、`cues-stress/development/` | 四路近景节选、缩放、原混音重剪和带标注的同步对照。`voice-stress/review.mp4` 合并了 IS1008d 与 IS1001d 两场的片段。[双片复测](docs/暗部口型与声音误判双片复测.md) |
+| [IS1003b](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1003b/)，32–128 秒 | `cues-stress/blind/` | 独立机位 Closeup4、3、1、2 节选、缩放和带原始混音的同步重剪，另有并排版本与事件文字标记。[新会议盲测](docs/少发言者短接话与反应双片复测.md) |
+
+`cues-stress/review.mp4` 的前半段节选自 IS1001d，后半段节选自 IS1003b。两场的三栏复盘各 30 秒，并排展示可出镜的参考机位和两版成片。事件起止使用 AMI 手工标注 1.6.2。显示的被避开座位仅用字母标识，其声音仍在混音中。
 
 ### FOSDEM 2022
 

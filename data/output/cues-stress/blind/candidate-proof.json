@@ -1,0 +1,35 @@
+{
+  "freeze": "3eef40932273f93599e972076b1d95eab2028fb8797208ccf50be608d308535f",
+  "recorded": "2026-12-27T19:30:37+08:00",
+  "selector": "da16129cac1130e295131f6035ae298633fd493bca2df9b1e4e9890d5f1b4d2a",
+  "sha256": "a4fa2a57b8d245ad24c22de2c17ab1a1b1c3cda0fc6558fdffa9006f8ea5efe6",
+  "archive_index": "57a0928a6fa23ffea6c30cfe90c30b3789bc4cc656f95886c5072ccbc2ead553",
+  "site_order": [
+    "ES",
+    "IS",
+    "TS"
+  ],
+  "excluded": [
+    "EN2001",
+    "ES2002",
+    "ES2003",
+    "ES2008",
+    "IN1002",
+    "IS1000",
+    "IS1001",
+    "IS1008",
+    "IS1009"
+  ],
+  "start": 0,
+  "stop": 296,
+  "step": 8,
+  "levels": [
+    "consecutive brief replies including a <=15% solo speaker and >=2 listener actions",
+    "consecutive brief replies and >=1 listener action",
+    ">=2 brief replies and >=1 listener action",
+    ">=1 listener action",
+    "four solo speakers"
+  ],
+  "ordering": "level, start, site, ID, blocked seat A-D; one window per ID",
+  "n": 6
+}
